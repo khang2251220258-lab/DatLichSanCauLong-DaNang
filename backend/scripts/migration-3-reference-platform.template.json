@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "name": "REPLACE_WITH_REVIEWED_EXTENSION_NAME",
+      "version": "REPLACE_WITH_REVIEWED_EXTENSION_VERSION"
+    }
+  ]
+}

@@ -1,0 +1,3380 @@
+{
+  "version": 1,
+  "classification": "SYNTHETIC_GRADUATION_DEMO",
+  "approvalState": "UNREVIEWED",
+  "sourceDataset": {
+    "file": "bo_du_lieu_50_san_cau_long_da_nang_demo.csv",
+    "sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08"
+  },
+  "facilities": [
+    {
+      "externalKey": "DEMO-FAC-001",
+      "name": "Sân cầu lông Demo Đà Nẵng 01",
+      "address": "448 Mẹ Thứ, Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "6d13c9432dd8faa32aca8226863bc356313e3f424832c52ddcdb5ac673dcd872",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-001/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-001/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-002",
+      "name": "Sân cầu lông Demo Đà Nẵng 02",
+      "address": "01–02 An Trung 2, phường An Hải, Đà Nẵng",
+      "sourceRowSha256": "15a95326c047f8e669d17d4c2d102b5526c28e78db129607343df9f91032d87e",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-002/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-002/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-002/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": {
+          "path": "/demo-facilities/demo-fac-002.svg",
+          "sha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+          "source": "PROJECT_ILLUSTRATION_MANIFEST",
+          "rights": "PROJECT_DECLARED",
+          "actualVenue": false
+        },
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-003",
+      "name": "Sân cầu lông Demo Đà Nẵng 03",
+      "address": "146 Duy Tân, Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "67bc241df740e630933dc896fc11f96c346b453b6fb79b051d033c30a63b6527",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-003/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-003/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-003/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-003/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-004",
+      "name": "Sân cầu lông Demo Đà Nẵng 04",
+      "address": "Khu Trung tâm xã Hòa Tiến, Đà Nẵng",
+      "sourceRowSha256": "8420de47183bcee6c5809b84836568c7085973494ffb6b84f314dd10f74c2f7f",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-004/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-004/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-004/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-004/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-004/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": {
+          "path": "/demo-facilities/demo-fac-004.svg",
+          "sha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+          "source": "PROJECT_ILLUSTRATION_MANIFEST",
+          "rights": "PROJECT_DECLARED",
+          "actualVenue": false
+        },
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-005",
+      "name": "Sân cầu lông Demo Đà Nẵng 05",
+      "address": "12 Trịnh Công Sơn, Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "5cad55554f88a93a5421395d0a6353c847463c886b24e3d95fc681a4e376198a",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-005/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-005/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": {
+          "path": "/demo-facilities/demo-fac-005.svg",
+          "sha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+          "source": "PROJECT_ILLUSTRATION_MANIFEST",
+          "rights": "PROJECT_DECLARED",
+          "actualVenue": false
+        },
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-006",
+      "name": "Sân cầu lông Demo Đà Nẵng 06",
+      "address": "Đường số 6, KCN An Đồn, Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "505cbf1fa5813c24e5774fcec735a2e3c6b1553e0833c8124891594613778de8",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-006/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-006/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-006/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-007",
+      "name": "Sân cầu lông Demo Đà Nẵng 07",
+      "address": "2A Hòa Nam 6, Hòa Khánh, Đà Nẵng",
+      "sourceRowSha256": "1074b26c0adf4c9b1b100625ea7323c55a2ac4a609c4b248ade1e3f31761d978",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-007/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-007/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-007/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-007/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": {
+          "path": "/demo-facilities/demo-fac-007.svg",
+          "sha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+          "source": "PROJECT_ILLUSTRATION_MANIFEST",
+          "rights": "PROJECT_DECLARED",
+          "actualVenue": false
+        },
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-008",
+      "name": "Sân cầu lông Demo Đà Nẵng 08",
+      "address": "208 Nguyễn Lương Bằng, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "3f8c2630c21fe8cc621738c94423ec71195e8d69e1607d2c573c01c58c49ea27",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-008/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-008/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-008/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-008/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-008/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-009",
+      "name": "Sân cầu lông Demo Đà Nẵng 09",
+      "address": "116–120 Đô Đốc Lân, Hòa Xuân, Đà Nẵng",
+      "sourceRowSha256": "7d489128f727f70e81252381123dadde66986e3bf404bb3bffe332e22d5595f0",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-009/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-009/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-010",
+      "name": "Sân cầu lông Demo Đà Nẵng 10",
+      "address": "K120 Nguyễn Huy Tưởng, Hòa Minh, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "2105c6090d05ccf5b1a8b72ac223d329d43e463e88f73266af8405f2153d190d",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-010/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-010/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-010/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-011",
+      "name": "Sân cầu lông Demo Đà Nẵng 11",
+      "address": "534 Phạm Hùng, Hòa Phước, Đà Nẵng",
+      "sourceRowSha256": "eb340262c9f65e879694be2ff3af25ccf72d14b60d86c2f8d4a06d833c8142d3",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-011/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-011/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-011/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-011/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-012",
+      "name": "Sân cầu lông Demo Đà Nẵng 12",
+      "address": "187 Lê Trọng Tấn, An Khê, Đà Nẵng",
+      "sourceRowSha256": "5500e661530d0647e39de0a0e9a303795e789910cff1eb9a7ea4d18fa33c733c",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-012/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-012/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-012/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-012/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-012/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-013",
+      "name": "Sân cầu lông Demo Đà Nẵng 13",
+      "address": "122 Tôn Đản, An Khê, Đà Nẵng",
+      "sourceRowSha256": "87b9dd411e4fb7ebcb13d34b15ec814e672b61dd908d3f11517702201cb0a99c",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-013/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-013/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-014",
+      "name": "Sân cầu lông Demo Đà Nẵng 14",
+      "address": "194 Bế Văn Đàn, phường Chính Gián, quận Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "571f7633ff4131c78838f7155ac30ea916db34907736b4b1e87193a646cbc6c6",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-014/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-014/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-014/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-015",
+      "name": "Sân cầu lông Demo Đà Nẵng 15",
+      "address": "Nhà văn hóa Mân Quang, phường Hòa Quý, quận Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "7719eb5f5cdba810b88e1a184d99427c9f62e3e083aa31c123705be448dea247",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-015/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-015/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-015/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-015/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-016",
+      "name": "Sân cầu lông Demo Đà Nẵng 16",
+      "address": "108 Hoàng Minh Thảo, phường Hòa Khánh Nam, quận Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "257171de563b069fc34b8eecc34a25da2da1bafd5a77ee7e8f35b4d0fc2a5453",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-016/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-016/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-016/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-016/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-016/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-017",
+      "name": "Sân cầu lông Demo Đà Nẵng 17",
+      "address": "458 Nguyễn Tri Phương, phường Hòa Thuận Đông, quận Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "aecef35947f82dbbf15b756d008f6bfdc5225bdd8c332da4d16cb3736e1e42a2",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-017/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-017/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-018",
+      "name": "Sân cầu lông Demo Đà Nẵng 18",
+      "address": "An Bắc 2, phường Khuê Mỹ, quận Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "675fcad648f227659ea285dabac51951b0910bb2200b329a7cf5a7c334679be2",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-018/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-018/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-018/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": {
+          "path": "/demo-facilities/demo-fac-018.svg",
+          "sha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+          "source": "PROJECT_ILLUSTRATION_MANIFEST",
+          "rights": "PROJECT_DECLARED",
+          "actualVenue": false
+        },
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-019",
+      "name": "Sân cầu lông Demo Đà Nẵng 19",
+      "address": "107 Trường Chinh, phường Hòa Khê, quận Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "13b7c448a947444be79bb3d9ec515403ef2b0516c6402146fcd2f97bb76550e1",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-019/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-019/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-019/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-019/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-020",
+      "name": "Sân cầu lông Demo Đà Nẵng 20",
+      "address": "275 Nguyễn Tri Phương, phường Hòa Thuận Đông, quận Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "ed75b307e11c6e48c1e5bec4ac594b2a6ac4dfe36dc60bbc3182abdc7254664d",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-020/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-020/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-020/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-020/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-020/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-021",
+      "name": "Sân cầu lông Demo Đà Nẵng 21",
+      "address": "172 Đỗ Quỳ, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "1f7cc73508e1fbd6b8f4319cb5e1c856fd362e8b80cb1d4cfc70df9325a68969",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-021/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-021/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-022",
+      "name": "Sân cầu lông Demo Đà Nẵng 22",
+      "address": "207 Quách Thị Trang, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "94d039d23f69b465e1adbb2cd9eb7a8a933a6e0c8026e4267cafc449a6fdf995",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-022/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-022/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-022/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-023",
+      "name": "Sân cầu lông Demo Đà Nẵng 23",
+      "address": "Đường Ông Ích Khiêm, khu đô thị Đa Phước, phường Thanh Bình, quận Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "34033df83973660cd70f3d779f26360b0044eb6b7d1814fef6bad69b67acf095",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-023/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-023/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-023/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-023/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-024",
+      "name": "Sân cầu lông Demo Đà Nẵng 24",
+      "address": "39 Thanh Lương 19, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "bf2a4594da19dea7449caa522d0c4e34c8117a4ed4c8aad4c26670f53b850a6b",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-024/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-024/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-024/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-024/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-024/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-025",
+      "name": "Sân cầu lông Demo Đà Nẵng 25",
+      "address": "03 Lê Hiến Mai, phường Hòa Minh, quận Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "d3ec25b0887b1f2ea83563e97d03b64cc5d70d1298bf835f312569042eb186a3",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-025/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-025/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-026",
+      "name": "Sân cầu lông Demo Đà Nẵng 26",
+      "address": "101B Lê Hữu Trác, phường Phước Mỹ, quận Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "8af273008c8859210aa66ab970f3883d13f30c2c36fcfab9c727b65a80361983",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-026/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-026/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-026/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-027",
+      "name": "Sân cầu lông Demo Đà Nẵng 27",
+      "address": "07 Duy Tân, quận Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "1ec155202b5de1d6909280c3b89eab68366ccf460238cc39a07197b145cd021f",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-027/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-027/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-027/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-027/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-028",
+      "name": "Sân cầu lông Demo Đà Nẵng 28",
+      "address": "407 Phan Châu Trinh, phường Bình Thuận, quận Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "b0bd319575c7ad7b63decab0b52ab09e80f0bd10933aeb69150d099b4ab7e369",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-028/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-028/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-028/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-028/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-028/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-029",
+      "name": "Sân cầu lông Demo Đà Nẵng 29",
+      "address": "382 Ngũ Hành Sơn, phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "fae30386f0bb77e874c67b98533079b96aae06d5e6baccbd55cd38e3317fa3b3",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-029/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-029/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-030",
+      "name": "Sân cầu lông Demo Đà Nẵng 30",
+      "address": "36 Trần Duy Chiến, phường Mân Thái, quận Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "ea2ad7589ca2e8807eee3f81a71ee031425b23e902c34612cdd75f9aa47977eb",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-030/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-030/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-030/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-031",
+      "name": "Sân cầu lông Demo Đà Nẵng 31",
+      "address": "459 Tôn Đức Thắng, phường Hòa Khánh Nam, quận Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "9b37da48b7623e4e8b35d1a67a98e5059d8a03e29897d7405d3de400898b402f",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-031/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-031/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-031/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-031/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-032",
+      "name": "Sân cầu lông Demo Đà Nẵng 32",
+      "address": "102 Hoàng Văn Thái, Hòa Khánh Nam, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "b1c26c130515dc07869db780aa5f8db3fe0145ff693b9fa8f82eccb545df646d",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-032/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-032/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-032/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-032/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-032/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-033",
+      "name": "Sân cầu lông Demo Đà Nẵng 33",
+      "address": "85 Tôn Thất Dương Kỵ, Hòa Xuân, Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "f13dd7dfe1e83aad1542ea8aaa7cd8569106ad1bae9604477ba3a85e1e7db746",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-033/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-033/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-034",
+      "name": "Sân cầu lông Demo Đà Nẵng 34",
+      "address": "81C Lê Văn Hiến, Khuê Mỹ, Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "8e758f1e601f80c37006aaf1eddadcb7b46dd96410efc6516aec244286b3d3e3",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-034/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-034/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-034/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-035",
+      "name": "Sân cầu lông Demo Đà Nẵng 35",
+      "address": "Đối diện 01 Phạm Ngọc Mậu, An Khê, Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "27a95971e1370f03fa0c51d4a61fa523614d1888046dda408d4a228830d4b8c4",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-035/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-035/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-035/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-035/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-036",
+      "name": "Sân cầu lông Demo Đà Nẵng 36",
+      "address": "Cuối đường Phạm Hữu Nhật, Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "dad04cf198adb35db83b193c26117be94c680013cd0fc0a0343d4a2bfc898ced",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-036/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-036/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-036/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-036/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-036/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-037",
+      "name": "Sân cầu lông Demo Đà Nẵng 37",
+      "address": "44 Dũng Sĩ Thanh Khê, Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "d84c7ba4356cd548c1d8c5688f988d36c74ea5d3d55595c2db851cae8ca59809",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-037/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-037/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-038",
+      "name": "Sân cầu lông Demo Đà Nẵng 38",
+      "address": "45 Dũng Sĩ Thanh Khê, Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "16df08a0e9de444957e2b39fdadc1126a256a88ae16e10e66e51bf96c6470ab5",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-038/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-038/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-038/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-039",
+      "name": "Sân cầu lông Demo Đà Nẵng 39",
+      "address": "34 Đỗ Ngọc Du, Thanh Khê, Đà Nẵng",
+      "sourceRowSha256": "2f7cf2eefef3834e57ca285dd5ddf017cb61ea1a5f3169900007650d09d7af84",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-039/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-039/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-039/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-039/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-040",
+      "name": "Sân cầu lông Demo Đà Nẵng 40",
+      "address": "50B Nguyễn Du, Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "12f8a29d6b7e8ced7b01c9d139b1a9e9885c196fe86d2a3617334f2b0970a02c",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-040/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-040/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-040/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-040/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-040/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-041",
+      "name": "Sân cầu lông Demo Đà Nẵng 41",
+      "address": "642 Tôn Đức Thắng, Hòa Khánh, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "89bd78fd8b79beb15837a86fbebf861e86c8af45a04917c644b6ffecc11d559f",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-041/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-041/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-042",
+      "name": "Sân cầu lông Demo Đà Nẵng 42",
+      "address": "40 Hoàng Văn Thái, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "110b79f2a22d19ecfd7849bd040b42f381039db4099b7a68575c51418acd8bac",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-042/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-042/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-042/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-043",
+      "name": "Sân cầu lông Demo Đà Nẵng 43",
+      "address": "01A Dương Loan, Hòa Xuân, Cẩm Lệ, Đà Nẵng",
+      "sourceRowSha256": "d0d104d1e17f992f1e3715429dcb6a4c79937f1032830253a7fa0469e729041e",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-043/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-043/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-043/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-043/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-044",
+      "name": "Sân cầu lông Demo Đà Nẵng 44",
+      "address": "25 Hồ Hán Trương, Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "545e6e0558d115ad7cfaa0ee116327e80999258517a136e367330e46332e0ace",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-044/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-044/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-044/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-044/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-044/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-045",
+      "name": "Sân cầu lông Demo Đà Nẵng 45",
+      "address": "132 Tô Hiến Thành, Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "e13c506935234c95dd6fe578c21119873becdc327017801767d1563eda24195e",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-045/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-045/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-046",
+      "name": "Sân cầu lông Demo Đà Nẵng 46",
+      "address": "17 Bàu Năng 11, Hòa Khánh, Liên Chiểu, Đà Nẵng",
+      "sourceRowSha256": "57c2a9796259d21d8d1248e381acd795aa58f7df171b370268cee94e7d2259ad",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-046/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-046/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-046/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 70000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-047",
+      "name": "Sân cầu lông Demo Đà Nẵng 47",
+      "address": "01A Phan Đăng Lưu, Hòa Cường, Đà Nẵng",
+      "sourceRowSha256": "4fd306bd17086176843d0d3daef951eedcdb529817e54d90810b47e26ca8a672",
+      "courtCount": 4,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-047/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-047/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-047/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-047/court/4",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 80000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badminton_court_in_open_area.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+        "claimedLicense": "CC0 1.0",
+        "author": "Jishnu12684",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-048",
+      "name": "Sân cầu lông Demo Đà Nẵng 48",
+      "address": "01B Trần Văn Đán, Ngũ Hành Sơn, Đà Nẵng",
+      "sourceRowSha256": "e6a1a9c79df1d03431cd4bc9711d60e37cf59ea23e2829236589a10dc625d7b9",
+      "courtCount": 5,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-048/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-048/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-048/court/3",
+          "name": null
+        },
+        {
+          "ordinal": 4,
+          "externalKey": "DEMO-FAC-048/court/4",
+          "name": null
+        },
+        {
+          "ordinal": 5,
+          "externalKey": "DEMO-FAC-048/court/5",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 90000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Badminton_courts.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Wengh",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-049",
+      "name": "Sân cầu lông Demo Đà Nẵng 49",
+      "address": "35 Trần Quang Diệu, Sơn Trà, Đà Nẵng",
+      "sourceRowSha256": "bc8e3c0e0fe136a99b851a69ebf40af881dbc8abd925c26a1e69a9bc2504988d",
+      "courtCount": 2,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-049/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-049/court/2",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 100000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/7/78/Indoor_badminton_court.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Alanands3",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    },
+    {
+      "externalKey": "DEMO-FAC-050",
+      "name": "Sân cầu lông Demo Đà Nẵng 50",
+      "address": "04 Lê Duẩn, Hải Châu, Đà Nẵng",
+      "sourceRowSha256": "9801655f3f089306cb5238df9b76dd4903cd0ef3d8210947a57989adfba59e4f",
+      "courtCount": 3,
+      "courts": [
+        {
+          "ordinal": 1,
+          "externalKey": "DEMO-FAC-050/court/1",
+          "name": null
+        },
+        {
+          "ordinal": 2,
+          "externalKey": "DEMO-FAC-050/court/2",
+          "name": null
+        },
+        {
+          "ordinal": 3,
+          "externalKey": "DEMO-FAC-050/court/3",
+          "name": null
+        }
+      ],
+      "proposedOwnerExternalKey": null,
+      "ownerVerification": "MISSING",
+      "contact": null,
+      "contactVerification": "UNVERIFIED_SOURCE_PLACEHOLDERS",
+      "demoHours": {
+        "open": "06:00",
+        "close": "22:00"
+      },
+      "demoHourlyPriceVnd": 60000,
+      "verifiedHours": null,
+      "verifiedPricing": null,
+      "bookingTerms": null,
+      "termsConfiguration": "MISSING",
+      "assignedImages": [],
+      "imageReview": {
+        "sourceIllustration": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Badminton_Court_at_IITD.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+        "claimedLicense": "CC BY-SA 4.0",
+        "author": "Ruturajpol",
+        "localAssetSha256": null,
+        "projectIllustration": null,
+        "mappingStatus": "REVIEW_REQUIRED",
+        "rights": "REVIEW_REQUIRED"
+      },
+      "missing": [
+        "ADDRESS_PROVENANCE_REVIEW",
+        "OWNER_ASSIGNMENT_REQUIRED",
+        "TERMS_REQUIRED",
+        "LOCAL_IMAGE_MAPPING_REQUIRED",
+        "IMAGE_RIGHTS_REVIEW"
+      ],
+      "bookingEligibility": "PREVIEW_ONLY",
+      "importEligible": false,
+      "productionPublicationEligible": false
+    }
+  ],
+  "imageCandidates": [
+    {
+      "filename": "01.webp",
+      "sha256": "c18b40180dba094224baa77e9904f30a58fd84682de950f8914e2717ad944ba1",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "02.webp",
+      "sha256": "986025ecd72dae295aa19b963af9f8a2ec2852623c554f790858c08c2b86dfce",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "03.webp",
+      "sha256": "54d48ad3bbdfeeb6bff027673a7ac47913998858011f34cdd4b1a79156fb6ee2",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "04.webp",
+      "sha256": "07463922387f1c40a308db50c3d698a4e2e64dcd9295c26b2084597ca3c102e1",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "05.webp",
+      "sha256": "70c054f16fd41c2fe1a398c29feafd1ac6749d22ba4b4881aa0682776021b1af",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "06.webp",
+      "sha256": "da005729470b575c34f34bc0d84df527e772cb836b33d17174d725d4dc3d1524",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "07.webp",
+      "sha256": "304b7bdcba75c543c4fe238054a08fa12d78c6975e9abff0e6208c0f18ada607",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "08.webp",
+      "sha256": "53505868a08d1a01735d1fdaa47d1e4863cb1fa60c2538505705c3f1e87bff7e",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "09.webp",
+      "sha256": "0fdb2342214ce8226ef5da92aa3ca49a4a0e711ad35cae728489a5e560511ee1",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "10.webp",
+      "sha256": "76f45fbf268db14647ae000920735a52a1b4bc1da861d0c4eebc786e606c20b1",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "11.webp",
+      "sha256": "533600850a323af70f3969db73cbdf056431785e00279e49ef9eddff50276e99",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "12.webp",
+      "sha256": "86beca456bb347aec9fc19e5cc11909bbc68daf76815bcb6bc9e3a9b4aed2ee4",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "13.webp",
+      "sha256": "6b76cab39fb6cdd1db18d8feb491299a5be60d34563bd47be042fc863a6f48c0",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "14.webp",
+      "sha256": "4d11b8945ed9faf5c1aa5fd196ae987f960d525515fe16348fe3ced72f157afe",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "15.webp",
+      "sha256": "7632fdfa2271125e52367e1169a2262511eae8d37e456eaef11b0527b0c93283",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "16.webp",
+      "sha256": "ecbf3a33f706d633d8e081599e1536bf4df8f978de57f3d1309e65e96b7446fd",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "17.webp",
+      "sha256": "fd49c24e5520519d47f6e0f91978f70c40c1e8dc041a39e7f22a3c6b02a27a3a",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "18.webp",
+      "sha256": "254519bb5f52e9d666c77ba845c06c0a3ccd7556b33d7b746deec3cd7e5aea04",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "19.webp",
+      "sha256": "a01c667ed9d96382d82b4c9ff3059d0a56cee1ebad08ebb46220195cd13c47ba",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "20.webp",
+      "sha256": "4d9587dc555b54a98d3441403bab0f5204fcc0f4fd9d60dbb6958a196980383d",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "21.webp",
+      "sha256": "ccde954ee7a1e0a99bd9533e3f1ec4120959fabd12eb283f746400f010ab4393",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "22.webp",
+      "sha256": "e14530a4fed2840ee22ae21f8091c7f3225b7140ed44f20a81d37ed5c99dcc44",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "23.webp",
+      "sha256": "34ffbd84b0fe75f17f81a030e60e1530ac1a2aaca53a09dcd399146461dd9ddb",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "24.webp",
+      "sha256": "efa485ffb79d2da39dbdec7fb5387e7ed022cab868c6d56c041718f263d04636",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "25.webp",
+      "sha256": "f6a089791cb7afd804ecc42b28cc4a9ec92117ca338320259bd65efdad635c69",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "26.webp",
+      "sha256": "27fd7afeda7c0f5423381ee2b3d08985d98bf1b1949956667d4ff17b3743184e",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "27.webp",
+      "sha256": "b501675b3198e904251b21031a396abdc84387552fee269338d2f4338d8ba01f",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "28.webp",
+      "sha256": "d17f854f0287c932ae6cdfbcd9a0e50b4905c0193b594f4b4a540f0f9bef139e",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "29.webp",
+      "sha256": "814463a866653cda5da9c5e347b6fec13c09faee9f04e20edb0173eb51028d78",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "30.webp",
+      "sha256": "4392f92ae7f0e9c3c5416fdd06c4b556d09515784658e7e4e97f07ecea86589d",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "31.webp",
+      "sha256": "9bc81632681b4f81cb7511a39cdbc9af52b2352dfd42000bd90de27bba4b2146",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "32.webp",
+      "sha256": "cc60d0342f3f3da2d7c254ed1d1a1887b6abaf79c7ec035b05561c23bc138bec",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "33.webp",
+      "sha256": "0ce9d011d786760f7d999fac4d93dae818b854d2edd09d678810dffe8500f301",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "34.webp",
+      "sha256": "6ab21fe51dc69f3a08a55c4dfbae2d91d9084dbc1857817e9023f305545034c8",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "35.webp",
+      "sha256": "5de143c861fa885e6a0fa79db45c28e748dd2d81037c2131a758bb07775977d5",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "36.webp",
+      "sha256": "2688924464ce2af776245e34ebb409de14a97c1e587158268f58add6ce977b7d",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "37.webp",
+      "sha256": "3388fef0e88273b1ae33c6e4508001bd5bc1dfc17a775e5afc2551b4aa63259c",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "38.webp",
+      "sha256": "c3b05576d033463c2682b7e7d0c726ff1f91b12d1fef3ec1a9c9a6795ef988d5",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "39.webp",
+      "sha256": "d08bca96726288153b07260bd73c00bc3c6f98df549c4fb07777171478cdc7f9",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "40.webp",
+      "sha256": "ee7cb2b86e336dd76380494fd47e09a206074b57ad48c50f88fbd74bf9136ff9",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "41.webp",
+      "sha256": "a0f521c2d90d28d2e7aa407633a989ee2b710a16e945ddc7aa7ad3268caf8204",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "42.webp",
+      "sha256": "89b1150290666461fc1ca2cff53a503a70a29d4c49a0f3833fd644009c6fb9f5",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "43.webp",
+      "sha256": "456ac228587bd176c194c1073fb389c52b46dbc62d658edd9e9c3744fadc9b57",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "44.webp",
+      "sha256": "7161fce9556006c885a150aabb8696c25a0dd9b18d56e04d626350358a603003",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "45.webp",
+      "sha256": "680f16773c8dcd90643fb6073bf41f059a3012c28306f8d91a6727c9e2a8691f",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    },
+    {
+      "filename": "46.webp",
+      "sha256": "1b0149ac57b1443216241374b6ce68fa7dca91ba2871d40e7e61ccb0eac9b5af",
+      "format": "WEBP",
+      "source": null,
+      "rights": "REVIEW_REQUIRED"
+    }
+  ]
+}

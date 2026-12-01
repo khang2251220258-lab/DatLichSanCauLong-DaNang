@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "facilities": [
+    {
+      "source_key": "public-fixture-01",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": {
+        "name": "Cơ sở mô phỏng 01",
+        "address": "Địa chỉ mô phỏng 01, Phường Hải Châu",
+        "district": "Phường Hải Châu",
+        "latitude": null,
+        "longitude": null,
+        "phone": "0000000001",
+        "description": "Dữ liệu mô phỏng phục vụ đồ án. Tên, địa chỉ và số điện thoại được tổng hợp từ nguồn công khai; giờ hoạt động, sân con và giá bên dưới không đại diện vận hành thực tế. Không chuyển tiền thật.",
+        "opening_time": "06:00",
+        "closing_time": "22:00"
+      },
+      "provenance": {
+        "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/01", "accessed_at": "2026-12-01" }
+        ],
+        "verified_fields": ["name", "address", "district", "phone"]
+      },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "opening_time", "closing_time", "courts", "price_rules"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Cấu hình mô phỏng, không phản ánh số sân thực tế." }, { "name": "Sân demo 2", "description": "Cấu hình mô phỏng, không phản ánh số sân thực tế." }],
+      "price_rules": [{ "start_time": "06:00", "end_time": "22:00", "hourly_rate": 80000 }],
+      "amenity_names": [],
+      "images": []
+    },
+    {
+      "source_key": "public-fixture-02",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": { "name": "Cơ sở mô phỏng 02", "address": "Địa chỉ mô phỏng 02, Phường Hòa Xuân", "district": "Phường Hòa Xuân", "latitude": null, "longitude": null, "phone": "0000000002", "description": "Dữ liệu mô phỏng phục vụ đồ án. Thông tin vận hành và giá không đại diện cơ sở thật. Không chuyển tiền thật.", "opening_time": "06:00", "closing_time": "22:00" },
+      "provenance": { "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/02", "accessed_at": "2026-12-01" }
+        ], "verified_fields": ["name", "address", "district", "phone"] },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "opening_time", "closing_time", "courts", "price_rules"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 2", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 3", "description": "Cấu hình mô phỏng." }],
+      "price_rules": [{ "start_time": "06:00", "end_time": "16:00", "hourly_rate": 70000 }, { "start_time": "16:00", "end_time": "22:00", "hourly_rate": 90000 }],
+      "amenity_names": [], "images": []
+    },
+    {
+      "source_key": "public-fixture-03",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": { "name": "Cơ sở mô phỏng 03", "address": "Địa chỉ mô phỏng 03, Phường Hòa Khánh", "district": "Phường Hòa Khánh", "latitude": null, "longitude": null, "phone": "0000000003", "description": "Dữ liệu mô phỏng phục vụ đồ án. Không phải kênh đặt sân chính thức và không chuyển tiền thật.", "opening_time": "05:00", "closing_time": "22:00" },
+      "provenance": { "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/03", "accessed_at": "2026-12-01" }
+        ], "verified_fields": ["name", "address", "district", "phone", "opening_time", "closing_time", "courts", "price_rules"] },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "courts"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Tên sân con dùng cho demo." }, { "name": "Sân demo 2", "description": "Tên sân con dùng cho demo." }, { "name": "Sân demo 3", "description": "Tên sân con dùng cho demo." }, { "name": "Sân demo 4", "description": "Tên sân con dùng cho demo." }, { "name": "Sân demo 5", "description": "Tên sân con dùng cho demo." }, { "name": "Sân demo 6", "description": "Tên sân con dùng cho demo." }],
+      "price_rules": [{ "start_time": "05:00", "end_time": "16:00", "hourly_rate": 65000 }, { "start_time": "16:00", "end_time": "22:00", "hourly_rate": 85000 }],
+      "amenity_names": [], "images": []
+    },
+    {
+      "source_key": "public-fixture-04",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": { "name": "Cơ sở mô phỏng 04", "address": "Địa chỉ mô phỏng 04, Phường Thanh Khê", "district": "Phường Thanh Khê", "latitude": null, "longitude": null, "phone": "0000000004", "description": "Dữ liệu mô phỏng phục vụ đồ án. Thông tin vận hành và giá không đại diện cơ sở thật. Không chuyển tiền thật.", "opening_time": "06:00", "closing_time": "22:00" },
+      "provenance": { "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/04", "accessed_at": "2026-12-01" }
+        ], "verified_fields": ["name", "address", "district", "phone"] },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "opening_time", "closing_time", "courts", "price_rules"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 2", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 3", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 4", "description": "Cấu hình mô phỏng." }],
+      "price_rules": [{ "start_time": "06:00", "end_time": "22:00", "hourly_rate": 60000 }],
+      "amenity_names": [], "images": []
+    },
+    {
+      "source_key": "public-fixture-05",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": { "name": "Cơ sở mô phỏng 05", "address": "Địa chỉ mô phỏng 05, Phường An Khê", "district": "Phường An Khê", "latitude": null, "longitude": null, "phone": "0000000005", "description": "Dữ liệu mô phỏng phục vụ đồ án. Thông tin vận hành và giá không đại diện cơ sở thật. Không chuyển tiền thật.", "opening_time": "06:00", "closing_time": "22:00" },
+      "provenance": { "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/05", "accessed_at": "2026-12-01" }
+        ], "verified_fields": ["name", "address", "district", "phone"] },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "opening_time", "closing_time", "courts", "price_rules"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 2", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 3", "description": "Cấu hình mô phỏng." }],
+      "price_rules": [{ "start_time": "06:00", "end_time": "22:00", "hourly_rate": 80000 }],
+      "amenity_names": [], "images": []
+    },
+    {
+      "source_key": "public-fixture-06",
+      "mode": "DEMO_CATALOG",
+      "existing_owner_user_id": "298",
+      "facility": { "name": "Cơ sở mô phỏng 06", "address": "Địa chỉ mô phỏng 06, Phường Hòa Cường", "district": "Phường Hòa Cường", "latitude": null, "longitude": null, "phone": "0000000006", "description": "Dữ liệu mô phỏng phục vụ đồ án. Thông tin vận hành và giá không đại diện cơ sở thật. Không chuyển tiền thật.", "opening_time": "06:00", "closing_time": "22:00" },
+      "provenance": { "sources": [
+          { "title": "Dữ liệu fixture tổng hợp. Tên, địa chỉ và điện thoại được đối chiếu với fixture mô phỏng.", "url": "https://fixtures.example.invalid/facilities/06", "accessed_at": "2026-12-01" }
+        ], "verified_fields": ["name", "address", "district", "phone"] },
+      "simulation": { "label": "Dữ liệu mô phỏng phục vụ đồ án", "fields": ["name", "address", "phone", "description", "opening_time", "closing_time", "courts", "price_rules"] },
+      "courts": [{ "name": "Sân demo 1", "description": "Cấu hình mô phỏng." }, { "name": "Sân demo 2", "description": "Cấu hình mô phỏng." }],
+      "price_rules": [{ "start_time": "06:00", "end_time": "22:00", "hourly_rate": 70000 }],
+      "amenity_names": [], "images": []
+    }
+  ]
+}

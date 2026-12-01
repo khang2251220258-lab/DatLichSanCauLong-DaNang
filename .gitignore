@@ -1,0 +1,30 @@
+node_modules
+.env
+.env.*
+!.env.example
+# Local/staging database certificates
+backend/certs/supabase-staging-ca.crt
+dist
+build
+coverage
+*.log
+.DS_Store
+*.tmp
+*.temp
+backend/.booking-v3-rehearsal/
+backend/.booking-v3-demo/
+
+# Local release/build validation outputs (never source release inputs)
+/*-build-temp-*/
+/frontend/dist-quarantine-*/
+/phase5b3a-validation-*/
+/artifacts/
+
+# Local graduation evidence and operator-supplied media stay outside releases
+/50_anh_cau_long/
+/bao-cao-do-an/
+
+# Guarded runtime manifests/checkpoints are local evidence and may contain
+# environment identity metadata. Keep source scripts, never their runtime output.
+/backend.booking-v3-demo/
+/backend.booking-v3-rehearsal/

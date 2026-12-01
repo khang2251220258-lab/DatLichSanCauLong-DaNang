@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ảnh minh họa sân cầu lông Demo Đà Nẵng 07</title><desc id="desc">Đồ họa vector sân cầu lông trong nhà với khán đài.</desc>
+  <rect width="1600" height="900" fill="#f4faf6"/><path d="M0 0h1600v360H0z" fill="#d8eee1"/><path d="M0 360h1600v540H0z" fill="#1b6743"/>
+  <g fill="#86b99a"><path d="M0 300h350v250H0z"/><path d="M1250 300h350v250h-350z"/></g><g stroke="#f7fff9" stroke-width="10" fill="none"><rect x="350" y="420" width="900" height="410"/><path d="M800 420v410M350 625h900M520 420v410M1080 420v410"/></g>
+  <path d="M300 585h1000" stroke="#183d2e" stroke-width="12"/><path d="M300 570h1000" stroke="#fff" stroke-width="5" stroke-dasharray="15 10"/>
+  <g fill="#fff1b8"><circle cx="270" cy="140" r="38"/><circle cx="620" cy="140" r="38"/><circle cx="980" cy="140" r="38"/><circle cx="1330" cy="140" r="38"/></g>
+</svg>

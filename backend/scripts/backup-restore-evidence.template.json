@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "NOT_VERIFIED",
+  "production_project_ref": "bbjziuzimhvqqxzmsenq",
+  "staging_project_ref": "REPLACE_WITH_ISOLATED_STAGING_REF",
+  "encrypted": false,
+  "pg_restore_list_verified": false,
+  "restore_verified": false,
+  "identity_isolated": false,
+  "includes_schema": false,
+  "includes_data": false,
+  "includes_migrations": false,
+  "includes_functions_triggers_sequences_constraints": false,
+  "backup_sha256": "REPLACE_WITH_64_HEX_AFTER_BACKUP",
+  "restore_source_backup_sha256": "REPLACE_WITH_SAME_VERIFIED_HASH",
+  "verified_at": null
+}

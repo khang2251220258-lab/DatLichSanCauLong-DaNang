@@ -1,0 +1,12 @@
+.demo-main-section { margin-top:56px; padding-top:34px; border-top:2px solid #dfe7e2; }
+.demo-main-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:20px; }
+.demo-main-heading p { margin:0; color:#28754a; font-size:.76rem; font-weight:850; letter-spacing:.14em; }
+.demo-main-heading h2 { margin:5px 0; }
+.demo-main-heading strong { padding:7px 10px; border-radius:8px; background:#ffe9a8; color:#694d00; }
+.demo-price-filters { display:grid; grid-template-columns:1fr 1fr auto; gap:12px; align-items:end; margin:20px 0; padding:16px; border:1px solid #dfe7e2; border-radius:12px; background:#fff; }
+.demo-price-filters label { display:grid; gap:6px; font-weight:700; }
+.demo-price-filters input { min-height:42px; padding:7px 10px; border:1px solid #cfd9d3; border-radius:8px; }
+.demo-amenities { color:#68756e; font-size:.82rem; }
+.demo-detail-image { max-width:640px; margin:24px 0; aspect-ratio:2.2; }
+@media (max-width:700px) { .demo-main-heading { display:grid; } .demo-main-heading strong { width:max-content; } .demo-price-filters { grid-template-columns:1fr; } }
+.demo-main-section{margin-top:64px;padding:34px 0 8px;border-top:1px solid #cfdfd5}.demo-main-heading strong{border-radius:999px}.demo-price-filters{border-radius:16px;box-shadow:0 8px 24px rgba(18,61,42,.05)}

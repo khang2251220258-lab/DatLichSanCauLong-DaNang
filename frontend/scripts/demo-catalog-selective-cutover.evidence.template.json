@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": null,
+  "verification_mode": "GUARDED_READ_ONLY_AND_PUBLIC_API",
+  "dataset_sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+  "import_approval_id": "43c5671d-6e34-41e5-868c-5b2d39d7a0a0",
+  "verified_at": null,
+  "database": {
+    "name": "booking_v3_demo",
+    "oid": "17552",
+    "fingerprint": "692edee3a38679452446790d"
+  },
+  "protected_historical_graph": {
+    "verified": false,
+    "fingerprint": null
+  },
+  "database_snapshot_consistent": false,
+  "database_writes": "NONE",
+  "records": [
+    { "demo_id": "DEMO-FAC-005", "facility_id": "6", "database_status": null, "public_list_status": null, "public_detail_status": null, "public_list_verified": false, "public_detail_verified": false },
+    { "demo_id": "DEMO-FAC-002", "facility_id": "3", "database_status": null, "public_list_status": null, "public_detail_status": null, "public_list_verified": false, "public_detail_verified": false },
+    { "demo_id": "DEMO-FAC-007", "facility_id": "7", "database_status": null, "public_list_status": null, "public_detail_status": null, "public_list_verified": false, "public_detail_verified": false },
+    { "demo_id": "DEMO-FAC-004", "facility_id": "5", "database_status": null, "public_list_status": null, "public_detail_status": null, "public_list_verified": false, "public_detail_verified": false },
+    { "demo_id": "DEMO-FAC-018", "facility_id": "18", "database_status": null, "public_list_status": null, "public_detail_status": null, "public_list_verified": false, "public_detail_verified": false }
+  ]
+}

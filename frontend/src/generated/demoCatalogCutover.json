@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dataset_sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+  "verified": true,
+  "verification_mode": "GUARDED_READ_ONLY_AND_PUBLIC_API",
+  "import_approval_id": "43c5671d-6e34-41e5-868c-5b2d39d7a0a0",
+  "verified_at": "2026-11-07T11:28:07.678Z",
+  "records": [
+    {
+      "demo_id": "DEMO-FAC-005",
+      "facility_id": "6",
+      "database_status": "ACTIVE",
+      "public_active_verified": true,
+      "public_list_verified": true,
+      "public_detail_verified": true
+    }
+  ]
+}

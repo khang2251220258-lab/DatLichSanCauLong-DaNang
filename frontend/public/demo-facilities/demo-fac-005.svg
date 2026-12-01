@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ảnh minh họa sân cầu lông Demo Đà Nẵng 05</title><desc id="desc">Đồ họa vector sân cầu lông trong nhà, không phải ảnh chụp cơ sở thực tế.</desc>
+  <defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e9f8ef"/><stop offset="1" stop-color="#b9ddc8"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#25764d"/><stop offset="1" stop-color="#0f4a31"/></linearGradient></defs>
+  <rect width="1600" height="900" fill="#f6fbf8"/><path d="M0 0h1600v390L800 210 0 390z" fill="url(#wall)"/><path d="M0 390h1600v510H0z" fill="url(#floor)"/>
+  <g stroke="#fff" stroke-width="12" fill="none" opacity=".92"><path d="M170 820 420 440h760l250 380z"/><path d="M360 820 525 440M1240 820 1075 440M800 440v380M255 690h1090"/></g>
+  <path d="M185 575h1230" stroke="#d6f1df" stroke-width="9"/><path d="M800 520v110" stroke="#173d2c" stroke-width="10"/><ellipse cx="800" cy="522" rx="30" ry="12" fill="#fff"/><path d="m800 521 21-71" stroke="#fff" stroke-width="6"/>
+  <g fill="#fff6c9"><circle cx="260" cy="170" r="34"/><circle cx="520" cy="135" r="34"/><circle cx="1080" cy="135" r="34"/><circle cx="1340" cy="170" r="34"/></g>
+</svg>

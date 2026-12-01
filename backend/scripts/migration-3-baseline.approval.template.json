@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "kind": "BOOKING_V3_MIGRATION_3_BASELINE_APPROVAL",
+  "status": "NOT_APPROVED",
+  "manifest_sha256": "REPLACE_AFTER_INDEPENDENT_REVIEW",
+  "catalog_sha256": "REPLACE_AFTER_INDEPENDENT_REVIEW",
+  "repository_commit": "REPLACE_AFTER_INDEPENDENT_REVIEW",
+  "source_provenance_sha256": "REPLACE_AFTER_INDEPENDENT_REVIEW",
+  "reviewed_at": null,
+  "declaration": "NOT_APPROVED"
+}

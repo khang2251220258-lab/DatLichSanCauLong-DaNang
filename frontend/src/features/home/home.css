@@ -1,0 +1,71 @@
+@import "./fonts/fonts.css";
+
+.home-page {
+  --home-green: var(--color-brand);
+  --home-display: "Plus Jakarta Sans", "Be Vietnam Pro", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #0b1926;
+  color: #1e293b;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+.home-main {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 280px);
+  flex: 1;
+  overflow: hidden;
+  padding: 80px 24px;
+  background: linear-gradient(to bottom right,#063729,#094d39,#0d6349);
+  color: #fff;
+}
+.home-main::before { content: ""; pointer-events: none; position: absolute; left: 50%; top: 50%; width: 680px; height: 340px; transform: translate(-50%,-50%); border-radius: 50%; background: rgb(52 211 153 / .2); filter: blur(120px); }
+.home-court-lines { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .12; pointer-events: none; }
+.home-search-section { position: relative; width: min(100%,920px); min-width: 0; }
+.home-search-intro { text-align: center; margin-bottom: 40px; }
+.home-search-intro > p { display: inline-block; margin: 0 0 16px; padding: 4px 14px; border-radius: 999px; border: 1px solid rgb(255 255 255 / .15); background: rgb(255 255 255 / .1); color: #6ee7b7; font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+.home-search-intro h1 { margin: 0; font: 800 48px/1.18 var(--home-display); letter-spacing: -.025em; color: #fff; }
+.home-search-intro h1 span { color: #6ee7b7; }
+.home-search-intro strong { display: block; margin: 14px auto 0; max-width: 672px; font-size: 16px; font-weight: 400; line-height: 1.625; color: rgb(209 250 229 / .85); }
+.home-search { padding: 32px; border: 1px solid rgb(255 255 255 / .8); border-radius: 16px; background: #fff; color: #1e293b; box-shadow: 0 20px 50px rgb(4 47 36 / .35); }
+.home-search-fields { display: grid; gap: 20px; }
+.home-search-row { display: grid; gap: 20px; }
+.home-identity { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.home-schedule { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.home-search-row label { position: relative; display: grid; min-width: 0; gap: 8px; font-size: 13px; font-weight: 600; color: #334155; }
+.home-search-row label svg { position: absolute; bottom: 15px; left: 14px; width: 16px; height: 16px; color: #94a3b8; pointer-events: none; }
+.home-search-row label:focus-within svg { color: var(--home-green); }
+.home-search-row :is(input,select) { min-width: 0; width: 100%; height: 46px; padding: 0 14px 0 40px; border: 1px solid var(--color-border); border-radius: 12px; background-color: var(--color-page); color: var(--color-neutral-900); font: 600 14px "Be Vietnam Pro",system-ui,sans-serif; }
+.home-search-row select { appearance: none; padding-right: 36px; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364758b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 16px; }
+.home-search-row input::placeholder { color: #94a3b8; font-weight: 500; }
+.home-search-row :is(input,select):hover { background-color: #f1f5f9; }
+.home-search-row :is(input,select):focus { outline: none; border-color: var(--home-green); background-color: white; box-shadow: 0 0 0 4px rgb(16 185 129 / .15); }
+.home-search-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 20px; padding-top: 16px; border-top: 1px solid #f1f5f9; }
+.home-search-actions button { min-height: 42px; padding: 8px 20px; border: 1px solid var(--color-border); border-radius: 12px; background: white; color: #334155; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.home-search-actions .home-clear:hover { background: var(--color-page); }
+.home-search-actions .home-submit { padding-inline: 28px; border-color: transparent; background: #047857; color: white; box-shadow: 0 4px 8px rgb(5 150 105 / .25); }
+.home-search-actions .home-submit:hover { background: #065f46; }
+.home-submit span { display: inline-block; margin-left: 4px; transition: transform .2s; }
+.home-submit:hover span { transform: translateX(4px); }
+.home-search-error { margin: 12px 0 0; color: #b91c1c; font-size: 14px; }
+
+@media (max-width: 767px) {
+  .home-identity { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 639px) {
+  .home-main { padding: 56px 16px; }
+  .home-search { padding: 24px; }
+  .home-search-fields, .home-search-row { gap: 16px; }
+  .home-schedule { grid-template-columns: minmax(0,1fr); }
+  .home-search-intro { margin-bottom: 32px; }
+  .home-search-intro h1 { font-size: 30px; }
+  .home-search-intro strong { font-size: 14px; }
+  .home-search-actions { flex-direction: column; }
+  .home-search-actions button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-submit span { transition: none; }
+}

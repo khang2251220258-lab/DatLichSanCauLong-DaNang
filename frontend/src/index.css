@@ -1,0 +1,14 @@
+﻿:root { font-family: "Be Vietnam Pro", system-ui, sans-serif; color: #1e293b; background: #f8fafc; line-height: 1.6; }
+body { margin: 0; min-width: 320px; }
+* { box-sizing: border-box; }
+.route-loading { min-height: 45vh; display: grid; place-items: center; padding: 2rem; color: #52645b; }
+.route-loading p { margin: 0; font-weight: 650; }
+
+:where(button, input, select, textarea) { font-family: inherit; }
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+:is(.ow-main, .af-main) :is(input:not([type=checkbox], [type=radio], [type=file]), select, textarea) {
+  border-radius: var(--radius-md);
+  max-width: 100%;
+}
+:is(.ow-main, .af-main) :is(th, td) { overflow-wrap: anywhere; }

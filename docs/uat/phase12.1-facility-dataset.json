@@ -1,0 +1,48 @@
+{
+  "purpose": "PHASE_12_1_DISPOSABLE_LOOPBACK_WEBSITE_UAT",
+  "importAuthorized": false,
+  "source": {
+    "path": "data/bo_du_lieu_50_san_cau_long_da_nang_demo.csv",
+    "sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+    "facilities": 50,
+    "courts": 173
+  },
+  "previewCatalog": {
+    "path": "frontend/src/generated/demoCatalog.json",
+    "databaseImport": false,
+    "eligibility": "PREVIEW_ONLY",
+    "classification": "SYNTHETIC_GRADUATION_DEMO",
+    "illustrationMap": "frontend/src/generated/demoFacilityIllustrations.json",
+    "unreviewedImages": "HOLD"
+  },
+  "operationalFixtures": [
+    {
+      "key": "UAT12-BOOKABLE-01",
+      "configurationReference": "DEMO-FAC-002",
+      "displayName": "[UAT mô phỏng] Cơ sở kiểm thử 01",
+      "address": "Địa chỉ mô phỏng UAT, Phường Hải Châu",
+      "district": "Phường Hải Châu",
+      "owner": {
+        "role": "OWNER",
+        "email": "owner.uat@example.invalid",
+        "provisioningSource": "ADMIN_PROVISIONED",
+        "provisionedBy": "phase12-admin@example.invalid"
+      },
+      "phone": "0000000010",
+      "zalo": null,
+      "contactUse": "Dữ liệu liên hệ mô phỏng cho UAT cô lập. Không liên hệ bên ngoài.",
+      "terms": "Dữ liệu mô phỏng cho UAT local. Không gọi số minh họa hoặc chuyển tiền. Khách gửi yêu cầu, chủ sân kiểm thử xác nhận thủ công.",
+      "openingTime": "06:00",
+      "closingTime": "22:00",
+      "hourlyPriceVnd": 80000,
+      "pricingCoverage": "ALL_ENABLED_DAYS_DURING_OPENING_HOURS",
+      "courts": ["Sân UAT 1", "Sân UAT 2", "Sân UAT 3"],
+      "amenities": [],
+      "illustration": {
+        "path": "/demo-facilities/demo-fac-002.svg",
+        "delivery": "LOCAL_FRONTEND_ONLY",
+        "label": "Ảnh minh họa"
+      }
+    }
+  ]
+}

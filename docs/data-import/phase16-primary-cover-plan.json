@@ -1,0 +1,923 @@
+{
+  "version": 1,
+  "referenceManifestSha256": "25c11dd27533fcd44026a046c1fb5ca34fff15f32e47ddc37bc5c9581450b678",
+  "referenceSources": 4,
+  "webpInventory": [
+    {
+      "file": "01.webp",
+      "bytes": 515058,
+      "width": 1200,
+      "height": 900,
+      "sha256": "c18b40180dba094224baa77e9904f30a58fd84682de950f8914e2717ad944ba1"
+    },
+    {
+      "file": "02.webp",
+      "bytes": 350770,
+      "width": 1200,
+      "height": 900,
+      "sha256": "986025ecd72dae295aa19b963af9f8a2ec2852623c554f790858c08c2b86dfce"
+    },
+    {
+      "file": "03.webp",
+      "bytes": 377120,
+      "width": 1200,
+      "height": 900,
+      "sha256": "54d48ad3bbdfeeb6bff027673a7ac47913998858011f34cdd4b1a79156fb6ee2"
+    },
+    {
+      "file": "04.webp",
+      "bytes": 355744,
+      "width": 1200,
+      "height": 900,
+      "sha256": "07463922387f1c40a308db50c3d698a4e2e64dcd9295c26b2084597ca3c102e1"
+    },
+    {
+      "file": "05.webp",
+      "bytes": 407444,
+      "width": 1200,
+      "height": 900,
+      "sha256": "70c054f16fd41c2fe1a398c29feafd1ac6749d22ba4b4881aa0682776021b1af"
+    },
+    {
+      "file": "06.webp",
+      "bytes": 533540,
+      "width": 1200,
+      "height": 900,
+      "sha256": "da005729470b575c34f34bc0d84df527e772cb836b33d17174d725d4dc3d1524"
+    },
+    {
+      "file": "07.webp",
+      "bytes": 576610,
+      "width": 1200,
+      "height": 900,
+      "sha256": "304b7bdcba75c543c4fe238054a08fa12d78c6975e9abff0e6208c0f18ada607"
+    },
+    {
+      "file": "08.webp",
+      "bytes": 357118,
+      "width": 1200,
+      "height": 900,
+      "sha256": "53505868a08d1a01735d1fdaa47d1e4863cb1fa60c2538505705c3f1e87bff7e"
+    },
+    {
+      "file": "09.webp",
+      "bytes": 541328,
+      "width": 1200,
+      "height": 900,
+      "sha256": "0fdb2342214ce8226ef5da92aa3ca49a4a0e711ad35cae728489a5e560511ee1"
+    },
+    {
+      "file": "10.webp",
+      "bytes": 430670,
+      "width": 1200,
+      "height": 900,
+      "sha256": "76f45fbf268db14647ae000920735a52a1b4bc1da861d0c4eebc786e606c20b1"
+    },
+    {
+      "file": "11.webp",
+      "bytes": 283322,
+      "width": 1200,
+      "height": 900,
+      "sha256": "533600850a323af70f3969db73cbdf056431785e00279e49ef9eddff50276e99"
+    },
+    {
+      "file": "12.webp",
+      "bytes": 442628,
+      "width": 1200,
+      "height": 900,
+      "sha256": "86beca456bb347aec9fc19e5cc11909bbc68daf76815bcb6bc9e3a9b4aed2ee4"
+    },
+    {
+      "file": "13.webp",
+      "bytes": 403510,
+      "width": 1200,
+      "height": 900,
+      "sha256": "6b76cab39fb6cdd1db18d8feb491299a5be60d34563bd47be042fc863a6f48c0"
+    },
+    {
+      "file": "14.webp",
+      "bytes": 474162,
+      "width": 1200,
+      "height": 900,
+      "sha256": "4d11b8945ed9faf5c1aa5fd196ae987f960d525515fe16348fe3ced72f157afe"
+    },
+    {
+      "file": "15.webp",
+      "bytes": 495662,
+      "width": 1200,
+      "height": 900,
+      "sha256": "7632fdfa2271125e52367e1169a2262511eae8d37e456eaef11b0527b0c93283"
+    },
+    {
+      "file": "16.webp",
+      "bytes": 562792,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ecbf3a33f706d633d8e081599e1536bf4df8f978de57f3d1309e65e96b7446fd"
+    },
+    {
+      "file": "17.webp",
+      "bytes": 531022,
+      "width": 1200,
+      "height": 900,
+      "sha256": "fd49c24e5520519d47f6e0f91978f70c40c1e8dc041a39e7f22a3c6b02a27a3a"
+    },
+    {
+      "file": "18.webp",
+      "bytes": 489066,
+      "width": 1200,
+      "height": 900,
+      "sha256": "254519bb5f52e9d666c77ba845c06c0a3ccd7556b33d7b746deec3cd7e5aea04"
+    },
+    {
+      "file": "19.webp",
+      "bytes": 366156,
+      "width": 1200,
+      "height": 900,
+      "sha256": "a01c667ed9d96382d82b4c9ff3059d0a56cee1ebad08ebb46220195cd13c47ba"
+    },
+    {
+      "file": "20.webp",
+      "bytes": 408068,
+      "width": 1200,
+      "height": 900,
+      "sha256": "4d9587dc555b54a98d3441403bab0f5204fcc0f4fd9d60dbb6958a196980383d"
+    },
+    {
+      "file": "21.webp",
+      "bytes": 521618,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ccde954ee7a1e0a99bd9533e3f1ec4120959fabd12eb283f746400f010ab4393"
+    },
+    {
+      "file": "22.webp",
+      "bytes": 527964,
+      "width": 1200,
+      "height": 900,
+      "sha256": "e14530a4fed2840ee22ae21f8091c7f3225b7140ed44f20a81d37ed5c99dcc44"
+    },
+    {
+      "file": "23.webp",
+      "bytes": 411194,
+      "width": 1200,
+      "height": 900,
+      "sha256": "34ffbd84b0fe75f17f81a030e60e1530ac1a2aaca53a09dcd399146461dd9ddb"
+    },
+    {
+      "file": "24.webp",
+      "bytes": 395356,
+      "width": 1200,
+      "height": 675,
+      "sha256": "efa485ffb79d2da39dbdec7fb5387e7ed022cab868c6d56c041718f263d04636"
+    },
+    {
+      "file": "25.webp",
+      "bytes": 746512,
+      "width": 1200,
+      "height": 900,
+      "sha256": "f6a089791cb7afd804ecc42b28cc4a9ec92117ca338320259bd65efdad635c69"
+    },
+    {
+      "file": "26.webp",
+      "bytes": 389078,
+      "width": 1200,
+      "height": 900,
+      "sha256": "27fd7afeda7c0f5423381ee2b3d08985d98bf1b1949956667d4ff17b3743184e"
+    },
+    {
+      "file": "27.webp",
+      "bytes": 373976,
+      "width": 1200,
+      "height": 900,
+      "sha256": "b501675b3198e904251b21031a396abdc84387552fee269338d2f4338d8ba01f"
+    },
+    {
+      "file": "28.webp",
+      "bytes": 385444,
+      "width": 1200,
+      "height": 900,
+      "sha256": "d17f854f0287c932ae6cdfbcd9a0e50b4905c0193b594f4b4a540f0f9bef139e"
+    },
+    {
+      "file": "29.webp",
+      "bytes": 555542,
+      "width": 1200,
+      "height": 900,
+      "sha256": "814463a866653cda5da9c5e347b6fec13c09faee9f04e20edb0173eb51028d78"
+    },
+    {
+      "file": "30.webp",
+      "bytes": 400762,
+      "width": 1200,
+      "height": 900,
+      "sha256": "4392f92ae7f0e9c3c5416fdd06c4b556d09515784658e7e4e97f07ecea86589d"
+    },
+    {
+      "file": "31.webp",
+      "bytes": 450038,
+      "width": 1200,
+      "height": 900,
+      "sha256": "9bc81632681b4f81cb7511a39cdbc9af52b2352dfd42000bd90de27bba4b2146"
+    },
+    {
+      "file": "32.webp",
+      "bytes": 362408,
+      "width": 1200,
+      "height": 900,
+      "sha256": "cc60d0342f3f3da2d7c254ed1d1a1887b6abaf79c7ec035b05561c23bc138bec"
+    },
+    {
+      "file": "33.webp",
+      "bytes": 546106,
+      "width": 1200,
+      "height": 900,
+      "sha256": "0ce9d011d786760f7d999fac4d93dae818b854d2edd09d678810dffe8500f301"
+    },
+    {
+      "file": "34.webp",
+      "bytes": 449468,
+      "width": 1200,
+      "height": 900,
+      "sha256": "6ab21fe51dc69f3a08a55c4dfbae2d91d9084dbc1857817e9023f305545034c8"
+    },
+    {
+      "file": "35.webp",
+      "bytes": 528166,
+      "width": 1200,
+      "height": 900,
+      "sha256": "5de143c861fa885e6a0fa79db45c28e748dd2d81037c2131a758bb07775977d5"
+    },
+    {
+      "file": "36.webp",
+      "bytes": 486946,
+      "width": 1200,
+      "height": 900,
+      "sha256": "2688924464ce2af776245e34ebb409de14a97c1e587158268f58add6ce977b7d"
+    },
+    {
+      "file": "37.webp",
+      "bytes": 335462,
+      "width": 1200,
+      "height": 900,
+      "sha256": "3388fef0e88273b1ae33c6e4508001bd5bc1dfc17a775e5afc2551b4aa63259c"
+    },
+    {
+      "file": "38.webp",
+      "bytes": 495800,
+      "width": 1200,
+      "height": 900,
+      "sha256": "c3b05576d033463c2682b7e7d0c726ff1f91b12d1fef3ec1a9c9a6795ef988d5"
+    },
+    {
+      "file": "39.webp",
+      "bytes": 492214,
+      "width": 1200,
+      "height": 900,
+      "sha256": "d08bca96726288153b07260bd73c00bc3c6f98df549c4fb07777171478cdc7f9"
+    },
+    {
+      "file": "40.webp",
+      "bytes": 409344,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ee7cb2b86e336dd76380494fd47e09a206074b57ad48c50f88fbd74bf9136ff9"
+    },
+    {
+      "file": "41.webp",
+      "bytes": 406996,
+      "width": 1200,
+      "height": 900,
+      "sha256": "a0f521c2d90d28d2e7aa407633a989ee2b710a16e945ddc7aa7ad3268caf8204"
+    },
+    {
+      "file": "42.webp",
+      "bytes": 329932,
+      "width": 1200,
+      "height": 900,
+      "sha256": "89b1150290666461fc1ca2cff53a503a70a29d4c49a0f3833fd644009c6fb9f5"
+    },
+    {
+      "file": "43.webp",
+      "bytes": 571680,
+      "width": 1200,
+      "height": 900,
+      "sha256": "456ac228587bd176c194c1073fb389c52b46dbc62d658edd9e9c3744fadc9b57"
+    },
+    {
+      "file": "44.webp",
+      "bytes": 297388,
+      "width": 1200,
+      "height": 900,
+      "sha256": "7161fce9556006c885a150aabb8696c25a0dd9b18d56e04d626350358a603003"
+    },
+    {
+      "file": "45.webp",
+      "bytes": 241190,
+      "width": 1200,
+      "height": 900,
+      "sha256": "680f16773c8dcd90643fb6073bf41f059a3012c28306f8d91a6727c9e2a8691f"
+    },
+    {
+      "file": "46.webp",
+      "bytes": 273506,
+      "width": 1200,
+      "height": 675,
+      "sha256": "1b0149ac57b1443216241374b6ce68fa7dca91ba2871d40e7e61ccb0eac9b5af"
+    }
+  ],
+  "svgInventory": [
+    {
+      "file": "demo-fac-002.svg",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "bytes": 26814,
+      "width": 1280,
+      "height": 720,
+      "sha256": "842202445a8d69c1fb96ab1516d13af306d40e60ca9cc2c2065d782e35d74803"
+    },
+    {
+      "file": "demo-fac-004.svg",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "bytes": 21774,
+      "width": 1280,
+      "height": 720,
+      "sha256": "d0070963230c72cf96eaf72d84516f180a9a7d40aaa33e94bd3f2a35a2a0270a"
+    },
+    {
+      "file": "demo-fac-005.svg",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "bytes": 21230,
+      "width": 1280,
+      "height": 720,
+      "sha256": "f4d1ae5ac41ac6aeaca041b17e2945a13ac1dbea3c6c1f9f03c42e94ba39658e"
+    },
+    {
+      "file": "demo-fac-007.svg",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "bytes": 11882,
+      "width": 1280,
+      "height": 720,
+      "sha256": "4380ee88635116cbbd297651c0b8e8e992db0a6e1442bc2244152a68f91f144e"
+    },
+    {
+      "file": "demo-fac-018.svg",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "bytes": 14328,
+      "width": 1280,
+      "height": 720,
+      "sha256": "636d0441057a61e4ee395488894e8c49c626b522936e36837d6455e8e380b193"
+    }
+  ],
+  "records": [
+    {
+      "key": "DEMO-FAC-001",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "a5778539b60f404652e3848089577d394e4eb475dd07dfdd87f522590f8f4de3",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-002",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "842202445a8d69c1fb96ab1516d13af306d40e60ca9cc2c2065d782e35d74803",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-003",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "5dd5d6093e71afc72fe68dff05ab242253a2444a897247b2b72f956d0c3789cf",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-004",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "d0070963230c72cf96eaf72d84516f180a9a7d40aaa33e94bd3f2a35a2a0270a",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-005",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "f4d1ae5ac41ac6aeaca041b17e2945a13ac1dbea3c6c1f9f03c42e94ba39658e",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-006",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "b5dd65cdb8ab2d58a6e00e5351a10253ddd316ae6140d278ba31cc84f41554fc",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-007",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "4380ee88635116cbbd297651c0b8e8e992db0a6e1442bc2244152a68f91f144e",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-008",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "e592c1090034ab9105cd07153f29be7c35f5c40a35234bae3f668f8f84d9a249",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-009",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "9a479ab41f779250378093e6d89fdaf01a61a0c1bfbed774c259e658a0cad719",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-010",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "0c48f20aa35500d9dfc08480b9afde27a993e3893b3392a5bd768bb0fe5a4b12",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-011",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "1bf39ad8f9b3011df37bd4e5b291b805b8909b03da7301978d3c160d6e7c4352",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-012",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "700b1a86b44941aef1ecee0d758f4d34c5e642b3be81223ca248eab27782d70e",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-013",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "4a249e6e8b8ef35463ae556be787e48755214d56c92c0cf09acf60d205756bd9",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-014",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "6cf0e74ae81d13f2ea589816d839ca49a93c161bd448f4819befbe526547e84f",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-015",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "4ba9c361dcc50d44eedcdbfcd9adac8210bb29cc116ec109269055fbcad60033",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-016",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "8b9fe6256dbb1abc842b7bfeadfcbcc72fb8249a2324fc170876fc81cc6f6874",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-017",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "7c36c0c7580bb78bbaf42fb2b6ec8fd6b6c6fe3a701277b2fd4738861a78aa54",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-018",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "636d0441057a61e4ee395488894e8c49c626b522936e36837d6455e8e380b193",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-019",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "92f9835e7829b65fbe76b56e6af09a013cd9a3a3cb8a3c909ef6be8a8a44e00e",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-020",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "007b8a71b8e8b7990cb0008d73b97e6d4d6d8db0edc2d8bdded92ac8fb020e4d",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-021",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "16435aea40adaf805978d304391bd903e1dbb5c17e7a9c1f39b30c64da8c011f",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-022",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "8e6fdc1e6302e03b9bee2306934211ca003327282452579cd327d47a0d918a01",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-023",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "f4d374259d67152053060ba9d100f8d8ba16cd3da1a32b13d35b839921e3fe7b",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-024",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "0916ab42e8cec4d8c16296dc9d146ba0dd424a883ccb019bbf4f88efe1d508f6",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-025",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "b5dba8de777bb3c12e5397d367e1b4dc2643e21d20028938a2d0335499a95135",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-026",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "1ab9f374b82dc8ece0946c37f462c61d332eee8f39e331a665e3a67b5357ecef",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-027",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "f2e72de5cba1ad0dafb5fb36dbb8bae6484e272649538d2a89507204031c1416",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-028",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "ce2952ab5d49f87c5bde4e84b70549c15814caf722a2a8d486a38ab9dcc55ea4",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-029",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "1125bb94d25a76ed53eb4bd186ae0943fbaff1b979586f8de0c0bfbba407c1a7",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-030",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "0e5c8c57c5c9c47743f0520c570a88cd3cd72b42a8d07e6e6fdf784caa17d509",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-031",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "ca20ee12ea3027f7b6d60c4a2f1d0bef9b705f5497ecff8761a4f6c9770d642e",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-032",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "e9ac9fcb946dd06b469f7faf2756b6ca34a4fd9cd49cad5d0886cf960d949146",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-033",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "259370fb2da304bfd81f3a705f4de32191fc5fcb1da46ff407292d757ca09c00",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-034",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "685ef84192b91135de4b7de2129eebdafc88e0fb33e6a016a0490ce1acea24cf",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-035",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "bb866c253bf3736d8a34cc73fb5479c39f0c2df220e8d10c600cf4597bbf6d67",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-036",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "8ef9c3ec3a99a6ab76bf44943eee19d107de299e51fd6b3e6b0e6aeac482a471",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-037",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "603b7473aad913e8d983a085677d1d995094b3616bd05b3bcde3bf6f64a2e5ba",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-038",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "1ae9a324cdcee27e0de3a36b1e6401bf18aa16b6b7a8d6190c62e42ee62c03fc",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-039",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "1ce771c9196e525e4f3986eb56a6d0e6b07439685ea14eacae3ee7b12db9dbe8",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-040",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "5ae2e22be01c15691d362324f84c1885ed476cc5a52bbae197cf54ab09b5072b",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-041",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "a8b07c9847596ff16a3e15c46a2ff92e7dbfb65e1a3cbc1413977df3a7f354a7",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-042",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "f9dadfedadd93d5bcbbad28c01a9dd40edde06e065694f477cea2f96bca63ee0",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-043",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "bac0308017926f8a428a21d4b1faf7eb2ac1e73b5764d93695effb39f572471e",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-044",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "350c6fe08b1595d81784a46c14f4fc87a5c1a0926cd957f5f355c8f2786f52c7",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-045",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "4f4c58ac223b2d88bf3ca34d6814a8aa6269ec25fc6eadbc59e19cb73523ea0e",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-046",
+      "kind": "svg-illustration",
+      "file": "demo-fac-005.svg",
+      "sha256": "8dfbe44db056e9e47b316fdd045040b2e3387ec779eff086a5a92b1336a7b525",
+      "sourceSha256": "ed0ec9c64de3d29b5f7a303da0b76740d5fa6fa016159065a41b580939a0468b",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-047",
+      "kind": "svg-illustration",
+      "file": "demo-fac-002.svg",
+      "sha256": "58cb5ba11019e0d82864412b89c35d213dfda2234b5c5f9779fd4489b2fc3dde",
+      "sourceSha256": "268d833331e27729e518704b84fe953c3ce31c215e3f82a9c6146cc1e8832e35",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-048",
+      "kind": "svg-illustration",
+      "file": "demo-fac-007.svg",
+      "sha256": "5eb084d3f546784356d6e5d992b4093cb1d6e1f60810e8c84494553f81fd9006",
+      "sourceSha256": "a8bb65d372784739542d73a8cdb95696f18314f2649483b0b25f611c6981c478",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-049",
+      "kind": "svg-illustration",
+      "file": "demo-fac-004.svg",
+      "sha256": "33f219ae50fb02f95fc8eab51cd111b87974c9c58db16ac0b2162699741c7b25",
+      "sourceSha256": "61c537337a65b6d2a9257e9ebb14e1fc63ac491fa8fc033040586a80aad160ab",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    },
+    {
+      "key": "DEMO-FAC-050",
+      "kind": "svg-illustration",
+      "file": "demo-fac-018.svg",
+      "sha256": "55fccf44cd343f97dbc6b9fab88ae8e6eb14cf580af461459b982f35c300a0e4",
+      "sourceSha256": "ebb2acfe5581df7d0dc4920966d109f99d2a5019437196afea34d309b94455a9",
+      "sourceUrl": null,
+      "licenseUrl": null,
+      "author": "BOOKING SanTheThao",
+      "attribution": "Minh họa do dự án tạo, chuyển từ SVG sang WebP."
+    }
+  ]
+}

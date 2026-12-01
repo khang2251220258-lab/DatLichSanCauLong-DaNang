@@ -1,0 +1,18 @@
+{
+  "mode": "DRY_RUN_NO_DATABASE_WRITES",
+  "generated_at": "2026-10-26",
+  "target_owner_user_id": "298",
+  "inventory_count": 18,
+  "records": [
+    { "source_key": "public-fixture-01", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 2, "price_rules": 1, "images": 0 },
+    { "source_key": "public-fixture-02", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 3, "price_rules": 2, "images": 0 },
+    { "source_key": "public-fixture-03", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 6, "price_rules": 2, "images": 0 },
+    { "source_key": "public-fixture-04", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 4, "price_rules": 1, "images": 0 },
+    { "source_key": "public-fixture-05", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 3, "price_rules": 1, "images": 0 },
+    { "source_key": "public-fixture-06", "action": "CREATE_NEW_DRAFT", "existing_facility_id": null, "courts": 2, "price_rules": 1, "images": 0 }
+  ],
+  "totals": { "facilities": 6, "courts": 20, "price_rules": 8, "images": 0, "bank_accounts": 0 },
+  "preserve_existing_facilities": true,
+  "rollback_policy": "DELETE_NEW_GRAPH_ONLY_IF_NO_HISTORY",
+  "apply_authorized": false
+}

@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: booking-santhethao-api
+    runtime: docker
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeployTrigger: 'off'
+    healthCheckPath: /api/v1/ready
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BIND_HOST
+        value: 0.0.0.0
+      - key: DATABASE_CA_PATH
+        value: certs/supabase-singapore-ca.crt
+      - key: FRONTEND_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: PUBLIC_CATALOG_ONLY
+        value: '0'
+      - key: BOOKING_FLOW_VERSION
+        value: '3'
+      - key: BOOKING_V3_FLOW_VARIANT
+        value: DIRECT_OWNER_CONTACT
+      - key: BOOKING_DIRECT_PENDING_LIMIT
+        value: '2'
+      - key: EXCLUSIVE_ROLES_SCHEMA_VERIFIED
+        value: '1'
+      - key: BOOKING_TERMS_V2_SCHEMA_VERIFIED
+        value: '1'
+      - key: BOOKING_TERMS_V2_ENABLED
+        value: '1'
+      - key: RECURRING_V3_DIRECT_ENABLED
+        value: '1'
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false

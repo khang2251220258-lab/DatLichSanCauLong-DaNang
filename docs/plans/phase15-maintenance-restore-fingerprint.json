@@ -1,0 +1,275 @@
+{
+    "stage":  "phase15-maintenance-restore",
+    "catalogSha256":  "c40825b44bcea941aea77d9117bf81636eab656a91bbe7d1244b4827e315cece",
+    "counts":  {
+                   "column":  263,
+                   "constraint":  152,
+                   "index":  75,
+                   "relation":  26,
+                   "sequence":  21
+               },
+    "dataFingerprint":  [
+                            {
+                                "kind":  "table",
+                                "name":  "_prisma_migrations",
+                                "count":  "3",
+                                "digest":  "ea0aeb26dede9fa540139aecc25859647932c91cbce2c4ee3289a12f5e5dc65d"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "amenities",
+                                "count":  "3",
+                                "digest":  "e542a23da1d4fb8cab51f2e848929da1c16936193cf45cd520372188c44633b7"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "auth_sessions",
+                                "count":  "194",
+                                "digest":  "db706a393fad075039dcf8ba212e4379742628fc5b3e289e7b367d0d6512223c"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "bank_accounts",
+                                "count":  "15",
+                                "digest":  "71938e5f5aa86c3a508f3e8f9295f69c2b2e8025986d9e408d5899d1b19aece3"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "booking_series",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "booking_slots",
+                                "count":  "161",
+                                "digest":  "0fc819ef5bd0d12c6e87d0edb81172a42f818a54481f6fe0404f16b0378d306a"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "bookings",
+                                "count":  "58",
+                                "digest":  "cbf637daca4e555279640dac02ae8bb8de940c5590bba73edf647d5d9f24ada0"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "cancellation_policies",
+                                "count":  "16",
+                                "digest":  "a48a04e400b22693c9fe470883d38681222f83ac7a0dc112943ac9a8c80f1b18"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "content_pages",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "court_blocks",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "court_slot_locks",
+                                "count":  "75",
+                                "digest":  "f6c16353abbbb10e3e8f01cc7d946f7b7219e6151113c489a57d3fef7c89d178"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "courts",
+                                "count":  "34",
+                                "digest":  "6dbec54d277ee33ad585fe842c7f0e971751c80d69fed3a0131607f308e44d0e"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "facilities",
+                                "count":  "18",
+                                "digest":  "a375d6950b9f095e81e11cca02f899af57f75060572648370c36112be88ac32a"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "facility_amenities",
+                                "count":  "22",
+                                "digest":  "cf5455e77fa65683be2de01ec413fc0f932855ba6a71c0f0cd33b9b0728a1187"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "facility_images",
+                                "count":  "32",
+                                "digest":  "8c7541737fa5a1f0ded8e54b30fec91cebf49d37e9a987db80ebd4e735915abd"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "favorites",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "notifications",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "owner_profiles",
+                                "count":  "5",
+                                "digest":  "6e768323257ccbabf8df7a5a087c81d32af05a09213ad87df10a08611031f407"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "owner_requests",
+                                "count":  "5",
+                                "digest":  "aaab36cec0ddd028e0d25d4b3c5bd583d67925812a9fc61621e0ead8b2adab52"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "password_reset_tokens",
+                                "count":  "3",
+                                "digest":  "4c13d1e36857af370b9975fe6823bcd75089ce26f4c47bde3c3844840244f75f"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "payment_proofs",
+                                "count":  "37",
+                                "digest":  "980ee4bfe6d7b2684940ea7b58b0da2a86d00407d894a89ab0087079f4dcd0d9"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "price_rules",
+                                "count":  "16",
+                                "digest":  "2b7f196338b0a9348e074e4cad6a6ffd0925f48e90f6f97d2649641bee4cb1c5"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "refunds",
+                                "count":  "9",
+                                "digest":  "6fd89a9570e4a10c8c30f9dd609a31b5d1e0e15fee8dc97e79b7bdc4f753f770"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "review_images",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "reviews",
+                                "count":  "0",
+                                "digest":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                            },
+                            {
+                                "kind":  "table",
+                                "name":  "users",
+                                "count":  "23",
+                                "digest":  "e5e9e08e538152dbe04a1d12afdf389446fec898eddfab1a79eb6ad7e18d09ec"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "amenities_id_seq",
+                                "digest":  "c6a4011b32c5bfb2d7ad076343617d92a6c9c481f3f59b9bdccfea48144367ba"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "auth_sessions_id_seq",
+                                "digest":  "503bbbd0f520a47efff0a2c9d11fbcf83564e5a4ae4747565aa3790c91059bcb"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "bank_accounts_id_seq",
+                                "digest":  "cfc21149e2b22b87277b26b3b3e21bdea6f848962c82152ee49f885800bacbf7"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "booking_series_id_seq",
+                                "digest":  "cddc44832c793414b553817401369217c6c82d43c0589e30351ab284bfe20657"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "booking_slots_id_seq",
+                                "digest":  "1509d62675e845620c0ee480576c050ac3f9cff05275695d2abf3f2bcfd7e3dc"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "bookings_id_seq",
+                                "digest":  "53ca0063cd72dd961c4bc3a4d8025f59704b4e9730eca00046bc6f1873085fb3"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "cancellation_policies_id_seq",
+                                "digest":  "b33ae690fb74133079aa48aac9fc33fa32804848b9767465cae5aab50fccc3a7"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "content_pages_id_seq",
+                                "digest":  "1f7a49960033094e76b62cfd7cb6bd54d72e21406dc07cd25dbce227dd80c0c2"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "court_blocks_id_seq",
+                                "digest":  "7fac9698130aa46c2acc05d2755001e72539eae4a3da4ca7c160ac9a51390c63"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "courts_id_seq",
+                                "digest":  "0cfbcec57ce4ff0177f3f2a07067b420fb6645955ad044624af1b36221770001"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "facilities_id_seq",
+                                "digest":  "dbf95effe7732f6b9737f11ab21d5a16169dd576fdf7c7b0113d89a30f34846f"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "facility_images_id_seq",
+                                "digest":  "b94697aba5d6efff4731dd85648dd6e0f6cba2a1553c5b3a481530ef530fa629"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "notifications_id_seq",
+                                "digest":  "1f7a49960033094e76b62cfd7cb6bd54d72e21406dc07cd25dbce227dd80c0c2"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "owner_requests_id_seq",
+                                "digest":  "45a44c0c30c6c5cc13948ed75eeaf90ba2a05938a64b239c2128a9bbea947140"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "password_reset_tokens_id_seq",
+                                "digest":  "c2e4625f6d3fa94820c490ba4306e3b8bfbd286c07ac43f922f2b649a3b21499"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "payment_proofs_id_seq",
+                                "digest":  "b2eedcba6451b81c9b1407edf8173aa56e733ecbe26ac1694599db00844782f8"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "price_rules_id_seq",
+                                "digest":  "893080fe1f592773c756278922b27a90531316f728e563062c3617b63558e34a"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "refunds_id_seq",
+                                "digest":  "f715948642ce3170e1a490c7853b01d60211103a6f329b7b6ad047c47fdf6950"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "review_images_id_seq",
+                                "digest":  "1f7a49960033094e76b62cfd7cb6bd54d72e21406dc07cd25dbce227dd80c0c2"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "reviews_id_seq",
+                                "digest":  "1f7a49960033094e76b62cfd7cb6bd54d72e21406dc07cd25dbce227dd80c0c2"
+                            },
+                            {
+                                "kind":  "sequence",
+                                "name":  "users_id_seq",
+                                "digest":  "edb4d534007a42b2a875369095ef126e8ed6f57f7bf8b91f1f14849ef08ef09c"
+                            }
+                        ],
+    "approvedForHosted":  false
+}

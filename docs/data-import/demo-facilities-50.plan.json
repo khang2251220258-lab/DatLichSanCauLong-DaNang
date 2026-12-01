@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "dataset": "data/bo_du_lieu_50_san_cau_long_da_nang_demo.csv",
+  "dataset_sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+  "approved_for_demo_import": false,
+  "approved_for_production_import": false,
+  "target": {
+    "host": "127.0.0.1",
+    "database": "booking_v3_demo",
+    "database_oid": "17552",
+    "fingerprint": "692edee3a38679452446790d"
+  },
+  "owner_mapping": {
+    "candidate_user_id": "3",
+    "status": "REQUIRES_GUARDED_READ_ONLY_VERIFICATION_AND_USER_APPROVAL",
+    "must_not_change_existing_facility_1": true
+  },
+  "contact_mapping": {
+    "status": "REQUIRES_USER_CONTROLLED_DEMO_CONTACT_APPROVAL",
+    "random_or_unowned_numbers_forbidden": true,
+    "booking_visibility_until_approved": "PREVIEW_ONLY_NOT_BOOKING_READY"
+  },
+  "counts": {
+    "facilities": 50,
+    "courts": 173,
+    "price_rules": 50,
+    "cancellation_policies": 50,
+    "facility_images": 0
+  },
+  "district_mapping": {
+    "verified_online_admin_mapping": 43,
+    "unresolved": 7,
+    "unresolved_demo_ids": ["DEMO-FAC-006", "DEMO-FAC-019", "DEMO-FAC-020", "DEMO-FAC-036", "DEMO-FAC-044", "DEMO-FAC-046", "DEMO-FAC-048"]
+  },
+  "protected_existing_ids": {
+    "users": ["3"],
+    "facilities": ["1"],
+    "courts": ["1"],
+    "bookings": ["1"],
+    "booking_slots": ["1", "2"]
+  },
+  "apply_preconditions": [
+    "fresh guarded target identity verification",
+    "exact dataset fingerprint match",
+    "all 50 districts resolved with evidence",
+    "owner user 3 eligibility verified and separately approved",
+    "controlled demo contact separately approved",
+    "current inventory collision report is empty",
+    "exact record counts and protected existing graph unchanged"
+  ],
+  "rollback_policy": "Only exact IDs created by this batch may be removed, and only after proving no Booking or other history references them.",
+  "database_writes": "NONE"
+}

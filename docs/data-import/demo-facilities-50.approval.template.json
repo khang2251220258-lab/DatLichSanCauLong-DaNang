@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "dataset_sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+  "mode": "FULL",
+  "approved_for_demo_import": false,
+  "approved_for_production_import": false,
+  "owner_user_id": "3",
+  "owner_assignment_approved": false,
+  "owner_assignment_confirmation": "",
+  "database_apply_approved": false,
+  "admin_activation_approved": false,
+  "approved_demo_ids": [],
+  "district_overrides": {},
+  "note": "TEMPLATE ONLY. Populate exact IDs and evidence-backed district overrides, then request a separate apply approval. Never change production approval to true."
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "checkpoint": {
+      "operations": {
+        "facility_create": {
+          "status": "RESULT_UNKNOWN"
+        }
+      }
+    },
+    "reconciliation": {
+      "reconciliation_status": "NOT_APPLIED_VERIFIED",
+      "original_checkpoint_status": "RESULT_UNKNOWN",
+      "original_checkpoint_preserved": true,
+      "authoritative_evidence": {
+        "facility_count": 0,
+        "court_count": 0,
+        "facility_marker_count": 0
+      },
+      "database_writes_performed_by_reconciliation": false
+    }
+  },
+  {
+    "checkpoint": {
+      "operations": {
+        "facility_create": {
+          "status": "RESULT_UNKNOWN"
+        }
+      }
+    },
+    "reconciliation": {
+      "reconciliation_status": "NOT_APPLIED_VERIFIED",
+      "original_checkpoint_status": "RESULT_UNKNOWN",
+      "original_checkpoint_preserved": true,
+      "authoritative_evidence": {
+        "browser_observer": "FACILITY_DEMO_MUTATION_REQUEST_NOT_SENT",
+        "facility_count": 0,
+        "court_count": 0,
+        "facility_marker_count": 0
+      },
+      "database_writes_performed_by_reconciliation": false
+    }
+  }
+]

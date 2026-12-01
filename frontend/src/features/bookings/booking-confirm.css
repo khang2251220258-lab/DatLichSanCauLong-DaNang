@@ -1,0 +1,37 @@
+.fl-page.booking-confirm-page {
+  --home-green: var(--color-brand);
+  --home-display: "Plus Jakarta Sans", "Be Vietnam Pro", sans-serif;
+  background: var(--color-page);
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+}
+.booking-confirm-page :is(h1,h2,h3) { font-family: var(--home-display); }
+.fl-page.booking-confirm-page > .home-header { background: rgb(255 255 255 / .95); }
+.booking-confirm-page .bk-main { max-width: 1280px; padding: 40px 32px 56px; }
+.booking-confirm-page .bk-back { color: #047857; font-weight: 650; }
+.booking-confirm-page .bk-columns { grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 28px; margin-top: 24px; }
+.booking-confirm-page .bk-panel { padding: 26px; border-color: var(--color-border); border-radius: 16px; box-shadow: 0 10px 24px rgb(15 23 42 / .045); }
+.booking-confirm-page .bk-info { gap: 20px; }
+.booking-confirm-page .bk-section-kicker { color: #047857; }
+.booking-confirm-page .bk-facts > div { min-width: 0; }
+.booking-confirm-page .bk-facts dd { overflow-wrap: anywhere; }
+.booking-confirm-page .bk-slots li { padding: 13px 0; }
+.booking-confirm-page .bk-costs > div:first-child { align-items: center; gap: 10px; padding: 16px; border: 0; border-radius: 12px; background: var(--color-brand-soft); }
+.booking-confirm-page .bk-costs > div:first-child :is(dt,dd) { color: #065f46; }
+.booking-confirm-page .bk-costs > div:first-child dd { white-space: normal; overflow-wrap: anywhere; font: 800 clamp(1rem,2vw,1.6rem) var(--home-display); }
+.booking-confirm-page [aria-label="Điều khoản đặt sân"] { margin: 20px 0; padding: 16px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-page); }
+.booking-confirm-page [aria-label="Điều khoản đặt sân"] h3 { font-size: 16px; }
+.booking-confirm-page [aria-label="Điều khoản đặt sân"] label { display: flex; align-items: flex-start; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--color-border); font-size: 14px; font-weight: 600; cursor: pointer; }
+.booking-confirm-page [aria-label="Điều khoản đặt sân"] input { flex: 0 0 auto; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--color-brand); }
+.booking-confirm-page .bk-notice { margin: 12px 0; background: #f1f5f9; color: var(--color-neutral-500); }
+.booking-confirm-page button.fl-primary.bk-full { min-height: 46px; color: #fff; background: #047857; border-color: #047857; }
+.booking-confirm-page button.fl-primary.bk-full:not(:disabled):hover { background: #065f46; border-color: #065f46; }
+.booking-confirm-page button.fl-primary.bk-full:focus-visible { outline: 2px solid #047857; outline-offset: 3px; }
+.booking-confirm-page button.fl-primary.bk-full:disabled { color: #334155; background: #e2e8f0; border-color: #cbd5e1; opacity: 1; }
+@media (max-width: 1023px) {
+  .booking-confirm-page .bk-columns { grid-template-columns: minmax(0,1fr); }
+  .booking-confirm-page .bk-main { padding: 32px 24px 40px; }
+}
+@media (max-width: 639px) {
+  .booking-confirm-page .bk-main { padding-inline: 16px; }
+  .booking-confirm-page .bk-panel { padding: 18px; }
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "kind": "MIGRATION_3_SOURCE_PROVENANCE_APPROVAL",
+  "status": "REVIEW_REQUIRED",
+  "git_commit": "REPLACE_WITH_40_HEX_GIT_COMMIT",
+  "worktree_dirty": true,
+  "dirty_paths": [],
+  "source_sha256": {
+    "scripts/generate-migration-3-baseline.js": "REPLACE_WITH_SHA256",
+    "scripts/run-migration-3-reference-generation.ps1": "REPLACE_WITH_SHA256",
+    "scripts/migration-3-reference-safety.js": "REPLACE_WITH_SHA256",
+    "scripts/preflight-migration-3-reference.js": "REPLACE_WITH_SHA256"
+  },
+  "migration_checksums": {
+    "20260922000000_init": "REPLACE_WITH_SHA256",
+    "20261015000000_booking_v2_foundation": "REPLACE_WITH_SHA256",
+    "20261017000000_recurring_booking_foundation": "REPLACE_WITH_SHA256"
+  },
+  "declaration": "I_REVIEWED_REFERENCE_GENERATOR_SOURCE_PROVENANCE"
+}

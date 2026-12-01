@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "source": "Project-authored SVG illustrations",
+  "rights": "Created for this graduation project; reusable within the project",
+  "actual_venue_photos": false,
+  "records": [
+    { "demo_id": "DEMO-FAC-005", "facility_id": "6", "path": "/demo-facilities/demo-fac-005.svg", "width": 1600, "height": 900, "label": "Ảnh minh họa" },
+    { "demo_id": "DEMO-FAC-002", "facility_id": "3", "path": "/demo-facilities/demo-fac-002.svg", "width": 1600, "height": 900, "label": "Ảnh minh họa" },
+    { "demo_id": "DEMO-FAC-007", "facility_id": "7", "path": "/demo-facilities/demo-fac-007.svg", "width": 1600, "height": 900, "label": "Ảnh minh họa" },
+    { "demo_id": "DEMO-FAC-004", "facility_id": "5", "path": "/demo-facilities/demo-fac-004.svg", "width": 1600, "height": 900, "label": "Ảnh minh họa" },
+    { "demo_id": "DEMO-FAC-018", "facility_id": "18", "path": "/demo-facilities/demo-fac-018.svg", "width": 1600, "height": 900, "label": "Ảnh minh họa" }
+  ]
+}

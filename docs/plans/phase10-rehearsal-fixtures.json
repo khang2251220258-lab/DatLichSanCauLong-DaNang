@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "classification": "SYNTHETIC_ISOLATED_ONLY",
+  "schedule": {
+    "timezone": "Asia/Ho_Chi_Minh",
+    "dayOffsetFromDatabaseLocalDate": 7,
+    "wallTime": "18:00",
+    "slotMinutes": 30,
+    "occurrenceOffsetsDays": [0, 7, 14, 21]
+  },
+  "actors": ["CUSTOMER_A", "CUSTOMER_B", "OWNER_A", "OWNER_B", "ADMIN_A"],
+  "resources": ["FACILITY_A/COURT_A", "FACILITY_A/COURT_B", "FACILITY_B/COURT_C"],
+  "checks": [
+    {"id":"R01","case":"one-time vs one-time same court/slot","expected":"one winner, one conflict and exactly one occupied lock"},
+    {"id":"R02","case":"recurring vs recurring sharing one occurrence","expected":"one winning series, no partial loser children or locks"},
+    {"id":"R03","case":"one-time vs recurring overlapping one occurrence","expected":"one atomic winner and no partial losing series"},
+    {"id":"R04","case":"booking vs block for the same slot","expected":"exclusive outcomes; removing a block leaves every booking lock intact"},
+    {"id":"R05","case":"simultaneous booking requests at shared pending budget","expected":"no excess accepted request or occurrence; no loser writes"},
+    {"id":"R06","case":"inject child, slot and commit-boundary failures","expected":"rollback or UUID reconciliation yields a single definitive committed state"},
+    {"id":"R07","case":"outdated terms, missing consent and accepted revision snapshot","expected":"stale and missing rejection, valid revision pinned, no fixed payment fields"},
+    {"id":"R08","case":"Owner provisioning, profile failure and guarded delete","expected":"atomic profile/account, reject wrong Admin and blocked dependent delete"},
+    {"id":"R09","case":"Owner Analytics isolated facility and court window","expected":"legacy and Terms occurrences count separately; series adds zero extra; date boundary and inactive/blocked capacity correct"},
+    {"id":"R10","case":"Admin analytics current/prior with classified preview fixture","expected":"preview excluded, no accounting claim, statuses and zero-denominator metrics preserved"},
+    {"id":"R11","case":"REJECTED/CANCELLED and financial invariant constraints","expected":"invalid role/missing reasons rejected, no legacy deposit/refund proof on Terms, historical values unchanged"}
+  ]
+}

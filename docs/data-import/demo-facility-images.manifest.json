@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "purpose": "ILLUSTRATION_ONLY_NOT_EXACT_VENUE",
+  "verified_online_at": "2026-11-04",
+  "approved_for_upload": false,
+  "rules": {
+    "display_label": "Ảnh minh họa — không phải ảnh chụp cơ sở",
+    "google_maps_images_forbidden": true,
+    "cloudinary_upload_requires_separate_approval": true,
+    "cc_by_sa_requires_attribution_link_and_share_alike_for_adaptations": true
+  },
+  "images": [
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:Indoor_badminton_court.jpg",
+      "author": "Alanands3",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Indoor badminton court — Alanands3 — CC BY-SA 4.0 — Wikimedia Commons",
+      "conditions": ["credit author", "link license", "identify modifications", "share adaptations under same or compatible license"]
+    },
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:Badminton_Court_at_IITD.jpg",
+      "author": "Ruturajpol",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Badminton Court at IITD — Ruturajpol — CC BY-SA 4.0 — Wikimedia Commons",
+      "conditions": ["credit author", "link license", "identify modifications", "share adaptations under same or compatible license"]
+    },
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:Badminton_court_in_open_area.jpg",
+      "author": "Jishnu12684",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Badminton court in open area — Jishnu12684 — CC0 1.0 — Wikimedia Commons",
+      "conditions": ["attribution retained as project provenance even though CC0 does not require it"]
+    },
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:Badminton_courts.jpg",
+      "author": "Wengh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Badminton courts — Wengh — CC BY-SA 4.0 — Wikimedia Commons",
+      "conditions": ["credit author", "link license", "identify modifications", "share adaptations under same or compatible license"]
+    }
+  ]
+}

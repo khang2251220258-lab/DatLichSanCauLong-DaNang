@@ -1,0 +1,11 @@
+
+# Playwright
+node_modules/
+/.vite-cache/
+/.vitest-cache/
+/test-results/
+/test-results-booking-v3-mock/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

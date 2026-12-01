@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "dataset_sha256": "2d032ef6e351ed6e874b1f06074b7609bb37b1b62cbc193c45c8c94d5ec52d08",
+  "subset_manifest_sha256": "152178bdd41f00796beaa8d8cbad97c77570a0667a6ca22fb342ef80c806a4df",
+  "mode": "SUBSET",
+  "approved_for_demo_import": false,
+  "approved_for_production_import": false,
+  "owner_user_id": "3",
+  "owner_assignment_approved": false,
+  "owner_assignment_confirmation": "",
+  "database_apply_approved": false,
+  "database_apply_approval_id": "",
+  "admin_activation_approved": false,
+  "approved_demo_ids": ["DEMO-FAC-001", "DEMO-FAC-002", "DEMO-FAC-003", "DEMO-FAC-004", "DEMO-FAC-005", "DEMO-FAC-007", "DEMO-FAC-008", "DEMO-FAC-009", "DEMO-FAC-010", "DEMO-FAC-011", "DEMO-FAC-012", "DEMO-FAC-013", "DEMO-FAC-014", "DEMO-FAC-015", "DEMO-FAC-016", "DEMO-FAC-017", "DEMO-FAC-018", "DEMO-FAC-021", "DEMO-FAC-022", "DEMO-FAC-023", "DEMO-FAC-024", "DEMO-FAC-025", "DEMO-FAC-026", "DEMO-FAC-027", "DEMO-FAC-028", "DEMO-FAC-029", "DEMO-FAC-030", "DEMO-FAC-031", "DEMO-FAC-032", "DEMO-FAC-033", "DEMO-FAC-034", "DEMO-FAC-035", "DEMO-FAC-037", "DEMO-FAC-038", "DEMO-FAC-039", "DEMO-FAC-040", "DEMO-FAC-041", "DEMO-FAC-042", "DEMO-FAC-043", "DEMO-FAC-045", "DEMO-FAC-047", "DEMO-FAC-049", "DEMO-FAC-050"],
+  "district_overrides": {},
+  "note": "TEMPLATE ONLY. This task does not approve Owner assignment, contact use, database apply, Admin activation, or production import."
+}

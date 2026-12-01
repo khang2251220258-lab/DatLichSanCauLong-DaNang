@@ -1,0 +1,108 @@
+.facility-list-page {
+  --home-green: var(--color-brand);
+  --home-display: "Plus Jakarta Sans", "Be Vietnam Pro", sans-serif;
+  --listing-gutter: max(32px, calc((100% - var(--container-wide))/2));
+  background: var(--color-page);
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+}
+.facility-list-page :is(h1,h2,h3) { font-family: var(--home-display); }
+.facility-list-page .fl-intro {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 40px var(--listing-gutter) 32px;
+  background: white;
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+.fl-intro-court { position: absolute; inset: 0 0 0 auto; width: 50%; height: 100%; opacity: .045; pointer-events: none; }
+.facility-list-page .fl-intro-copy,.facility-list-page .fl-mode { position: relative; }
+.facility-list-page .fl-intro h1 { font-size: clamp(30px,3vw,36px); color: var(--color-neutral-900); letter-spacing: -.026em; }
+.facility-list-page .fl-intro p { color: var(--color-neutral-500); font-size: 15px; }
+.facility-list-page .fl-intro-kicker::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--color-brand); }
+.facility-list-page .fl-mode { background: #f1f5f9; padding: 5px; border-color: var(--color-border); border-radius: 12px; }
+.facility-list-page .fl-mode button { color: var(--color-neutral-500); white-space: nowrap; font-size: 14px; }
+.facility-list-page .fl-mode button[aria-pressed="true"] { color: #047857; background: white; }
+.facility-list-page .fl-mode button::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 7px;
+  vertical-align: -.2em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M8 3v4m8-4v4M3 10h18m-12 5 2 2 4-4'/%3E%3C/svg%3E") center / contain;
+}
+.facility-list-page .fl-mode button + button::before {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m17 2 4 4-4 4m4-4H7a4 4 0 0 0-4 4m4 12-4-4 4-4m-4 4h14a4 4 0 0 0 4-4'/%3E%3C/svg%3E");
+}
+.facility-list-page .fl-mode-description { flex-basis: 100%; margin: 0; padding-top: 14px; border-top: 1px solid #f1f5f9; }
+.facility-list-page .fl-content { background: var(--color-page); padding: 36px var(--listing-gutter) 48px; }
+.facility-list-page .fl-search-workspace { width: 100%; margin: 0 0 36px; }
+.facility-list-page .fl-search { padding: 28px; border-color: var(--color-border); border-radius: 16px; box-shadow: 0 12px 32px rgb(2 44 34 / .06); }
+.facility-list-page .fl-search-title { padding-bottom: 18px; border-bottom: 1px solid #f1f5f9; }
+.facility-list-page .fl-search input,.facility-list-page .fl-search select { min-width: 0; background: var(--color-page); border-color: var(--color-border); }
+.facility-list-page .fl-search-single-fields input:not([type]) {
+  padding-left: 38px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364758b' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 12px center;
+  background-size: 16px;
+}
+.facility-list-page .fl-search :is(input,select):focus { border-color: var(--color-brand); background-color: white; box-shadow: 0 0 0 3px #10b98126; }
+.facility-list-page .fl-search-single-fields { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.facility-list-page .fl-search-single-fields label:first-child { grid-column: auto; }
+.facility-list-page .fl-search-actions { padding-top: 16px; border-top: 1px solid #f1f5f9; }
+.facility-list-page .fl-primary { background: var(--color-brand); border-color: var(--color-brand); }
+.facility-list-page .fl-search-actions button.fl-primary { color: #fff; background: #047857; border-color: #047857; }
+.facility-list-page .fl-search-actions button.fl-primary:is(:hover, :focus-visible) { background: #065f46; border-color: #065f46; }
+.facility-list-page .fl-search-actions button.fl-primary:disabled { opacity: 1; background: #475569; border-color: #475569; }
+.facility-list-page .fl-advanced { margin-top: 16px; padding: 12px; border: 1px solid var(--color-border); border-radius: 12px; }
+.fl-advanced summary { color: #065f46; cursor: pointer; font-size: 14px; font-weight: 650; }
+.fl-result-controls,.fl-sources { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.fl-sources,.fl-result-controls > label { padding: 4px; border: 1px solid var(--color-border); border-radius: 12px; background: white; font-size: 12px; }
+.fl-sources button { border: 0; border-radius: 8px; padding: 8px; background: transparent; color: var(--color-neutral-500); cursor: pointer; }
+.fl-sources button[aria-pressed="true"] { background: var(--color-brand-soft); color: #047857; font-weight: 700; }
+.fl-result-controls > label { padding: 7px 10px; }
+.fl-result-controls select { color: var(--color-neutral-900); border: 0; background: transparent; }
+.facility-list-page .fl-preview-disclosure strong { display: inline-block; border-radius: 999px; background: #d1fae5; padding: 3px 9px; font-size: 12px; }
+.facility-list-page .fl-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.facility-list-page .fl-card { border-color: var(--color-border); }
+.facility-list-page .fl-card h3 { font-size: 17px; color: var(--color-neutral-900); }
+.facility-list-page .fl-district { justify-self: start; border-radius: 6px; background: #f1f5f9; color: #334155; padding: 3px 8px; font-size: 12px; }
+.facility-list-page .fl-card a.fl-detail { width: 100%; justify-content: center; background: var(--color-brand); border-color: var(--color-brand); color: white; }
+.facility-list-page .fl-card a.fl-detail:hover { background: var(--color-brand-hover); }
+.facility-list-page .fl-card button.fl-recurring-continue,
+.facility-list-page .fl-card a.fl-detail.fl-detail-secondary { color: #fff; background: #047857; border-color: #047857; }
+.facility-list-page .fl-card button.fl-recurring-continue:enabled:hover,
+.facility-list-page .fl-card a.fl-detail.fl-detail-secondary:hover { color: #fff; background: #065f46; border-color: #065f46; }
+.facility-list-page .fl-card button.fl-recurring-continue:disabled { color: #475569; background: #e2e8f0; border-color: #cbd5e1; opacity: 1; }
+.facility-list-page .fl-card :is(button.fl-recurring-continue, a.fl-detail-secondary):focus-visible { outline: 2px solid #047857; outline-offset: 3px; }
+.facility-list-page .fl-pagination { gap: 6px; flex-wrap: wrap; }
+.facility-list-page .fl-pagination button { min-width: 36px; padding: 8px; border: 1px solid var(--color-border); border-radius: 8px; background: white; }
+.facility-list-page .fl-pagination [aria-current] { background: var(--color-brand); border-color: var(--color-brand); color: white; }
+@media (max-width: 1023px) {
+  .facility-list-page { --listing-gutter: 24px; }
+  .fl-intro-court { display: none; }
+  .facility-list-page .fl-grid,.facility-list-page .fl-search-single-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .facility-list-page .fl-results-heading { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 767px) {
+  .facility-list-page .fl-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 639px) {
+  .facility-list-page { --listing-gutter: 16px; }
+  .facility-list-page .fl-intro,.facility-list-page .fl-content { padding-block: 28px; }
+  .facility-list-page .fl-search { padding: 20px; }
+  .facility-list-page .fl-search-single-fields { grid-template-columns: minmax(0,1fr); }
+  .facility-list-page .fl-mode button { white-space: normal; }
+}
+
+.facility-list-page .fl-card { border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.facility-list-page .fl-card-media { aspect-ratio: 16 / 10; }
+.facility-list-page .fl-card-body { padding: var(--space-4); }
+.facility-list-page .fl-card a.fl-detail { margin-top: auto; }
+.facility-list-page .fl-pagination button { min-height: 40px; border-radius: var(--radius-md); }
