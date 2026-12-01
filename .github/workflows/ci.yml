@@ -84,3 +84,27 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+
+  docker-verification:
+    name: Docker build and smoke test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Build release image
+        run: docker build --file Dockerfile --tag booking-ci:${{ github.sha }} .
+
+      - name: Verify Prisma Client and Singapore CA
+        run: |
+          docker run --rm --network none --entrypoint node \
+            booking-ci:${{ github.sha }} -e '
+              const assert = require("node:assert/strict");
+              const fs = require("node:fs");
+              const { X509Certificate } = require("node:crypto");
+              assert.equal(typeof require("@prisma/client").PrismaClient, "function");
+              assert(new X509Certificate(fs.readFileSync("/app/certs/supabase-singapore-ca.crt")).ca);
+              assert.equal(process.env.DATABASE_URL, undefined);
+            '
