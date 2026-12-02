@@ -7,7 +7,7 @@
   "rewrites": [
     {
       "source": "/api/v1/:path*",
-      "destination": "https://render-backend.invalid/api/v1/:path*"
+      "destination": "https://datlichsancaulong-api.onrender.com/api/v1/:path*"
     },
     {
       "source": "/((?!api(?:/|$)).*)",
