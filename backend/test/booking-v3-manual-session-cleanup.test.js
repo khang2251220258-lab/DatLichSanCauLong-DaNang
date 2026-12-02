@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import {
   MANUAL_SESSION_CLEANUP_CONFIRMATION, assertManualSessionCleanupConfig,
   assertManualSessionManifest, assertOwnedManualGraph, resolveManualSessionManifest,
@@ -13,11 +14,12 @@ const env={NODE_ENV:'development',BOOKING_V3_REHEARSAL_DATABASE_URL:url,
   BOOKING_V3_REHEARSAL_EXPECTED_DATABASE_OID:'16949',BOOKING_V3_REHEARSAL_TARGET_FINGERPRINT:rehearsalTargetFingerprint(url),
   BOOKING_V3_REHEARSAL_CONFIRM:REHEARSAL_CONFIRMATION};
 const target=rehearsalTarget(env);
+const fixtureFilename='manual_fixture_00000000-0000-4000-8000-000000000000.json';
 const session={run_id:'manual_00000000-0000-4000-8000-000000000000',type:'BOOKING_V3_MANUAL_SESSION',
   database_identity:{host:target.host,port:target.port,database:target.database,user:target.user,oid:target.expectedDatabaseOid,fingerprint:target.fingerprint},
   baseline_booking_ids:['1','2','3'],manual_booking_ids:['20'],baseline_auth_session_ids:[],manual_auth_session_ids:['30','31'],
   fixture_contact_before:{phone:'0000000000',zalo_contact:'0000000001'},
-  fixture_manifest:`${process.cwd()}\\.booking-v3-rehearsal\\manual_fixture_00000000-0000-4000-8000-000000000000.json`};
+  fixture_manifest:join(process.cwd(),'.booking-v3-rehearsal',fixtureFilename)};
 const fixture={records:{users:['10','11','12'],courts:['15'],facilities:['14']}};
 const graph={bookings:[{id:'20',customer_id:'10',court_id:'15',confirmed_by_user_id:'11',status:'CONFIRMED',booking_flow_version:3,booking_flow_variant:'DIRECT_OWNER_CONTACT'}],
   booking_slots:[{id:'21',booking_id:'20'}],court_slot_locks:[{id:'21'}],reconciliation_events:[{id:'22',booking_id:'20',actor_user_id:'10'}],
@@ -33,6 +35,8 @@ test('manual session manifest and path are exact and target-bound',()=>{
   assert.equal(assertManualSessionManifest(structuredClone(session),target).manual_booking_ids[0],'20');
   assert.match(resolveManualSessionManifest('manual_00000000-0000-4000-8000-000000000000.json'),/\.booking-v3-rehearsal/);
   assert.throws(()=>resolveManualSessionManifest('../manual_00000000-0000-4000-8000-000000000000.json'),/MANIFEST_INVALID/);
+  assert.throws(()=>assertManualSessionManifest({...session,fixture_manifest:join(process.cwd(),fixtureFilename)},target),/FIXTURE_MANIFEST_INVALID/);
+  assert.throws(()=>assertManualSessionManifest({...session,fixture_manifest:join(process.cwd(),'.booking-v3-rehearsal','fixture.json')},target),/FIXTURE_MANIFEST_INVALID/);
   assert.throws(()=>assertManualSessionManifest({...session,database_identity:{...session.database_identity,oid:'1'}},target),/TARGET_MISMATCH/);
 });
 
