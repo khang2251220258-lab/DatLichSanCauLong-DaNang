@@ -121,7 +121,9 @@ it('supports Enter submit and omits empty keyword and district values', async ()
     expect(location.pathname).toBe('/facilities');
     expect(location.searchParams.has('q')).toBe(false);
     expect(location.searchParams.has('district')).toBe(false);
-    expect(location.searchParams.get('date')).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(location.searchParams.has('date')).toBe(false);
+    expect(location.searchParams.has('start_time')).toBe(false);
+    expect(location.searchParams.has('end_time')).toBe(false);
   });
 });
 
@@ -142,10 +144,12 @@ it('clears all search filters locally and preserves public header session states
   fireEvent.change(screen.getByLabelText('Tên sân hoặc cơ sở'), { target: { value: 'Sân cần xóa' } });
   fireEvent.change(screen.getByLabelText('Khu vực'), { target: { value: districts[4] } });
   fireEvent.change(screen.getByLabelText('Giờ bắt đầu'), { target: { value: '08:00' } });
+  fireEvent.change(screen.getByLabelText('Giờ kết thúc'), { target: { value: '09:00' } });
   fireEvent.click(screen.getByRole('button', { name: 'Xóa bộ lọc' }));
   expect(screen.getByLabelText('Tên sân hoặc cơ sở').value).toBe('');
   expect(screen.getByLabelText('Khu vực').value).toBe('');
-  expect(screen.getByLabelText('Giờ bắt đầu').value).toBe('18:00');
+  expect(screen.getByLabelText('Giờ bắt đầu').value).toBe('');
+  expect(screen.getByLabelText('Giờ kết thúc').value).toBe('');
   expect(screen.getByTestId('home-location').textContent).toBe('/');
   expect(screen.getByText('Chưa thể kiểm tra phiên')).toBeTruthy();
   expect(screen.queryByRole('link', { name: 'Đăng nhập' })).toBeNull();
