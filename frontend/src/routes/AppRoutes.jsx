@@ -65,7 +65,7 @@ export function RouteLoading() {
 
 export function AppRoutes({ tokenVault, catalogModeEnabled = hybridDemoCatalogEnabled, publicCatalogOnly = configuredPublicCatalogOnly }) {
   return <BookingDraftProvider><Suspense fallback={<RouteLoading/>}><Routes>
-    <Route element={<CustomerWorkspace />}>
+    <Route element={<CustomerWorkspace publicBrowsing />}>
     <Route path="/" element={<Home />} />
     <Route path="/facilities" element={<FacilityList bookingEnabled={!publicCatalogOnly} catalogModeEnabled={catalogModeEnabled} />} />
     <Route path="/facilities/:facility_id" element={<FacilityDetail bookingEnabled={!publicCatalogOnly} />} />
