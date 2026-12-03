@@ -28,19 +28,20 @@ function CourtLines() {
 
 export function Home() {
   const today = localSearchDate(), navigate = useNavigate();
-  const [q, setQ] = useState(''), [district, setDistrict] = useState(''), [date, setDate] = useState(today), [startTime, setStartTime] = useState('18:00'), [endTime, setEndTime] = useState('19:00'), [searchError, setSearchError] = useState('');
+  const [q, setQ] = useState(''), [district, setDistrict] = useState(''), [date, setDate] = useState(today), [startTime, setStartTime] = useState(''), [endTime, setEndTime] = useState(''), [searchError, setSearchError] = useState('');
   function submitSearch(event) {
     event.preventDefault();
-    const interval = { date, start_time: startTime, end_time: endTime }, error = validateSearchInterval(interval, today);
+    const interval = startTime || endTime ? { date, start_time: startTime, end_time: endTime } : null;
+    const error = interval && validateSearchInterval(interval, today);
     if (error) { setSearchError(error); return; }
-    const params = new URLSearchParams(interval), normalizedQuery = q.trim().normalize('NFC'), normalizedDistrict = district.trim().normalize('NFC');
+    const params = new URLSearchParams(interval ?? undefined), normalizedQuery = q.trim().normalize('NFC'), normalizedDistrict = district.trim().normalize('NFC');
     if (normalizedQuery) params.set('q', normalizedQuery);
     if (normalizedDistrict) params.set('district', normalizedDistrict);
     setSearchError('');
-    navigate(`/facilities?${params}`);
+    navigate(params.size ? `/facilities?${params}` : '/facilities');
   }
   function clearSearch() {
-    setQ(''); setDistrict(''); setDate(today); setStartTime('18:00'); setEndTime('19:00'); setSearchError('');
+    setQ(''); setDistrict(''); setDate(today); setStartTime(''); setEndTime(''); setSearchError('');
   }
   return <div className="home-page"><Header/><main className="home-main"><CourtLines/>
     <section className="home-search-section" aria-labelledby="home-search-title"><div className="home-search-shell">
@@ -51,8 +52,8 @@ export function Home() {
           <label>Khu vực<Icon name="pin"/><select aria-label="Khu vực" value={district} onChange={event => setDistrict(event.target.value)}><option value="">Tất cả khu vực</option>{districts.map(value => <option key={value}>{value}</option>)}</select></label>
         </div><div className="home-search-row home-schedule">
           <label>Ngày chơi<Icon name="calendar"/><input aria-label="Ngày chơi" type="date" value={date} min={today} max={addDays(today, 30)} onChange={event => setDate(event.target.value)} /></label>
-          <label>Giờ bắt đầu<Icon name="clock"/><select aria-label="Giờ bắt đầu" value={startTime} onChange={event => setStartTime(event.target.value)}>{timeOptions.map(value => <option key={value}>{value}</option>)}</select></label>
-          <label>Giờ kết thúc<Icon name="clock"/><select aria-label="Giờ kết thúc" value={endTime} onChange={event => setEndTime(event.target.value)}>{timeOptions.map(value => <option key={value}>{value}</option>)}</select></label>
+          <label>Giờ bắt đầu<Icon name="clock"/><select aria-label="Giờ bắt đầu" value={startTime} onChange={event => setStartTime(event.target.value)}><option value="">Chọn giờ</option>{timeOptions.map(value => <option key={value}>{value}</option>)}</select></label>
+          <label>Giờ kết thúc<Icon name="clock"/><select aria-label="Giờ kết thúc" value={endTime} onChange={event => setEndTime(event.target.value)}><option value="">Chọn giờ</option>{timeOptions.map(value => <option key={value}>{value}</option>)}</select></label>
         </div>
         </div>
         {searchError && <p role="alert" className="home-search-error">{searchError}</p>}
