@@ -24,9 +24,10 @@ export function RequireAuth({ capability, children }) {
       : children || <Outlet />}</SessionBoundary>;
 }
 
-export function CustomerWorkspace() {
+export function CustomerWorkspace({ publicBrowsing = false }) {
   const auth = useAuth();
   if (import.meta.env.VITE_EXCLUSIVE_ROLES !== '1') return <Outlet />;
   const target = auth.status === 'authenticated' ? exclusiveWorkspacePath(auth.user) : null;
-  return <SessionBoundary>{target ? <Navigate to={target} replace /> : <Outlet />}</SessionBoundary>;
+  const content = target ? <Navigate to={target} replace /> : <Outlet />;
+  return publicBrowsing ? content : <SessionBoundary>{content}</SessionBoundary>;
 }
