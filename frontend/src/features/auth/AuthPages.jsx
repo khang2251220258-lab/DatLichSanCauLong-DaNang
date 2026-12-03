@@ -76,12 +76,16 @@ const gatewayRoles = [
 ];
 
 export function LoginGateway() {
-  const { state } = useLocation();
+  const { state, search } = useLocation();
+  const googleCode = new URLSearchParams(search).get('google');
+  const googleNotice = Object.hasOwn(googleMessages, googleCode) ? googleMessages[googleCode] : '';
   return <AuthLayout redesign="gateway" title="Chọn cổng đăng nhập"
     subtitle="Vui lòng chọn vai trò của bạn để tiếp tục truy cập hệ thống đặt sân cầu lông tại Đà Nẵng."
     strip={<><span>Chưa có tài khoản đặt sân?</span><Link to="/register" state={state?.from ? {from:state.from} : null}>Đăng ký khách hàng <span aria-hidden="true">→</span></Link></>}>
+    {googleNotice && <Notice>{googleNotice}</Notice>}
     <nav className="auth-roles" aria-label="Cổng đăng nhập">
-      {gatewayRoles.map(([role, title, tag, description]) => <Link key={role} className="auth-role" to={'/' + role + '/login'}
+      {gatewayRoles.map(([role, title, tag, description]) => <Link key={role} className="auth-role"
+        to={'/' + role + '/login' + (role === 'customer' && googleNotice ? '?google=' + googleCode : '')}
         replace={role === 'customer' && Boolean(state?.from)}
         state={role === 'customer' ? state : null} aria-labelledby={'auth-role-' + role} aria-describedby={'auth-description-' + role}>
         <span className={'auth-mark auth-mark-' + role}><AuthIcon name={role}/></span>
