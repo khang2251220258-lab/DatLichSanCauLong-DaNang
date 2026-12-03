@@ -32,10 +32,31 @@ export function TermsBookingActions({booking,owner=false,serverTime,refresh}) {
       }
     }finally{lock.current=false;setBusy(false);}
   }
+  const { phone, zalo } = booking.facility_contact;
   return <section className="bk-panel">
     <h2>Điều khoản đã chấp nhận</h2><p>{booking.accepted_terms.text}</p>
-    <p>Điện thoại chủ sân: {booking.facility_contact.phone}{booking.facility_contact.zalo&&<> · Zalo: {booking.facility_contact.zalo}</>}</p>
-    <p>Tổng giá trị đặt sân: {money(booking.total_amount)}</p>
+    {owner ? <p>Điện thoại chủ sân: {booking.facility_contact.phone}{booking.facility_contact.zalo&&<> · Zalo: {booking.facility_contact.zalo}</>}</p>
+      : (phone || zalo) && <section className="bk-owner-contact" aria-labelledby="bk-owner-contact-title">
+        <div className="bk-owner-contact-heading">
+          <span className="bk-owner-contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 11v9h16v-9M3 8l2-4h14l2 4v2a2 2 0 0 1-4 0 2 2 0 0 1-5 0 2 2 0 0 1-5 0 2 2 0 0 1-4 0V8ZM10 20v-5h4v5"/>
+            </svg>
+          </span>
+          <div><h2 id="bk-owner-contact-title">Liên hệ chủ sân</h2><p>{booking.facility_name_snapshot}</p></div>
+        </div>
+        <div className="bk-owner-contact-methods">
+          {phone && <div className="bk-owner-contact-method">
+            <dl><dt>Điện thoại</dt><dd>{phone}</dd></dl>
+            <a className="bk-owner-contact-call" href={`tel:${encodeURIComponent(phone).replace(/^%2B/, '+')}`}>Gọi chủ sân</a>
+          </div>}
+          {zalo && <div className="bk-owner-contact-method">
+            <dl><dt>Zalo</dt><dd>{zalo}</dd></dl>
+            <a href={`https://zalo.me/${encodeURIComponent(zalo)}`} target="_blank" rel="noopener noreferrer">Nhắn Zalo</a>
+          </div>}
+        </div>
+      </section>}
+    <p className={owner ? undefined : 'bk-terms-total'}>Tổng giá trị đặt sân: {money(booking.total_amount)}</p>
     {booking.rejection_reason&&<p>Lý do từ chối: {booking.rejection_reason}</p>}
     {booking.cancellation_reason&&<p>Lý do hủy: {booking.cancellation_reason}</p>}
     {error&&<p role="alert">{error}</p>}
