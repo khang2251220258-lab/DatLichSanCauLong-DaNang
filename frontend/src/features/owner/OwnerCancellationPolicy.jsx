@@ -1,7 +1,6 @@
 /* oxlint-disable react/set-state-in-effect */
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { facilityStatusLabels } from '../../domain/statusLabels';
 import { detailResponse, ownerCancellationPolicyResponse } from '../../services/responseValidators';
 import { OwnerFacilityNav, OwnerLayout, ownerError, useOwnerApi, useOwnerRead } from './OwnerShared';
 import './owner-management.css';
@@ -60,8 +59,7 @@ export function OwnerCancellationPolicy() {
   const readError = facilityRead.error || policyRead.error;
   return <OwnerLayout><div className="oba-breadcrumb"><Link to="/owner/facilities">Cơ sở của tôi</Link><span>›</span><Link to={`/owner/facilities/${facility_id}`}>{facility?.name || 'Chi tiết cơ sở'}</Link><span>›</span><strong>Chính sách hủy</strong></div>
     {loading ? <p role="status">Đang tải dữ liệu…</p> : readError ? <div className="ow-error" role="alert"><p>{ownerError(readError)}</p><button onClick={() => { void facilityRead.refresh(); void policyRead.refresh(); }}>Thử lại</button></div> : <>
-      <div className="ocp-facility-head"><div><h1>{facility.name}</h1><p>{facility.address}</p></div><span className={`om-status ${facility.status}`}>{facilityStatusLabels[facility.status] || facility.status}</span></div>
-      <OwnerFacilityNav facilityId={facility_id} active="cancellation"/>
+      <OwnerFacilityNav facilityId={facility_id} active="cancellation" facility={facility}/>
       {pending && <p className="om-state-note pending" role="status">Cơ sở đang chờ duyệt. Bạn chỉ có thể xem chính sách hủy lúc này.</p>}
       <form className="om-card ocp-card" onSubmit={save} noValidate><h2>Chính sách hủy</h2><p>Thiết lập thời hạn khách hàng được phép hủy đặt sân.</p>
         {policy === null && <p className="ocp-empty" role="status">Chưa thiết lập chính sách hủy. Chính sách mới chỉ áp dụng cho các đơn đặt sân được tạo sau khi lưu.</p>}

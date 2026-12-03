@@ -2,6 +2,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { WorkspaceIcon } from '../../components/WorkspaceIcon';
+import { facilityStatusLabels } from '../../domain/statusLabels';
+import { ownerFacilityImagesResponse } from '../../services/responseValidators';
 import { Header } from '../facilities/PublicLayout';
 import { useAuth } from '../auth/useAuth';
 import { errorMessage } from '../../services/api';
@@ -89,18 +91,47 @@ export const termsResponse=response=>Boolean(response && Object.keys(response).l
     && /^[0-9a-f-]{36}$/i.test(response.data.revision) && Number.isFinite(Date.parse(response.data.updated_at)))));
 
 const facilitySections = [
-  ['details', 'Thông tin cơ sở', id => `/owner/facilities/${id}`],
-  ['presentation', 'Hình ảnh & tiện ích', id => `/owner/facilities/${id}/images-amenities`],
-  ['courts', 'Quản lý sân', id => `/owner/facilities/${id}/courts`],
-  ['pricing', 'Bảng giá', id => `/owner/facilities/${id}/pricing`],
-  ['cancellation', 'Chính sách hủy', id => `/owner/facilities/${id}/cancellation-policy`],
-  ['contact', 'Điện thoại & Zalo', id => `/owner/facilities/${id}/contact`],
+  ['details', 'Thông tin cơ sở', id => `/owner/facilities/${id}`, 'overview'],
+  ['presentation', 'Hình ảnh & tiện ích', id => `/owner/facilities/${id}/images-amenities`, 'amenities'],
+  ['courts', 'Quản lý sân', id => `/owner/facilities/${id}/courts`, 'facilities'],
+  ['pricing', 'Bảng giá', id => `/owner/facilities/${id}/pricing`, 'analytics'],
+  ['cancellation', 'Chính sách hủy', id => `/owner/facilities/${id}/cancellation-policy`, 'bookings'],
+  ['contact', 'Điện thoại & Zalo', id => `/owner/facilities/${id}/contact`, 'users'],
 ];
-export function OwnerFacilityNav({ facilityId, active }) {
+export function OwnerFacilityNav({ facilityId, active, facility, images, termsRead }) {
+  const imagesPath = facility ? '/owner/facilities/' + encodeURIComponent(facility.id) + '/images' : null;
+  const imagesRead = useOwnerRead(images === undefined ? imagesPath : null, ownerFacilityImagesResponse);
+  const cover = (images ?? imagesRead.data?.data)?.[0];
   const termsPath = facilityId ? '/owner/facilities/' + encodeURIComponent(facilityId) + '/terms' : null;
-  const terms = useOwnerRead(import.meta.env.VITE_EXCLUSIVE_ROLES === '1' ? termsPath : null, termsResponse);
-  const sections = terms.data && !terms.error && !terms.busy ? [...facilitySections, ['terms', 'Điều khoản đặt sân', () => termsPath]] : facilitySections;
-  return <nav className="oba-tabs" aria-label="Cấu hình cơ sở">{sections.map(([key, label, route]) => route
-    ? <Link key={key} className={active === key ? 'active' : ''} aria-current={active === key ? 'page' : undefined} to={route(facilityId)}>{label}</Link>
-    : <span key={key} aria-disabled="true">{label}</span>)}</nav>;
+  const exclusive = import.meta.env.VITE_EXCLUSIVE_ROLES === '1';
+  const navTerms = useOwnerRead(exclusive && !termsRead ? termsPath : null, termsResponse);
+  const terms = termsRead ?? navTerms;
+  const sections = exclusive && terms.data && !terms.error && !terms.busy ? [...facilitySections, ['terms', 'Điều khoản đặt sân', () => termsPath, 'requests']] : facilitySections;
+  const tabs = useRef(null);
+  useEffect(() => {
+    function showActiveTab() {
+      const nav = tabs.current;
+      const tab = nav?.querySelector('[aria-current="page"]');
+      if (!tab || nav.scrollWidth <= nav.clientWidth) return;
+      const frame = nav.getBoundingClientRect(), bounds = tab.getBoundingClientRect();
+      if (bounds.left < frame.left + 4) nav.scrollLeft += bounds.left - frame.left - 4;
+      else if (bounds.right > frame.right - 4) nav.scrollLeft += bounds.right - frame.right + 4;
+    }
+    showActiveTab();
+    window.addEventListener('resize', showActiveTab);
+    return () => window.removeEventListener('resize', showActiveTab);
+  }, [active, sections.length]);
+  return <>
+    {facility && <header className="oba-summary">
+      {cover && <img src={cover.url} alt="" />}
+      <div className="oba-summary-copy">
+        <h1>{facility.name}</h1>
+        <p><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>{facility.address}</span></p>
+      </div>
+      <span className={'om-status '+facility.status}>{facilityStatusLabels[facility.status] || facility.status}</span>
+    </header>}
+    <nav ref={tabs} className="oba-tabs" aria-label="Cấu hình cơ sở">{sections.map(([key, label, route, icon]) => route
+      ? <Link key={key} className={active === key ? 'active' : ''} aria-current={active === key ? 'page' : undefined} to={route(facilityId)}><WorkspaceIcon name={icon}/>{label}</Link>
+      : <span key={key} aria-disabled="true">{label}</span>)}</nav>
+  </>;
 }

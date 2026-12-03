@@ -87,15 +87,17 @@ export function OwnerFacilityDetail() {
     finally { setBusy(false); }
   }
   return <OwnerLayout><State loading={read.loading} error={read.error} retry={read.refresh} errorTitle="Chi tiết cơ sở">
-    {facility && <><div className="om-heading"><div><Link className="om-back" to="/owner/facilities">← Cơ sở của tôi</Link><h1>{facility.name}</h1></div><div className="om-actions">
+    {facility && <><Link className="om-back" to="/owner/facilities">← Cơ sở của tôi</Link>
+    <OwnerFacilityNav facilityId={facility.id} active="details" facility={facility}/>
+    <div className="om-heading"><div className="om-actions">
       {facility.status === 'DRAFT' && <button className="om-primary" onClick={() => setConfirming(true)}>Gửi duyệt</button>}
       {editableFacility(facility.status) ? <Link className="om-primary" to={`/owner/facilities/${facility.id}/edit`}>Chỉnh sửa</Link> : <span className="om-disabled" title="Trạng thái hiện tại không cho phép sửa thông tin cơ bản">Chỉnh sửa</span>}
       <Link className="om-outline" to={`/owner/facilities/${facility.id}/courts`}>Quản lý sân</Link><Link className="om-outline" to={`/owner/facilities/${facility.id}/pricing`}>Cấu hình giá</Link>
-    </div></div><OwnerFacilityNav facilityId={facility.id} active="details"/><section className="om-card om-detail">
+    </div></div><section className="om-card om-detail">
       <div><small>Tên cơ sở</small><strong>{facility.name}</strong></div><div><small>Giờ mở cửa</small><strong>{facility.opening_time}</strong></div>
       <div><small>Địa chỉ</small><strong>{facility.address}</strong></div><div><small>Giờ đóng cửa</small><strong>{facility.closing_time}</strong></div>
       <div><small>Khu vực</small><strong>{facility.district}</strong></div><div><small>Mô tả</small><strong>{facility.description || 'Chưa cập nhật'}</strong></div>
-      <div><small>Số điện thoại</small><strong>{facility.phone}</strong></div><div><small>Trạng thái</small><StatusBadge status={facility.status}/></div>
+      <div><small>Số điện thoại</small><strong>{facility.phone}</strong></div>
     </section>
     {facility.status === 'PENDING' && <p className="om-state-note pending" role="status">Đang chờ quản trị viên duyệt cơ sở.</p>}
     {facility.status === 'REJECTED' && facility.rejection_reason && <section className="om-state-note rejected"><strong>Lý do từ chối</strong><p>{facility.rejection_reason}</p></section>}
@@ -143,8 +145,8 @@ export function OwnerCourtList() {
   const facilityRead = useOwnerRead('/owner/facilities/'+encodeURIComponent(facility_id), detailResponse);
   const read = useOwnerRead(`/owner/facilities/${encodeURIComponent(facility_id)}/courts?page=${page}&page_size=20`, listResponse), rows = read.data?.data || [];
   const pending = facilityRead.data?.data?.status === 'PENDING';
-  return <OwnerLayout><div className="om-heading"><div><h1>Quản lý sân</h1><p>{facilityRead.data?.data?.name || 'Cơ sở'}</p></div>{pending?<span className="om-disabled">+ Thêm sân</span>:<Link className="om-primary" to={`/owner/facilities/${facility_id}/courts/new`}>+ Thêm sân</Link>}</div>
-    <OwnerFacilityNav facilityId={facility_id} active="courts"/>
+  return <OwnerLayout><OwnerFacilityNav facilityId={facility_id} active="courts" facility={facilityRead.data?.data}/>
+    <div className="om-heading"><h2>Quản lý sân</h2>{pending?<span className="om-disabled">+ Thêm sân</span>:<Link className="om-primary" to={`/owner/facilities/${facility_id}/courts/new`}>+ Thêm sân</Link>}</div>
     {pending && <p className="om-state-note pending" role="status">{pendingCourtMessage}</p>}
     <State loading={read.loading || facilityRead.loading} error={read.error || facilityRead.error} empty={!rows.length} retry={() => { void read.refresh(); void facilityRead.refresh(); }}>
       <div className="om-court-list">{rows.map(c => <article className="om-card om-court-card" key={c.id}>
@@ -224,8 +226,8 @@ export function OwnerPricing() {
   const change = (index, key, value) => setRules(current => current.map((rule, i) => i === index ? { ...rule, [key]: value } : rule));
   async function save() { if (pending) return; if (!Array.isArray(validation)) { setError(validation); return; } setBusy(true); setError(''); setSaved(false); try { const result = await auth.request(`/owner/facilities/${facility_id}/price-rules`, { method: 'PUT', body: { rules: validation } }); setRules(result.data.map(rule => ({ start_time: rule.start_time, end_time: rule.end_time, hourly_rate: String(rule.hourly_rate) }))); setSaved(true); } catch (failure) { setError(ownerError(failure)); } finally { setBusy(false); } }
   return <OwnerLayout><State loading={read.loading || facilityRead.loading} error={read.error || facilityRead.error} retry={() => { void read.refresh(); void facilityRead.refresh(); }}>
-    <div className="om-heading"><div><h1>Cấu hình giá</h1><p>{facility?.name}</p><p>Giá được áp dụng chung cho tất cả sân của cơ sở.</p></div></div>
-    <OwnerFacilityNav facilityId={facility_id} active="pricing"/>
+    <OwnerFacilityNav facilityId={facility_id} active="pricing" facility={facility}/>
+    <div className="om-heading"><div><h2>Cấu hình giá</h2><p>Giá được áp dụng chung cho tất cả sân của cơ sở.</p></div></div>
     {pending && <p className="om-state-note pending" role="status">{pendingPricingMessage}</p>}
     <section className="om-card om-pricing">
       {rules.map((rule, index) => <div className="om-price-row" key={index}>

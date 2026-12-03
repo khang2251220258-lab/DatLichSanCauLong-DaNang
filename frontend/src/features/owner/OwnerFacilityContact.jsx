@@ -1,8 +1,8 @@
 import { useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { facilityStatusLabels } from '../../domain/statusLabels';
 import { detailResponse, ownerFacilityContactReadResponse, ownerFacilityContactResponse } from '../../services/responseValidators';
 import { OwnerFacilityNav, OwnerLayout, ownerError, useOwnerApi, useOwnerRead } from './OwnerShared';
+import './owner-management.css';
 import './owner-contact.css';
 
 const pattern = /^\+?[0-9]{8,15}$/;
@@ -56,11 +56,7 @@ export function OwnerFacilityContact() {
       <strong>Điện thoại &amp; Zalo</strong>
     </div>
     {loading ? <p className="ofc-loading" role="status">Đang tải thông tin liên hệ…</p> : readError || !values ? <div role="alert" className="ow-error ofc-read-error"><p>{ownerError(readError)}</p><button type="button" onClick={() => { void facilityRead.refresh(); void contactRead.refresh(); }}>Thử lại</button></div> : <>
-      <div className="ofc-facility-head">
-        <div><p className="ofc-eyebrow">Cấu hình cơ sở</p><h1>{facility.name}</h1><p>{facility.address}</p></div>
-        <span className={`om-status ${facility.status}`}>{facilityStatusLabels[facility.status] || facility.status}</span>
-      </div>
-      <OwnerFacilityNav facilityId={facility_id} active="contact"/>
+      <OwnerFacilityNav facilityId={facility_id} active="contact" facility={facility}/>
       <form className="ofc-card" onSubmit={save} noValidate>
         <div className="ofc-card-head"><span className="ofc-icon" aria-hidden="true">☎</span><div><h2>Liên hệ nhận booking trực tiếp</h2><p>Khách hàng sử dụng số điện thoại hoặc Zalo để liên hệ chủ sân, trao đổi tiền cọc và xác nhận lịch đặt.</p></div></div>
         <div className="ofc-fields">
