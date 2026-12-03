@@ -331,7 +331,7 @@ Court Core Phase 1: xem [COURT_SPEC.md](specs/COURT_SPEC.md) cho contract valida
 | --- | --- | --- | --- |
 | GET /owner/courts/{court_id}/schedule | from, to | Booking/blocks của Court theo thời gian, thông tin cần vận hành | 422 range |
 | POST /owner/courts/{court_id}/blocks | start_at, end_at, reason | 201 CourtBlock | 409 COURT_BLOCK_CONFLICT; 422 range/reason |
-| DELETE /owner/courts/{court_id}/blocks/{block_id} | Không | 204 chỉ xóa block đó | 404 child ngoài Court |
+| DELETE /owner/courts/{court_id}/blocks/{block_id} | Không | 200 `{ id, deleted: true }` chỉ xóa block đó | 404 child ngoài Court |
 
 Create block khóa User (ID tăng dần, loại trùng) → Facility → Court, dọn hold quá hạn, check overlap booking giữ slot rồi ghi. Không cho khóa đè CONFIRMED/PENDING_CONFIRMATION/PENDING_PAYMENT chưa hết hạn. Delete dùng cùng khóa; block khác vẫn còn hiệu lực.
 
