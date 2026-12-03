@@ -95,8 +95,23 @@
 .bk-terms-detail .bk-detail-summary > .bk-panel{display:flex;flex-direction:column;gap:12px}
 .bk-terms-detail .bk-detail-summary > .bk-panel > p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 .bk-terms-detail .bk-detail-summary > .bk-panel > p:first-of-type{padding:14px;background:#f1f5f9;border-radius:10px;line-height:1.6}
-.bk-terms-detail .bk-detail-summary > .bk-panel > p:nth-of-type(2){padding-top:12px;border-top:1px solid #e2e8f0}
-.bk-terms-detail .bk-detail-summary > .bk-panel > p:nth-of-type(3){order:-1;padding:14px;border-radius:10px;background:#ecfdf5;color:#065f46;font-size:18px;font-weight:800}
+.bk-terms-detail .bk-detail-summary > .bk-panel > .bk-terms-total{order:-1;padding:14px;border-radius:10px;background:#ecfdf5;color:#065f46;font-size:18px;font-weight:800}
+.bk-owner-contact{padding:14px;border:1px solid #d1fae5;border-radius:12px;background:radial-gradient(ellipse 112px 54px at 100% 0%,#d1fae5 98%,transparent),#ecfdf5;color:#0f172a}
+.bk-owner-contact-heading{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.bk-owner-contact-heading p{margin:2px 0 0;color:#475569}
+.bk-owner-contact-icon{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:50%;background:#d1fae5;color:#047857}
+.bk-owner-contact-icon svg{width:24px;height:24px}
+.bk-owner-contact-methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px}
+.bk-owner-contact-method{display:grid;grid-template-rows:1fr auto;gap:10px;min-width:0}
+.bk-owner-contact-method dl{min-width:0;margin:0;padding:10px 12px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;box-shadow:var(--shadow-sm)}
+.bk-owner-contact-method dt{font-size:.875rem;color:#475569}
+.bk-owner-contact-method dd{margin:2px 0 0;font-weight:750;overflow-wrap:anywhere}
+.bk-owner-contact-method a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:44px;padding:8px 10px;border:1px solid #047857;border-radius:10px;color:#047857;font-weight:700;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.bk-owner-contact-method a:hover{background:#d1fae5}
+.bk-owner-contact-method a:focus-visible{outline:2px solid #047857;outline-offset:2px}
+.bk-owner-contact-method .bk-owner-contact-call{background:#047857;color:#fff}
+.bk-owner-contact-method .bk-owner-contact-call:hover{background:#065f46;border-color:#065f46}
+@media(max-width:480px){.bk-owner-contact-methods{grid-template-columns:minmax(0,1fr)}}
 .bk-terms-detail .bk-detail-summary > .bk-panel > button,.bk-terms-detail .ow-modal > button{min-height:44px;padding:8px 14px;border:1px solid #b91c1c;border-radius:10px;background:#fff;color:#b91c1c;font:inherit;font-weight:700}
 .bk-terms-detail button:not(:disabled):hover:is(.bk-detail-summary > .bk-panel > button,.ow-modal > button){background:#fef2f2}
 .bk-terms-detail button:focus-visible{outline:2px solid #047857;outline-offset:3px}
