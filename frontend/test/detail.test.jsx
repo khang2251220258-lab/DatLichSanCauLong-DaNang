@@ -141,17 +141,17 @@ it('gallery caps visible cells, reports remaining images and keeps broken-image 
 it('renders synthetic disclosure and keeps preview-only booking CTA disabled',async()=>{
   const preview={...facility,external_key:'DEMO-FAC-001',data_classification:'SYNTHETIC_GRADUATION_DEMO',booking_eligibility:'PREVIEW_ONLY',demo_disclosure:'Dữ liệu mô phỏng phục vụ đồ án tốt nghiệp.'};
   mock({detail:preview});mount();
-  expect(await screen.findByText(/Đặt sân mô phỏng không giữ sân ngoài thực tế/)).toBeTruthy();
+  expect(await screen.findByText(/Yêu cầu đặt sân mô phỏng không giữ sân ngoài thực tế/)).toBeTruthy();
   expect(screen.queryByText('Dữ liệu mô phỏng phục vụ đồ án')).toBeNull();
   expect(screen.queryByText(/Dữ liệu mô phỏng phục vụ đồ án tốt nghiệp/)).toBeNull();
-  expect(screen.getByText(/Backend cũng từ chối mọi yêu cầu tạo booking/)).toBeTruthy();
+  expect(screen.getByText('Cơ sở mô phỏng này chỉ để tham khảo và không nhận đặt sân.')).toBeTruthy();
   const cta=screen.getByRole('button',{name:'Đặt sân tạm thời chưa mở'});
   expect(cta.disabled).toBe(true);
 });
 it('shows the normal booking action with disclosure for the primary synthetic dataset',async()=>{
   mock({detail:{...facility,external_key:'DEMO-FAC-050',data_classification:'SYNTHETIC_GRADUATION_DEMO',
     booking_eligibility:'BOOKABLE',demo_disclosure:'Đặt sân mô phỏng trong phạm vi đồ án.'}});mount();
-  expect(await screen.findByText(/Đặt sân mô phỏng không giữ sân ngoài thực tế/)).toBeTruthy();
+  expect(await screen.findByText(/Yêu cầu đặt sân mô phỏng không giữ sân ngoài thực tế/)).toBeTruthy();
   expect(screen.queryByText('Dữ liệu mô phỏng phục vụ đồ án')).toBeNull();
   expect(screen.queryByText(/Đặt sân mô phỏng trong phạm vi đồ án/)).toBeNull();
   expect(screen.getByRole('button',{name:'Tiếp tục đặt sân ›'})).toBeTruthy();

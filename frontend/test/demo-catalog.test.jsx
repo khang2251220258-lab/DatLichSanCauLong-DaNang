@@ -21,13 +21,13 @@ test('local UAT retains all 50 previews and does not resolve the historical Faci
 test('offline catalog preserves the remaining synthetic facilities after verified cutover',()=>{
   render(<MemoryRouter initialEntries={['/demo-catalog']}><Routes><Route path="/demo-catalog" element={<DemoCatalogList/>}/></Routes></MemoryRouter>);
   expect(screen.getByText('49 cơ sở')).toBeTruthy();expect(screen.getByText(/171 sân con dự kiến/)).toBeTruthy();
-  expect(screen.getAllByRole('link',{name:'Xem chi tiết mô phỏng'})).toHaveLength(9);
+  expect(screen.getAllByRole('link',{name:'Xem thông tin cơ sở'})).toHaveLength(9);
   fireEvent.change(screen.getByLabelText('Tìm kiếm'),{target:{value:'Demo Đà Nẵng 50'}});
-  expect(screen.getAllByRole('link',{name:'Xem chi tiết mô phỏng'})).toHaveLength(1);
+  expect(screen.getAllByRole('link',{name:'Xem thông tin cơ sở'})).toHaveLength(1);
 });
 test('unverified addresses remain labelled and booking is disabled in detail',()=>{
   render(<MemoryRouter initialEntries={['/demo-catalog/DEMO-FAC-006']}><Routes><Route path="/demo-catalog/:demo_id" element={<DemoCatalogDetail/>}/></Routes></MemoryRouter>);
-  expect(screen.getByText('Chưa xác minh')).toBeTruthy();expect(screen.getByRole('button',{name:'Đặt sân'}).disabled).toBe(true);expect(screen.getByText(/chưa được xác minh ACTIVE/i)).toBeTruthy();
+  expect(screen.getByText('Chưa xác minh')).toBeTruthy();expect(screen.getByRole('button',{name:'Đặt sân'}).disabled).toBe(true);expect(screen.getByText('Cơ sở này chưa được xác minh để nhận đặt sân.')).toBeTruthy();
 });
 test('demo card lazy-loads its illustration and falls back safely when the asset fails',()=>{
   const row={id:'DEMO-FAC-001',name:'Cơ sở mô phỏng',address:'Địa chỉ mô phỏng',district:'Phường Hải Châu',courts:2,opening_time:'06:00',closing_time:'22:00',hourly_price_vnd:80000};
@@ -35,7 +35,7 @@ test('demo card lazy-loads its illustration and falls back safely when the asset
   const image=screen.getByRole('img',{name:'Ảnh minh họa cho Cơ sở mô phỏng'});
   expect(image.getAttribute('loading')).toBe('lazy');
   fireEvent.error(image);
-  expect(screen.getByRole('img',{name:'Ảnh minh họa sân cầu lông'})).toBeTruthy();
+  expect(screen.getByRole('img',{name:'Chưa có ảnh sân cầu lông'})).toBeTruthy();
   expect(screen.getByText('Chưa có ảnh')).toBeTruthy();
 });
 test('filter never promotes missing district data',()=>{expect(filterDemoCatalog([{name:'A',address:'B',district:null}],{district:'Phường An Hải'})).toEqual([])});

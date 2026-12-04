@@ -22,22 +22,22 @@ it.each([404, 'network'])('keeps Admin detail navigation and classifies %s', asy
   });
   vi.stubGlobal('fetch',fetchMock);
   mount('/admin/bookings/50');
-  expect(await screen.findByRole('heading',{name:'Chi tiết booking'})).toBeTruthy();
-  expect(screen.getByRole('link',{name:/Danh sách booking/}).getAttribute('href')).toBe('/admin/bookings');
+  expect(await screen.findByRole('heading',{name:'Chi tiết lượt đặt sân'})).toBeTruthy();
+  expect(screen.getByRole('link',{name:/Danh sách lượt đặt sân/}).getAttribute('href')).toBe('/admin/bookings');
   if(failure===404){
-    expect(await screen.findByText('Booking không khả dụng.')).toBeTruthy();
+    expect(await screen.findByText('Không tìm thấy lượt đặt sân.')).toBeTruthy();
     expect(screen.queryByRole('button',{name:'Thử lại'})).toBeNull();
   }else{
-    expect(await screen.findByText('Chưa thể kết nối để tải booking.')).toBeTruthy();
+    expect(await screen.findByText('Chưa thể kết nối để tải lượt đặt sân.')).toBeTruthy();
     fireEvent.click(screen.getByRole('button',{name:'Thử lại'}));
     await waitFor(()=>expect(fetchMock.mock.calls.filter(([url])=>new URL(url).pathname.endsWith('/admin/bookings/50'))).toHaveLength(2));
   }
   expect(screen.queryByRole('button',{name:'Ghi nhận xử lý'})).toBeNull();
 });
 
-it('Admin filters compose, reset page and pagination uses authoritative metadata',async()=>{const calls=mock();mount('/admin/bookings?page=2');expect(await screen.findByRole('heading',{name:'#50'})).toBeTruthy();fireEvent.change(screen.getByLabelText('Luồng booking'),{target:{value:'DIRECT_OWNER_CONTACT'}});await waitFor(()=>expect(calls.some(call=>call.u.searchParams.get('booking_flow_variant')==='DIRECT_OWNER_CONTACT'&&call.u.searchParams.get('page')==='1')).toBe(true));fireEvent.change(screen.getByLabelText('Thời hạn xử lý'),{target:{value:'true'}});await waitFor(()=>expect(calls.some(call=>call.u.searchParams.get('overdue')==='true')).toBe(true));expect(screen.getByText(/Trang 1\/2/)).toBeTruthy();});
-it('Admin list settles after one successful read instead of looping in loading',async()=>{const calls=mock();mount('/admin/bookings?page=1');expect(await screen.findByRole('heading',{name:'#50'})).toBeTruthy();await new Promise(resolve=>setTimeout(resolve,20));expect(calls.filter(call=>call.u.pathname==='/api/v1/admin/bookings')).toHaveLength(1);expect(screen.queryByText('Đang tải booking…')).toBeNull();});
+it('Admin filters compose, reset page and pagination uses authoritative metadata',async()=>{const calls=mock();mount('/admin/bookings?page=2');expect(await screen.findByRole('heading',{name:'#50'})).toBeTruthy();fireEvent.change(screen.getByLabelText('Hình thức đặt sân'),{target:{value:'DIRECT_OWNER_CONTACT'}});await waitFor(()=>expect(calls.some(call=>call.u.searchParams.get('booking_flow_variant')==='DIRECT_OWNER_CONTACT'&&call.u.searchParams.get('page')==='1')).toBe(true));fireEvent.change(screen.getByLabelText('Thời hạn xử lý'),{target:{value:'true'}});await waitFor(()=>expect(calls.some(call=>call.u.searchParams.get('overdue')==='true')).toBe(true));expect(screen.getByText(/Trang 1\/2/)).toBeTruthy();});
+it('Admin list settles after one successful read instead of looping in loading',async()=>{const calls=mock();mount('/admin/bookings?page=1');expect(await screen.findByRole('heading',{name:'#50'})).toBeTruthy();await new Promise(resolve=>setTimeout(resolve,20));expect(calls.filter(call=>call.u.pathname==='/api/v1/admin/bookings')).toHaveLength(1);expect(screen.queryByText('Đang tải lượt đặt sân…')).toBeNull();});
 
-it('Admin detail validates mutation response and refetches without automatic retry',async()=>{const calls=mock();mount('/admin/bookings/50');expect(await screen.findByText('Booking #50')).toBeTruthy();fireEvent.change(screen.getByLabelText('Lý do xử lý'),{target:{value:'Theo dõi thêm'}});fireEvent.click(screen.getByRole('button',{name:'Ghi nhận xử lý'}));await waitFor(()=>expect(calls.filter(call=>call.u.pathname.endsWith('/direct-resolution'))).toHaveLength(1));expect(calls.filter(call=>call.u.pathname==='/api/v1/admin/bookings/50').length).toBeGreaterThan(1);expect(await screen.findByText(/Đã ghi nhận kết quả/)).toBeTruthy();});
+it('Admin detail validates mutation response and refetches without automatic retry',async()=>{const calls=mock();mount('/admin/bookings/50');expect(await screen.findByText('Lượt đặt sân #50')).toBeTruthy();fireEvent.change(screen.getByLabelText('Lý do xử lý'),{target:{value:'Theo dõi thêm'}});fireEvent.click(screen.getByRole('button',{name:'Ghi nhận xử lý'}));await waitFor(()=>expect(calls.filter(call=>call.u.pathname.endsWith('/direct-resolution'))).toHaveLength(1));expect(calls.filter(call=>call.u.pathname==='/api/v1/admin/bookings/50').length).toBeGreaterThan(1);expect(await screen.findByText(/Đã ghi nhận kết quả/)).toBeTruthy();});
 it('Admin detail presents Direct audit labels and preserves accepted unknown-label fallback',async()=>{mock();mount('/admin/bookings/50');expect(await screen.findByText('Khách hàng tạo yêu cầu đặt sân')).toBeTruthy();expect(screen.getByText('Chủ sân xác nhận tiền cọc')).toBeTruthy();expect(screen.getByText('CUSTOMER_DIRECT_BOOKING_CANCELLED')).toBeTruthy();expect(screen.getByText('Chờ chủ sân xác nhận')).toBeTruthy();});
 it('Admin timeline CSS keeps narrow-grid content shrinkable and wrappable',()=>{const css=readFileSync(resolve('src/features/admin/admin-ui.css'),'utf8');expect(css).toMatch(/\.aui-timeline-head\{[^}]*min-width:0/);expect(css).toMatch(/\.aui-timeline-head strong\{[^}]*min-width:0;overflow-wrap:anywhere/);expect(css).toContain('.aui-timeline-head{display:grid;grid-template-columns:minmax(0,1fr)}');expect(css).not.toMatch(/(?:html|body)\s*\{[^}]*overflow-x\s*:\s*hidden/);});

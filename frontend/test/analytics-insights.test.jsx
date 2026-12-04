@@ -37,7 +37,7 @@ it.each([true, false])('renders the effective disclosure and preserves metrics f
   const mode = value => ({value:{...fixture,meta:{...fixture.meta,graduation_demo_analytics:value}}});
   mocks.read.mockReturnValue(mode(true));
   const {rerender}=render(<AnalyticsInsights path="/analytics/overview" admin={admin}/>);
-  expect(screen.queryByText(/bao gồm dữ liệu mô phỏng đã được duyệt/)).toBeTruthy();
+  expect(screen.queryByText('Thống kê có bao gồm dữ liệu mô phỏng.')).toBeTruthy();
   expect(screen.queryByText(/loại trừ các cơ sở mô phỏng/)).toBeNull();
   const kpis=document.querySelector('.ai-kpis').textContent;
   mocks.read.mockReturnValue(mode(false));
@@ -46,7 +46,7 @@ it.each([true, false])('renders the effective disclosure and preserves metrics f
   expect(document.querySelector('.ai-kpis').textContent).toBe(kpis);
   mocks.read.mockReturnValue({value:fixture});
   rerender(<AnalyticsInsights path="/analytics/overview" admin={admin}/>);
-  expect(screen.queryByText(/bao gồm dữ liệu mô phỏng đã được duyệt|loại trừ các cơ sở mô phỏng/)).toBeNull();
+  expect(screen.queryByText(/Thống kê có bao gồm dữ liệu mô phỏng|loại trừ các cơ sở mô phỏng/)).toBeNull();
   expect(analyticsInsightsResponse(mode(true).value)).toBe(true);
   expect(analyticsInsightsResponse(mode(false).value)).toBe(true);
   expect(analyticsInsightsResponse(mode('true').value)).toBe(false);

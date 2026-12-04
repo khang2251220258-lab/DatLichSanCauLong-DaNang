@@ -94,10 +94,10 @@ it('changes the unified source and page count without sending a source parameter
   const calls=transport(()=>response([facility],{page:1,page_size:100,total:1}));
   mount('/facilities?page=2',true);
   await screen.findByText('50 cơ sở');
-  fireEvent.click(screen.getByRole('button',{name:'Cơ sở API'}));
+  fireEvent.click(screen.getByRole('button',{name:'Danh mục chính'}));
   expect(await screen.findByText('1 cơ sở')).toBeTruthy();
   expect(screen.getByRole('button',{name:'Trang 1'}).getAttribute('aria-current')).toBe('page');
-  fireEvent.click(screen.getByRole('button',{name:'Catalog mô phỏng'}));
+  fireEvent.click(screen.getByRole('button',{name:'Cơ sở xem trước'}));
   expect(await screen.findByText('49 cơ sở')).toBeTruthy();
   expect(screen.queryByRole('heading',{name:facility.name})).toBeNull();
   expect(calls.every(url=>!url.searchParams.has('source'))).toBe(true);
