@@ -73,7 +73,7 @@ function Chart({kind,title=labels[kind],rows,type='bars'}) {
 
 export function AnalyticsInsights({path,admin=false}) {
   const read=useReliableAdminRead(path,analyticsInsightsResponse);
-  if (read.loading) return <p role="status">Đang tải phân tích booking…</p>;
+  if (read.loading) return <p role="status">Đang tải thống kê đặt sân…</p>;
   if (read.error) return <div role="alert">Chưa thể tải phân tích. <button type="button" onClick={()=>void read.refresh().catch(()=>{})}>Thử lại</button></div>;
   const data=read.value?.data;
   if (!data) return null;
@@ -92,7 +92,7 @@ export function AnalyticsInsights({path,admin=false}) {
   ];
   return <section className={`ai-dashboard ai-${admin?'admin':'owner'}`} aria-label="Phân tích đặt sân"><h2>Phân tích đặt sân</h2>
     <div className="ai-disclosure">
-    {demoMode===true && <p>Thống kê bao gồm dữ liệu mô phỏng đã được duyệt để trình diễn đồ án.</p>}
+    {demoMode===true && <p>Thống kê có bao gồm dữ liệu mô phỏng.</p>}
     {demoMode===false && <p>Thống kê hoạt động loại trừ các cơ sở mô phỏng và cơ sở chỉ xem trước.</p>}
     <p>Dữ liệu lịch sử chưa phân loại có thể xuất hiện. Giá trị đặt sân không phản ánh doanh thu đã nhận.</p>
     {admin && <p>Thống kê tài khoản và đăng ký có thể bao gồm tài khoản mô phỏng.</p>}

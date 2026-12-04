@@ -80,7 +80,7 @@ it('renders only the search-first workspace without promotional Home sections or
   expect(screen.queryByRole('img')).toBeNull();
   expect(calls.filter(call => call.pathname.endsWith('/facilities'))).toHaveLength(0);
   expect(screen.queryByText(/danh mục xem trước được gắn nhãn|Dữ liệu sân hiện tại được mô phỏng/i)).toBeNull();
-  expect(within(screen.getByRole('contentinfo')).getByText(/Dữ liệu mô phỏng và ảnh minh họa/i)).toBeTruthy();
+  expect(within(screen.getByRole('contentinfo')).getByText('Một số cơ sở sử dụng dữ liệu và ảnh minh họa. Yêu cầu đặt sân mô phỏng không giữ sân ngoài thực tế.')).toBeTruthy();
   expect(within(screen.getByRole('contentinfo')).getByText(/Người chơi gửi yêu cầu đặt sân trực tuyến/)).toBeTruthy();
   expect(screen.queryByRole('heading', { name: 'Tìm theo khu vực' })).toBeNull();
   expect(screen.queryByRole('heading', { name: 'Một số cơ sở mô phỏng nổi bật' })).toBeNull();

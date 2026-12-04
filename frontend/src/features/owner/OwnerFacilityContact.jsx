@@ -38,7 +38,7 @@ export function OwnerFacilityContact() {
         method: 'PUT', body: { phone: values.phone, zalo_contact: values.zalo_contact }, validate: ownerFacilityContactResponse,
       });
       setForm(result.data);
-      setMessage('Đã lưu thông tin liên hệ. Booking mới sẽ dùng thông tin này.');
+      setMessage('Đã lưu thông tin liên hệ. Thông tin này áp dụng cho các lượt đặt sân mới.');
     } catch (error) {
       setFailure(ownerError(error));
     } finally {
@@ -58,7 +58,7 @@ export function OwnerFacilityContact() {
     {loading ? <p className="ofc-loading" role="status">Đang tải thông tin liên hệ…</p> : readError || !values ? <div role="alert" className="ow-error ofc-read-error"><p>{ownerError(readError)}</p><button type="button" onClick={() => { void facilityRead.refresh(); void contactRead.refresh(); }}>Thử lại</button></div> : <>
       <OwnerFacilityNav facilityId={facility_id} active="contact" facility={facility}/>
       <form className="ofc-card" onSubmit={save} noValidate>
-        <div className="ofc-card-head"><span className="ofc-icon" aria-hidden="true">☎</span><div><h2>Liên hệ nhận booking trực tiếp</h2><p>Khách hàng sử dụng số điện thoại hoặc Zalo để liên hệ chủ sân, trao đổi tiền cọc và xác nhận lịch đặt.</p></div></div>
+        <div className="ofc-card-head"><span className="ofc-icon" aria-hidden="true">☎</span><div><h2>Liên hệ đặt sân trực tiếp</h2><p>Khách hàng sử dụng số điện thoại hoặc Zalo để liên hệ chủ sân, trao đổi tiền cọc và xác nhận lịch đặt.</p></div></div>
         <div className="ofc-fields">
           <div className="ofc-field"><label htmlFor="facility-contact-phone">Số điện thoại liên hệ</label>
             <input id="facility-contact-phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="Ví dụ: 0901234567" value={values.phone} required aria-invalid={phoneInvalid} aria-describedby={phoneInvalid ? 'facility-contact-phone-error' : 'facility-contact-format'} disabled={busy} onChange={event => edit('phone', event.target.value)}/>
@@ -70,7 +70,7 @@ export function OwnerFacilityContact() {
           </div>
         </div>
         <p id="facility-contact-format" className="ofc-format-note">Định dạng: 8–15 chữ số, có thể bắt đầu bằng dấu +.</p>
-        <div className="ofc-info" role="note"><strong>Lưu ý về booking</strong><p>Thay đổi chỉ áp dụng cho booking được tạo sau khi lưu. Booking lịch sử tiếp tục giữ snapshot liên hệ cũ.</p><p>Không nhập thông tin tài khoản ngân hàng tại đây.</p></div>
+        <div className="ofc-info" role="note"><strong>Lưu ý về thông tin liên hệ</strong><p>Thông tin mới áp dụng cho lượt đặt sân tạo sau khi lưu. Các lượt đặt trước đó vẫn giữ thông tin liên hệ đã lưu.</p><p>Không nhập thông tin tài khoản ngân hàng tại đây.</p></div>
         {failure && <p className="ofc-alert error" role="alert">{failure}</p>}
         {message && <p className="ofc-alert success" role="status">{message}</p>}
         <div className="ofc-actions"><button type="submit" disabled={busy || phoneInvalid || zaloInvalid}>{busy ? 'Đang lưu…' : 'Lưu thông tin liên hệ'}</button></div>

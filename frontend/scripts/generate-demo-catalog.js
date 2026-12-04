@@ -21,7 +21,7 @@ const output = parsed.records.map(row => {
     cancellation_hours: Number(row.cancellation_hours_demo),
     illustration: { source_page: row.image_source_page, author: row.image_author, license: row.image_license },
     booking_enabled: false,
-    data_notice: 'Dữ liệu mô phỏng phục vụ đồ án; chưa phải cơ sở đã hợp tác với website.',
+    data_notice: 'Thông tin mô phỏng chỉ để tham khảo. Cơ sở này chưa được xác nhận là đối tác của nền tảng.',
   };
 });
 if (output.length !== 50 || output.some(row => !row.id || !row.name || !row.address)) throw new Error('DEMO_CATALOG_GENERATION_INVALID');
