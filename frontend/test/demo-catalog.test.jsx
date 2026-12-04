@@ -12,6 +12,8 @@ test('local UAT retains all 50 previews and does not resolve the historical Faci
   const local = demoCutoverForEnvironment(cutover,{DEV:true,VITE_PHASE12_LOCAL_UAT:'1'});
   const previews = catalogBeforePublicCutover(demoCatalog,local);
   expect(previews).toHaveLength(50);
+  expect(new Set(previews.map(row=>row.name)).size).toBe(50);
+  expect(previews.map(row=>row.name)).toEqual(Array.from({length:50},(_,index)=>`Sân cầu lông Đà Nẵng ${String(index+1).padStart(2,'0')}`));
   expect(previews.reduce((sum,row)=>sum+row.courts,0)).toBe(173);
   expect(previews.every(row=>row.booking_enabled===false)).toBe(true);
   expect(cutoverMappingForDemoId(local,'DEMO-FAC-005')).toBeNull();
@@ -22,11 +24,12 @@ test('offline catalog preserves the remaining synthetic facilities after verifie
   render(<MemoryRouter initialEntries={['/demo-catalog']}><Routes><Route path="/demo-catalog" element={<DemoCatalogList/>}/></Routes></MemoryRouter>);
   expect(screen.getByText('49 cơ sở')).toBeTruthy();expect(screen.getByText(/171 sân con dự kiến/)).toBeTruthy();
   expect(screen.getAllByRole('link',{name:'Xem thông tin cơ sở'})).toHaveLength(9);
-  fireEvent.change(screen.getByLabelText('Tìm kiếm'),{target:{value:'Demo Đà Nẵng 50'}});
+  fireEvent.change(screen.getByLabelText('Tìm kiếm'),{target:{value:'Đà Nẵng 50'}});
   expect(screen.getAllByRole('link',{name:'Xem thông tin cơ sở'})).toHaveLength(1);
 });
 test('unverified addresses remain labelled and booking is disabled in detail',()=>{
   render(<MemoryRouter initialEntries={['/demo-catalog/DEMO-FAC-006']}><Routes><Route path="/demo-catalog/:demo_id" element={<DemoCatalogDetail/>}/></Routes></MemoryRouter>);
+  expect(screen.getByRole('heading',{name:'Sân cầu lông Đà Nẵng 06'})).toBeTruthy();
   expect(screen.getByText('Chưa xác minh')).toBeTruthy();expect(screen.getByRole('button',{name:'Đặt sân'}).disabled).toBe(true);expect(screen.getByText('Cơ sở này chưa được xác minh để nhận đặt sân.')).toBeTruthy();
 });
 test('demo card lazy-loads its illustration and falls back safely when the asset fails',()=>{
