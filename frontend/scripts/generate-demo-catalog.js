@@ -9,7 +9,7 @@ const output = parsed.records.map(row => {
   const mapping = mapDaNangDistrict(row.address);
   return {
     id: row.demo_id,
-    name: row.name,
+    name: row.name.replace(' Demo ', ' '),
     address: row.address,
     district: mapping.district,
     district_status: mapping.status,

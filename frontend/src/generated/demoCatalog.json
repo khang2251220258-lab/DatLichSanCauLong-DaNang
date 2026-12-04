@@ -1,7 +1,7 @@
 [
   {
     "id": "DEMO-FAC-001",
-    "name": "Sân cầu lông Demo Đà Nẵng 01",
+    "name": "Sân cầu lông Đà Nẵng 01",
     "address": "448 Mẹ Thứ, Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -21,7 +21,7 @@
   },
   {
     "id": "DEMO-FAC-002",
-    "name": "Sân cầu lông Demo Đà Nẵng 02",
+    "name": "Sân cầu lông Đà Nẵng 02",
     "address": "01–02 An Trung 2, phường An Hải, Đà Nẵng",
     "district": "Phường An Hải",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -41,7 +41,7 @@
   },
   {
     "id": "DEMO-FAC-003",
-    "name": "Sân cầu lông Demo Đà Nẵng 03",
+    "name": "Sân cầu lông Đà Nẵng 03",
     "address": "146 Duy Tân, Hải Châu, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -61,7 +61,7 @@
   },
   {
     "id": "DEMO-FAC-004",
-    "name": "Sân cầu lông Demo Đà Nẵng 04",
+    "name": "Sân cầu lông Đà Nẵng 04",
     "address": "Khu Trung tâm xã Hòa Tiến, Đà Nẵng",
     "district": "Xã Hòa Tiến",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -81,7 +81,7 @@
   },
   {
     "id": "DEMO-FAC-005",
-    "name": "Sân cầu lông Demo Đà Nẵng 05",
+    "name": "Sân cầu lông Đà Nẵng 05",
     "address": "12 Trịnh Công Sơn, Hải Châu, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -101,7 +101,7 @@
   },
   {
     "id": "DEMO-FAC-006",
-    "name": "Sân cầu lông Demo Đà Nẵng 06",
+    "name": "Sân cầu lông Đà Nẵng 06",
     "address": "Đường số 6, KCN An Đồn, Sơn Trà, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -121,7 +121,7 @@
   },
   {
     "id": "DEMO-FAC-007",
-    "name": "Sân cầu lông Demo Đà Nẵng 07",
+    "name": "Sân cầu lông Đà Nẵng 07",
     "address": "2A Hòa Nam 6, Hòa Khánh, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -141,7 +141,7 @@
   },
   {
     "id": "DEMO-FAC-008",
-    "name": "Sân cầu lông Demo Đà Nẵng 08",
+    "name": "Sân cầu lông Đà Nẵng 08",
     "address": "208 Nguyễn Lương Bằng, Liên Chiểu, Đà Nẵng",
     "district": "Phường Liên Chiểu",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -161,7 +161,7 @@
   },
   {
     "id": "DEMO-FAC-009",
-    "name": "Sân cầu lông Demo Đà Nẵng 09",
+    "name": "Sân cầu lông Đà Nẵng 09",
     "address": "116–120 Đô Đốc Lân, Hòa Xuân, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -181,7 +181,7 @@
   },
   {
     "id": "DEMO-FAC-010",
-    "name": "Sân cầu lông Demo Đà Nẵng 10",
+    "name": "Sân cầu lông Đà Nẵng 10",
     "address": "K120 Nguyễn Huy Tưởng, Hòa Minh, Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -201,7 +201,7 @@
   },
   {
     "id": "DEMO-FAC-011",
-    "name": "Sân cầu lông Demo Đà Nẵng 11",
+    "name": "Sân cầu lông Đà Nẵng 11",
     "address": "534 Phạm Hùng, Hòa Phước, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -221,7 +221,7 @@
   },
   {
     "id": "DEMO-FAC-012",
-    "name": "Sân cầu lông Demo Đà Nẵng 12",
+    "name": "Sân cầu lông Đà Nẵng 12",
     "address": "187 Lê Trọng Tấn, An Khê, Đà Nẵng",
     "district": "Phường An Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -241,7 +241,7 @@
   },
   {
     "id": "DEMO-FAC-013",
-    "name": "Sân cầu lông Demo Đà Nẵng 13",
+    "name": "Sân cầu lông Đà Nẵng 13",
     "address": "122 Tôn Đản, An Khê, Đà Nẵng",
     "district": "Phường An Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -261,7 +261,7 @@
   },
   {
     "id": "DEMO-FAC-014",
-    "name": "Sân cầu lông Demo Đà Nẵng 14",
+    "name": "Sân cầu lông Đà Nẵng 14",
     "address": "194 Bế Văn Đàn, phường Chính Gián, quận Thanh Khê, Đà Nẵng",
     "district": "Phường Thanh Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -281,7 +281,7 @@
   },
   {
     "id": "DEMO-FAC-015",
-    "name": "Sân cầu lông Demo Đà Nẵng 15",
+    "name": "Sân cầu lông Đà Nẵng 15",
     "address": "Nhà văn hóa Mân Quang, phường Hòa Quý, quận Ngũ Hành Sơn, Đà Nẵng",
     "district": "Phường Ngũ Hành Sơn",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -301,7 +301,7 @@
   },
   {
     "id": "DEMO-FAC-016",
-    "name": "Sân cầu lông Demo Đà Nẵng 16",
+    "name": "Sân cầu lông Đà Nẵng 16",
     "address": "108 Hoàng Minh Thảo, phường Hòa Khánh Nam, quận Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -321,7 +321,7 @@
   },
   {
     "id": "DEMO-FAC-017",
-    "name": "Sân cầu lông Demo Đà Nẵng 17",
+    "name": "Sân cầu lông Đà Nẵng 17",
     "address": "458 Nguyễn Tri Phương, phường Hòa Thuận Đông, quận Hải Châu, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -341,7 +341,7 @@
   },
   {
     "id": "DEMO-FAC-018",
-    "name": "Sân cầu lông Demo Đà Nẵng 18",
+    "name": "Sân cầu lông Đà Nẵng 18",
     "address": "An Bắc 2, phường Khuê Mỹ, quận Ngũ Hành Sơn, Đà Nẵng",
     "district": "Phường Ngũ Hành Sơn",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -361,7 +361,7 @@
   },
   {
     "id": "DEMO-FAC-019",
-    "name": "Sân cầu lông Demo Đà Nẵng 19",
+    "name": "Sân cầu lông Đà Nẵng 19",
     "address": "107 Trường Chinh, phường Hòa Khê, quận Thanh Khê, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -381,7 +381,7 @@
   },
   {
     "id": "DEMO-FAC-020",
-    "name": "Sân cầu lông Demo Đà Nẵng 20",
+    "name": "Sân cầu lông Đà Nẵng 20",
     "address": "275 Nguyễn Tri Phương, phường Hòa Thuận Đông, quận Hải Châu, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -401,7 +401,7 @@
   },
   {
     "id": "DEMO-FAC-021",
-    "name": "Sân cầu lông Demo Đà Nẵng 21",
+    "name": "Sân cầu lông Đà Nẵng 21",
     "address": "172 Đỗ Quỳ, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -421,7 +421,7 @@
   },
   {
     "id": "DEMO-FAC-022",
-    "name": "Sân cầu lông Demo Đà Nẵng 22",
+    "name": "Sân cầu lông Đà Nẵng 22",
     "address": "207 Quách Thị Trang, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -441,7 +441,7 @@
   },
   {
     "id": "DEMO-FAC-023",
-    "name": "Sân cầu lông Demo Đà Nẵng 23",
+    "name": "Sân cầu lông Đà Nẵng 23",
     "address": "Đường Ông Ích Khiêm, khu đô thị Đa Phước, phường Thanh Bình, quận Hải Châu, Đà Nẵng",
     "district": "Phường Hải Châu",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -461,7 +461,7 @@
   },
   {
     "id": "DEMO-FAC-024",
-    "name": "Sân cầu lông Demo Đà Nẵng 24",
+    "name": "Sân cầu lông Đà Nẵng 24",
     "address": "39 Thanh Lương 19, phường Hòa Xuân, quận Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -481,7 +481,7 @@
   },
   {
     "id": "DEMO-FAC-025",
-    "name": "Sân cầu lông Demo Đà Nẵng 25",
+    "name": "Sân cầu lông Đà Nẵng 25",
     "address": "03 Lê Hiến Mai, phường Hòa Minh, quận Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -501,7 +501,7 @@
   },
   {
     "id": "DEMO-FAC-026",
-    "name": "Sân cầu lông Demo Đà Nẵng 26",
+    "name": "Sân cầu lông Đà Nẵng 26",
     "address": "101B Lê Hữu Trác, phường Phước Mỹ, quận Sơn Trà, Đà Nẵng",
     "district": "Phường An Hải",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -521,7 +521,7 @@
   },
   {
     "id": "DEMO-FAC-027",
-    "name": "Sân cầu lông Demo Đà Nẵng 27",
+    "name": "Sân cầu lông Đà Nẵng 27",
     "address": "07 Duy Tân, quận Hải Châu, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -541,7 +541,7 @@
   },
   {
     "id": "DEMO-FAC-028",
-    "name": "Sân cầu lông Demo Đà Nẵng 28",
+    "name": "Sân cầu lông Đà Nẵng 28",
     "address": "407 Phan Châu Trinh, phường Bình Thuận, quận Hải Châu, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -561,7 +561,7 @@
   },
   {
     "id": "DEMO-FAC-029",
-    "name": "Sân cầu lông Demo Đà Nẵng 29",
+    "name": "Sân cầu lông Đà Nẵng 29",
     "address": "382 Ngũ Hành Sơn, phường Mỹ An, quận Ngũ Hành Sơn, Đà Nẵng",
     "district": "Phường Ngũ Hành Sơn",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -581,7 +581,7 @@
   },
   {
     "id": "DEMO-FAC-030",
-    "name": "Sân cầu lông Demo Đà Nẵng 30",
+    "name": "Sân cầu lông Đà Nẵng 30",
     "address": "36 Trần Duy Chiến, phường Mân Thái, quận Sơn Trà, Đà Nẵng",
     "district": "Phường Sơn Trà",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -601,7 +601,7 @@
   },
   {
     "id": "DEMO-FAC-031",
-    "name": "Sân cầu lông Demo Đà Nẵng 31",
+    "name": "Sân cầu lông Đà Nẵng 31",
     "address": "459 Tôn Đức Thắng, phường Hòa Khánh Nam, quận Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -621,7 +621,7 @@
   },
   {
     "id": "DEMO-FAC-032",
-    "name": "Sân cầu lông Demo Đà Nẵng 32",
+    "name": "Sân cầu lông Đà Nẵng 32",
     "address": "102 Hoàng Văn Thái, Hòa Khánh Nam, Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -641,7 +641,7 @@
   },
   {
     "id": "DEMO-FAC-033",
-    "name": "Sân cầu lông Demo Đà Nẵng 33",
+    "name": "Sân cầu lông Đà Nẵng 33",
     "address": "85 Tôn Thất Dương Kỵ, Hòa Xuân, Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -661,7 +661,7 @@
   },
   {
     "id": "DEMO-FAC-034",
-    "name": "Sân cầu lông Demo Đà Nẵng 34",
+    "name": "Sân cầu lông Đà Nẵng 34",
     "address": "81C Lê Văn Hiến, Khuê Mỹ, Ngũ Hành Sơn, Đà Nẵng",
     "district": "Phường Ngũ Hành Sơn",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -681,7 +681,7 @@
   },
   {
     "id": "DEMO-FAC-035",
-    "name": "Sân cầu lông Demo Đà Nẵng 35",
+    "name": "Sân cầu lông Đà Nẵng 35",
     "address": "Đối diện 01 Phạm Ngọc Mậu, An Khê, Thanh Khê, Đà Nẵng",
     "district": "Phường An Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -701,7 +701,7 @@
   },
   {
     "id": "DEMO-FAC-036",
-    "name": "Sân cầu lông Demo Đà Nẵng 36",
+    "name": "Sân cầu lông Đà Nẵng 36",
     "address": "Cuối đường Phạm Hữu Nhật, Ngũ Hành Sơn, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -721,7 +721,7 @@
   },
   {
     "id": "DEMO-FAC-037",
-    "name": "Sân cầu lông Demo Đà Nẵng 37",
+    "name": "Sân cầu lông Đà Nẵng 37",
     "address": "44 Dũng Sĩ Thanh Khê, Thanh Khê, Đà Nẵng",
     "district": "Phường Thanh Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -741,7 +741,7 @@
   },
   {
     "id": "DEMO-FAC-038",
-    "name": "Sân cầu lông Demo Đà Nẵng 38",
+    "name": "Sân cầu lông Đà Nẵng 38",
     "address": "45 Dũng Sĩ Thanh Khê, Thanh Khê, Đà Nẵng",
     "district": "Phường Thanh Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -761,7 +761,7 @@
   },
   {
     "id": "DEMO-FAC-039",
-    "name": "Sân cầu lông Demo Đà Nẵng 39",
+    "name": "Sân cầu lông Đà Nẵng 39",
     "address": "34 Đỗ Ngọc Du, Thanh Khê, Đà Nẵng",
     "district": "Phường Thanh Khê",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -781,7 +781,7 @@
   },
   {
     "id": "DEMO-FAC-040",
-    "name": "Sân cầu lông Demo Đà Nẵng 40",
+    "name": "Sân cầu lông Đà Nẵng 40",
     "address": "50B Nguyễn Du, Hải Châu, Đà Nẵng",
     "district": "Phường Hải Châu",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -801,7 +801,7 @@
   },
   {
     "id": "DEMO-FAC-041",
-    "name": "Sân cầu lông Demo Đà Nẵng 41",
+    "name": "Sân cầu lông Đà Nẵng 41",
     "address": "642 Tôn Đức Thắng, Hòa Khánh, Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -821,7 +821,7 @@
   },
   {
     "id": "DEMO-FAC-042",
-    "name": "Sân cầu lông Demo Đà Nẵng 42",
+    "name": "Sân cầu lông Đà Nẵng 42",
     "address": "40 Hoàng Văn Thái, Liên Chiểu, Đà Nẵng",
     "district": "Phường Hòa Khánh",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -841,7 +841,7 @@
   },
   {
     "id": "DEMO-FAC-043",
-    "name": "Sân cầu lông Demo Đà Nẵng 43",
+    "name": "Sân cầu lông Đà Nẵng 43",
     "address": "01A Dương Loan, Hòa Xuân, Cẩm Lệ, Đà Nẵng",
     "district": "Phường Hòa Xuân",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -861,7 +861,7 @@
   },
   {
     "id": "DEMO-FAC-044",
-    "name": "Sân cầu lông Demo Đà Nẵng 44",
+    "name": "Sân cầu lông Đà Nẵng 44",
     "address": "25 Hồ Hán Trương, Sơn Trà, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -881,7 +881,7 @@
   },
   {
     "id": "DEMO-FAC-045",
-    "name": "Sân cầu lông Demo Đà Nẵng 45",
+    "name": "Sân cầu lông Đà Nẵng 45",
     "address": "132 Tô Hiến Thành, Sơn Trà, Đà Nẵng",
     "district": "Phường An Hải",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -901,7 +901,7 @@
   },
   {
     "id": "DEMO-FAC-046",
-    "name": "Sân cầu lông Demo Đà Nẵng 46",
+    "name": "Sân cầu lông Đà Nẵng 46",
     "address": "17 Bàu Năng 11, Hòa Khánh, Liên Chiểu, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -921,7 +921,7 @@
   },
   {
     "id": "DEMO-FAC-047",
-    "name": "Sân cầu lông Demo Đà Nẵng 47",
+    "name": "Sân cầu lông Đà Nẵng 47",
     "address": "01A Phan Đăng Lưu, Hòa Cường, Đà Nẵng",
     "district": "Phường Hòa Cường",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -941,7 +941,7 @@
   },
   {
     "id": "DEMO-FAC-048",
-    "name": "Sân cầu lông Demo Đà Nẵng 48",
+    "name": "Sân cầu lông Đà Nẵng 48",
     "address": "01B Trần Văn Đán, Ngũ Hành Sơn, Đà Nẵng",
     "district": null,
     "district_status": "UNRESOLVED",
@@ -961,7 +961,7 @@
   },
   {
     "id": "DEMO-FAC-049",
-    "name": "Sân cầu lông Demo Đà Nẵng 49",
+    "name": "Sân cầu lông Đà Nẵng 49",
     "address": "35 Trần Quang Diệu, Sơn Trà, Đà Nẵng",
     "district": "Phường An Hải",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",
@@ -981,7 +981,7 @@
   },
   {
     "id": "DEMO-FAC-050",
-    "name": "Sân cầu lông Demo Đà Nẵng 50",
+    "name": "Sân cầu lông Đà Nẵng 50",
     "address": "04 Lê Duẩn, Hải Châu, Đà Nẵng",
     "district": "Phường Hải Châu",
     "district_status": "VERIFIED_ONLINE_ADMIN_MAPPING",

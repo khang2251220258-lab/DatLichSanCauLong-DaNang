@@ -83,12 +83,12 @@ it('combines API and preview cards into one pagination after applying cutover',a
   expect(calls).toHaveLength(1);
 });
 it('filters the unified grid by name and available prices without forwarding unsupported price parameters',async()=>{
-  const calls=transport(()=>response([facility],{page:1,page_size:100,total:1}));mount('/facilities?q=Demo+Đà+Nẵng+50&demo_min_price=60000&demo_max_price=60000',true);
-  await screen.findByRole('heading',{name:/Demo Đà Nẵng 50/});
+  const calls=transport(()=>response([facility],{page:1,page_size:100,total:1}));mount('/facilities?q=Đà+Nẵng+50&demo_min_price=60000&demo_max_price=60000',true);
+  await screen.findByRole('heading',{name:/Đà Nẵng 50/});
   expect(screen.getByText('1 cơ sở')).toBeTruthy();
   expect(screen.queryByRole('heading',{name:facility.name})).toBeNull();
   expect(screen.getByRole('link',{name:'Xem chi tiết'}).getAttribute('href')).toBe('/demo-catalog/DEMO-FAC-050');
-  expect(calls[0].searchParams.get('q')).toBe('Demo Đà Nẵng 50');expect(calls[0].searchParams.has('demo_min_price')).toBe(false);
+  expect(calls[0].searchParams.get('q')).toBe('Đà Nẵng 50');expect(calls[0].searchParams.has('demo_min_price')).toBe(false);
 });
 it('changes the unified source and page count without sending a source parameter to the API',async()=>{
   const calls=transport(()=>response([facility],{page:1,page_size:100,total:1}));
