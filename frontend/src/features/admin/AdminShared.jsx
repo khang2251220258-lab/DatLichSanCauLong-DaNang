@@ -13,7 +13,6 @@ const navigation = [
   { to: '/admin/facilities', label: 'Quản lý cơ sở', icon: 'facilities' },
   ...(import.meta.env.VITE_EXCLUSIVE_ROLES === '1' ? [] : [{ to: '/admin/owner-requests', label: 'Yêu cầu chủ sân', icon: 'requests' }]),
   { to: '/admin/amenities', label: 'Tiện ích', icon: 'amenities' },
-  { to: '/admin/bookings', label: 'Hỗ trợ booking lịch sử', icon: 'bookings' },
   { to: '/admin/users', label: 'Người dùng', icon: 'users' },
 ];
 

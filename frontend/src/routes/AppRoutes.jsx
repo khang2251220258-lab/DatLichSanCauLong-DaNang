@@ -43,8 +43,6 @@ const CustomerOwnerRequest = route(() => import('../features/ownerRequests/Owner
 const AdminOwnerRequestList = route(() => import('../features/ownerRequests/OwnerRequestPages'), 'AdminOwnerRequestList');
 const AdminOwnerRequestDetail = route(() => import('../features/ownerRequests/OwnerRequestPages'), 'AdminOwnerRequestDetail');
 const AdminAmenityCatalog = route(() => import('../features/admin/AdminAmenityCatalog'), 'AdminAmenityCatalog');
-const AdminBookingList = route(() => import('../features/admin/AdminBookingRedesign'), 'AdminBookingList');
-const AdminBookingDetail = route(() => import('../features/admin/AdminBookingRedesign'), 'AdminBookingDetail');
 const AdminUserList = route(() => import('../features/admin/AdminUserRedesign'), 'AdminUserListPage');
 const AdminUserDetail = route(() => import('../features/admin/AdminUserRedesign'), 'AdminUserDetail');
 const LoginPage = route(() => import('../features/auth/AuthPages'), 'LoginPage');
@@ -111,8 +109,6 @@ export function AppRoutes({ tokenVault, catalogModeEnabled = hybridDemoCatalogEn
       <Route path="/admin/owner-requests/:request_id" element={<RequireAuth capability="ADMIN"><AdminOwnerRequestDetail /></RequireAuth>} />
     </>}
     <Route path="/admin/amenities" element={<RequireAuth capability="ADMIN"><AdminAmenityCatalog /></RequireAuth>} />
-    <Route path="/admin/bookings" element={<RequireAuth capability="ADMIN"><AdminBookingList /></RequireAuth>} />
-    <Route path="/admin/bookings/:booking_id" element={<RequireAuth capability="ADMIN"><AdminBookingDetail /></RequireAuth>} />
     <Route path="/admin/users" element={<RequireAuth capability="ADMIN"><AdminUserList /></RequireAuth>} />
     <Route path="/admin/users/:id" element={<RequireAuth capability="ADMIN"><AdminUserDetail /></RequireAuth>} />
     <Route path="/login" element={<GuestOnly>{import.meta.env.VITE_EXCLUSIVE_ROLES === '1'
