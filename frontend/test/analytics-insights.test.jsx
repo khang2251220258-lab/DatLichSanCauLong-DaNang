@@ -51,3 +51,28 @@ it.each([true, false])('renders the effective disclosure and preserves metrics f
   expect(analyticsInsightsResponse(mode(false).value)).toBe(true);
   expect(analyticsInsightsResponse(mode('true').value)).toBe(false);
 });
+
+it('keeps Owner status colors tied to identifiers and preserves the Admin palette', () => {
+  const colors = {
+    CANCELLED:'148, 163, 184', COMPLETED:'37, 99, 235', CONFIRMED:'22, 163, 74',
+    PENDING_CONFIRMATION:'234, 179, 8', PENDING_PAYMENT:'234, 179, 8', REJECTED:'220, 38, 38',
+  };
+  const load = statuses => mocks.read.mockReturnValue({value:{...fixture,data:{...fixture.data,
+    groups:statuses.map(label=>({kind:'status',label,count:1}))}}});
+  const swatches = () => [...document.querySelectorAll('.ai-group-status .ai-swatch')].map(node=>node.style.background);
+  const ring = () => document.querySelector('.ai-group-status .ai-ring').style.background;
+  const statuses = Object.keys(colors);
+  load(statuses.toReversed());
+  const {rerender}=render(<AnalyticsInsights path="/owner/analytics/insights"/>);
+  expect(swatches()).toEqual(statuses.map(key=>'rgb('+colors[key]+')'));
+  for (const value of swatches()) expect(ring()).toContain(value);
+  load(['REJECTED','CONFIRMED']);
+  rerender(<AnalyticsInsights path="/owner/analytics/insights"/>);
+  expect(swatches()).toEqual(['rgb(22, 163, 74)','rgb(220, 38, 38)']);
+  expect(ring()).toContain('rgb(22, 163, 74)');
+  expect(ring()).toContain('rgb(220, 38, 38)');
+  rerender(<AnalyticsInsights path="/admin/analytics/overview" admin/>);
+  expect(swatches()).toEqual(['rgb(4, 120, 87)','rgb(37, 99, 163)']);
+  expect(ring()).toContain('rgb(4, 120, 87)');
+  expect(ring()).toContain('rgb(37, 99, 163)');
+});
