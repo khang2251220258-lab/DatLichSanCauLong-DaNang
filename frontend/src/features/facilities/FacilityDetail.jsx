@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import { useAuth } from '../auth/useAuth';
 import { useBookingDraft } from '../bookings/useBookingDraft';
@@ -43,18 +43,18 @@ function Gallery({ images, name, illustration }) {
     </div>)}</div>}
   </section>;
 }
-function SlotPicker({ data, date, facility, court, context, returnPath, bookingEnabled = true }) {
+function SlotPicker({ data, date, facility, court, returnPath, bookingEnabled = true }) {
   const auth = useAuth(), navigate = useNavigate(), {draft,setDraft} = useBookingDraft();
   const [indices,setIndices] = useState(() => {
-    const source = draft?.facility.id === facility.id && draft.restore !== false && draft.selection.court_id === court.id ? {start_at:draft.selection.start_at,end_at:draft.selection.end_at} : context && context.date === date ? context : null;
+    const source = draft?.facility.id === facility.id && draft.restore !== false && draft.selection.court_id === court.id ? {start_at:draft.selection.start_at,end_at:draft.selection.end_at} : null;
     if(!source)return [];
     const restored = data.slots.flatMap((slot,index) => {
-      const matches = source.start_at ? slot.start_at >= source.start_at && slot.end_at <= source.end_at : localTime(slot.start_at) >= source.start_time && localTime(slot.end_at) <= source.end_time;
+      const matches = slot.start_at >= source.start_at && slot.end_at <= source.end_at;
       return matches && slot.state === 'AVAILABLE' ? [index] : [];
     });
     const range = selectionFrom(data.slots, restored, court.id, date);
     if(!range)return [];
-    return source.start_at ? range.start_at===source.start_at&&range.end_at===source.end_at?restored:[] : localTime(range.start_at)===source.start_time&&localTime(range.end_at)===source.end_time?restored:[];
+    return range.start_at === source.start_at && range.end_at === source.end_at ? restored : [];
   }), [error,setError] = useState('');
   const selection = selectionFrom(data.slots, indices, data.court_id, date);
   const selectedSlots = [...indices].sort((a,b)=>a-b).map(i=>data.slots[i]);
@@ -93,14 +93,14 @@ function SlotPicker({ data, date, facility, court, context, returnPath, bookingE
     {draft?.outcome === 'unknown' && <p><Link to="/bookings">Lịch đặt sân của tôi</Link> · <button onClick={()=>{setDraft(null);setIndices([]);setError('');}}>Đã kiểm tra lịch, chọn lại</button></p>}
   </>;
 }
-function Availability({ court, date, facility, context, returnPath, provisional, bookingEnabled }) {
+function Availability({ court, date, facility, returnPath, provisional, bookingEnabled }) {
   const path='/courts/'+encodeURIComponent(court.id)+'/availability?'+new URLSearchParams({date});
   // A provisional request may already be in flight from an interval-search
   // hint. The Detail response has validated the Court before this component is
   // rendered, so the result cannot be exposed for an unverified URL value.
   const fallback = usePublicRead(provisional ? null : path, availabilityResponse, { cache:false });
   const request = provisional || fallback;
-  return <>{request.busy&&request.value&&<p role="status" className="fd-availability-status">Đang cập nhật lịch trống…</p>}{request.refreshError&&request.value&&<div className="fl-state" role="alert"><p>Không thể cập nhật lịch mới nhất. Lịch gần nhất vẫn được hiển thị để tham khảo.</p><button onClick={()=>void request.refresh()}>Thử lại</button></div>}<div aria-busy={request.loading}>{request.loading ? <p role="status" className="fd-availability-status">Đang tải lịch trống…</p> : request.error ? <Failure error={request.error} retry={request.retry} availability /> : <SlotPicker key={request.key} data={request.value.data} date={date} facility={facility} court={court} context={context} returnPath={returnPath} bookingEnabled={bookingEnabled}/>}</div>{(request.loading || request.error) && <div className="fd-booking-action"><button className="fl-primary fd-booking-cta" disabled>{bookingEnabled ? 'Tiếp tục đặt sân ›' : 'Đặt sân tạm thời chưa mở'}</button></div>}</>;
+  return <>{request.busy&&request.value&&<p role="status" className="fd-availability-status">Đang cập nhật lịch trống…</p>}{request.refreshError&&request.value&&<div className="fl-state" role="alert"><p>Không thể cập nhật lịch mới nhất. Lịch gần nhất vẫn được hiển thị để tham khảo.</p><button onClick={()=>void request.refresh()}>Thử lại</button></div>}<div aria-busy={request.loading}>{request.loading ? <p role="status" className="fd-availability-status">Đang tải lịch trống…</p> : request.error ? <Failure error={request.error} retry={request.retry} availability /> : <SlotPicker key={request.key} data={request.value.data} date={date} facility={facility} court={court} returnPath={returnPath} bookingEnabled={bookingEnabled}/>}</div>{(request.loading || request.error) && <div className="fd-booking-action"><button className="fl-primary fd-booking-cta" disabled>{bookingEnabled ? 'Tiếp tục đặt sân ›' : 'Đặt sân tạm thời chưa mở'}</button></div>}</>;
 }
 function DetailContent({ envelope, params, provisional, discardProvisional, bookingEnabled }) {
   const f = envelope.data;
@@ -138,7 +138,7 @@ function DetailContent({ envelope, params, provisional, discardProvisional, book
   return <><header className="fd-hero"><div><span className="fd-section-kicker">Cơ sở cầu lông</span>{previewOnly&&<span className="fl-preview-badge">Chỉ xem trước · Không nhận đặt sân</span>}<h1>{f.name}</h1><div className="fd-summary"><span className="fl-district">⌖ {f.district}</span><span>{f.address}</span></div></div><dl className="fd-key-facts"><div><dt>Sân đang hoạt động</dt><dd>{courts.length}</dd></div><div><dt>Giờ mở cửa</dt><dd>{f.opening_time}–{f.closing_time}</dd></div><div><dt>Giá tham khảo</dt><dd>{minimumRate===null?'Chưa công bố':`Từ ${money(minimumRate)}/giờ`}</dd></div></dl></header>
     {context&&<p className="fd-search-context" role="status">Đang kiểm tra lại lịch cho {context.date}, {context.start_time}–{context.end_time}. Các sân được đánh dấu đã phù hợp tại thời điểm tìm kiếm.</p>}<Gallery images={f.gallery} name={f.name} illustration={illustration}/>
     <div className="fd-columns"><div><section className="fd-panel"><h2>Chọn sân</h2><p>Chọn sân con để xem lịch tương ứng.</p><div className="fd-courts">{courts.map(c=><button key={c.id} aria-pressed={courtId===c.id} onClick={()=>changeCourt(c.id)}>{c.name}{matched.includes(c.id)?<small>Phù hợp theo tìm kiếm</small>:null}{courtId===c.id?' ✓':' ›'}</button>)}</div>{!courts.length && <p role="status">Chưa có sân đang hoạt động.</p>}</section>
-      {recurringContext&&<section className="fd-panel"><h2>Lịch cố định</h2><p>Quay lại kết quả để chọn sân và tiếp tục đặt toàn bộ lịch đã tìm.</p><Link className="fl-primary" to={listReturnPath(params)}>Về kết quả lịch cố định</Link></section>}{court && !recurringContext && <section className="fd-panel fd-availability-panel"><div className="fd-calendar-heading"><div className="fd-calendar-title"><span className="fd-section-kicker">Chọn thời gian</span><h2>Lịch trống</h2><p><span>Sân đang chọn</span><strong>{court.name}</strong></p></div><label><span>Chọn ngày</span><input type="date" value={date} min={today} onChange={e=>changeDate(e.target.value)}/></label><div className="fd-date-shortcuts" aria-label="Chọn nhanh ngày"><button type="button" aria-pressed={date===today} onClick={()=>{if(date!==today)changeDate(today);}}>Hôm nay</button><button type="button" aria-pressed={date===addDays(today,1)} onClick={()=>{if(date!==addDays(today,1))changeDate(addDays(today,1));}}>Ngày mai</button></div></div>{date ? <Availability key={courtId+date} court={court} date={date} facility={f} context={context} returnPath={returnPath} provisional={acceptedProvisional} bookingEnabled={effectiveBookingEnabled}/> : <p role="alert">Vui lòng chọn ngày.</p>}{previewOnly&&<p className="fd-preview-notice" role="status">Cơ sở mô phỏng này chỉ để tham khảo và không nhận đặt sân.</p>}</section>}
+      {recurringContext&&<section className="fd-panel"><h2>Lịch cố định</h2><p>Quay lại kết quả để chọn sân và tiếp tục đặt toàn bộ lịch đã tìm.</p><Link className="fl-primary" to={listReturnPath(params)}>Về kết quả lịch cố định</Link></section>}{court && !recurringContext && <section className="fd-panel fd-availability-panel"><div className="fd-calendar-heading"><div className="fd-calendar-title"><span className="fd-section-kicker">Chọn thời gian</span><h2>Lịch trống</h2><p><span>Sân đang chọn</span><strong>{court.name}</strong></p></div><label><span>Chọn ngày</span><input type="date" value={date} min={today} onChange={e=>changeDate(e.target.value)}/></label><div className="fd-date-shortcuts" aria-label="Chọn nhanh ngày"><button type="button" aria-pressed={date===today} onClick={()=>{if(date!==today)changeDate(today);}}>Hôm nay</button><button type="button" aria-pressed={date===addDays(today,1)} onClick={()=>{if(date!==addDays(today,1))changeDate(addDays(today,1));}}>Ngày mai</button></div></div>{date ? <Availability key={courtId+date} court={court} date={date} facility={f} returnPath={returnPath} provisional={acceptedProvisional} bookingEnabled={effectiveBookingEnabled}/> : <p role="alert">Vui lòng chọn ngày.</p>}{previewOnly&&<p className="fd-preview-notice" role="status">Cơ sở mô phỏng này chỉ để tham khảo và không nhận đặt sân.</p>}</section>}
     </div><aside><section className="fd-panel fd-side-panel"><h2>Tiện ích</h2>{f.amenities.length ? <ul className="fd-amenities">{f.amenities.map(a=><li key={a.id}>{a.name}</li>)}</ul> : <p>Chưa có tiện ích được công bố.</p>}</section>
       <section className="fd-panel fd-side-panel"><h2>Bảng giá</h2>{f.price_rules.length ? <ul className="fd-prices">{f.price_rules.map(r=><li key={r.id}><span>{r.start_time} – {r.end_time}</span><strong>{money(r.hourly_rate)}/giờ</strong></li>)}</ul> : <p>Chưa có bảng giá.</p>}</section>
       {termsV2 ? <section className="fd-panel fd-side-panel"><h2>Điều khoản cơ sở</h2>{f.terms_available&&f.booking_terms ? <><p className="fd-terms">{f.booking_terms.text}</p><p>Bạn sẽ xác nhận điều khoản ở bước xác nhận đặt sân.</p></> : <p>Chưa có điều khoản được công bố.</p>}</section> : <section className="fd-panel fd-side-panel"><h2>Chính sách hủy</h2><p className="fd-policy">{f.cancellation_policy ? `Với lượt đặt sân đã xác nhận, khách chỉ được hủy trước mốc ${f.cancellation_policy.cutoff_hours} giờ so với giờ chơi (không gồm đúng mốc), theo chính sách được lưu khi đặt. Các trạng thái khác áp dụng quy định riêng.` : 'Chưa có chính sách hủy được công bố; không có nghĩa là được hủy tự do.'}</p></section>}{!previewOnly&&/^\+?[0-9]{8,15}$/u.test(f.phone??'')&&<section className="fd-panel fd-side-panel"><h2>Liên hệ cơ sở</h2><a href={'tel:'+f.phone}>{f.phone}</a></section>}
@@ -149,7 +149,10 @@ export function FacilityDetail({ bookingEnabled = true }) {
   return <FacilityDetailScreen key={facility_id+'?'+params.toString()} facilityId={facility_id} params={params} bookingEnabled={bookingEnabled}/>;
 }
 function FacilityDetailScreen({ facilityId, params, bookingEnabled }) {
-  const {state}=useLocation();
+  const {key, state}=useLocation();
+  useLayoutEffect(() => {
+    if (window.scrollY !== 0 || window.scrollX !== 0) window.scrollTo({top:0, left:0, behavior:'instant'});
+  }, [key]);
   const request = usePublicRead('/facilities/'+encodeURIComponent(facilityId), facilityDetailResponse);
   const context=searchContext(params), rawHint=params.get('matching_courts')?.split(',').find(id=>/^[1-9]\d*$/.test(id));
   const hint=context&&rawHint?{courtId:rawHint,date:context.date}:null;
