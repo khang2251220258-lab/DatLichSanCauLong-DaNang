@@ -15,7 +15,7 @@ export function AdminUserDetail(){
 
 export function AdminUserListPage() {
   const [params,setParams]=useSearchParams(), page=Math.max(1,Number(params.get('page'))||1),q=params.get('q')||'', status=params.get('status')||'', capability=params.get('capability')||'';
-  const query=new URLSearchParams({page:String(page),page_size:'20'});if(q)query.set('q',q);if(status)query.set('status',status);if(capability)query.set('capability',capability);
+  const query=new URLSearchParams({page:String(page),page_size:'10'});if(q)query.set('q',q);if(status)query.set('status',status);if(capability)query.set('capability',capability);
   const read=useReliableAdminRead('/admin/users?'+query,adminUserListResponse,{cache:true}),rows=read.value?.data||[],meta=read.value?.meta;
   const filter=(key,value)=>{const next=new URLSearchParams(params);if(value)next.set(key,value);else next.delete(key);next.set('page','1');setParams(next);};
   const turn=value=>{const next=new URLSearchParams(params);next.set('page',String(value));setParams(next)};

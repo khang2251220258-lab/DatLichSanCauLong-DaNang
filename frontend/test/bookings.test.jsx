@@ -410,23 +410,56 @@ it('Admin cannot access personal booking routes or call their API',async()=>{
   const calls=transport({session:()=>ok({user:{...user,capabilities:['ADMIN']},csrf_token:'test'})});mount('/bookings');await screen.findByText('Không có quyền truy cập');expect(calls.some(c=>c.u.pathname==='/api/v1/bookings')).toBe(false);
 });
 it('list uses snapshots, all seven statuses, real IDs and pagination without photos or fake code',async()=>{
-  const calls=transport({list:u=>ok(Object.keys(bookingLabels).map((status,i)=>({...booking,id:String(i+1),status})),{page:Number(u.searchParams.get('page')||1),page_size:7,total:14})});mount('/bookings?page=1&page_size=7');
+  const calls=transport({list:u=>ok(Object.keys(bookingLabels).map((status,i)=>({...booking,id:String(i+1),status})),{page:Number(u.searchParams.get('page')||1),page_size:10,total:17})});mount('/bookings?page=1&page_size=7');
   await screen.findByText('Chờ thanh toán');for(const label of Object.values(bookingLabels))expect(screen.getByText(label)).toBeTruthy();
   expect(screen.queryByRole('img')).toBeNull();expect(screen.queryByText(/BK202/)).toBeNull();expect(screen.getAllByRole('link',{name:'Xem chi tiết'})[0].getAttribute('href')).toBe('/bookings/1');
   expect(screen.getByRole('button',{name:'Trang trước'}).disabled).toBe(true);fireEvent.click(screen.getByRole('button',{name:'Trang sau'}));
-  await waitFor(()=>expect(screen.getByRole('button',{name:'Trang sau'}).disabled).toBe(true));expect(calls.some(c=>c.u.search==='?page=2&page_size=7')).toBe(true);
+  await waitFor(()=>expect(screen.getByRole('button',{name:'Trang sau'}).disabled).toBe(true));expect(calls.some(c=>c.u.search==='?page=2&page_size=10')).toBe(true);
 });
 it('list forwards only supported pagination query and ignores unrelated page tracking parameters',async()=>{
-  const calls=transport({list:u=>ok([booking],{page:Number(u.searchParams.get('page')||1),page_size:Number(u.searchParams.get('page_size')||20),total:21})});
+  const calls=transport({list:u=>ok([booking],{page:Number(u.searchParams.get('page')||1),page_size:Number(u.searchParams.get('page_size')),total:21})});
   mount('/bookings?utm_source=chatgpt.com&utm_medium=referral&utm_campaign=demo&page=1&page_size=20&unknown=value');
   expect(await screen.findByText('Snapshot fixture')).toBeTruthy();
   const reads=()=>calls.filter(call=>call.u.pathname==='/api/v1/bookings');
   expect(reads()).toHaveLength(1);
-  expect(reads()[0].u.search).toBe('?page=1&page_size=20');
+  expect(reads()[0].u.search).toBe('?page=1&page_size=10');
   fireEvent.click(screen.getByRole('button',{name:'Trang sau'}));
   await waitFor(()=>expect(reads()).toHaveLength(2));
-  expect(reads()[1].u.search).toBe('?page=2&page_size=20');
+  expect(reads()[1].u.search).toBe('?page=2&page_size=10');
   expect(screen.getByTestId('location').textContent).toContain('utm_source=chatgpt.com');
+});
+it.each([0, 1, 10, 11, 20, 21])('list paginates %i records in groups of ten', async total => {
+  const calls = transport({list: url => {
+    const page = Number(url.searchParams.get('page') || 1);
+    const size = Number(url.searchParams.get('page_size'));
+    const offset = (page - 1) * size;
+    const rows = Array.from({length: Math.min(size, total - offset)}, (_, index) => ({...booking, id: String(offset + index + 1)}));
+    return ok(rows, {page, page_size: size, total});
+  }});
+  mount('/bookings');
+  const previous = () => screen.getByRole('button', {name: 'Trang trước'});
+  const next = () => screen.getByRole('button', {name: 'Trang sau'});
+  const details = () => screen.getAllByRole('link', {name: 'Xem chi tiết'});
+  const pages = Math.ceil(total / 10);
+  if (pages === 0) {
+    await screen.findByText(/Bạn chưa có lịch đặt sân/);
+    expect(screen.queryByRole('navigation', {name: 'Phân trang booking'})).toBeNull();
+  }
+  for (let page = 1; page <= pages; page += 1) {
+    const offset = (page - 1) * 10;
+    await waitFor(() => expect(details()[0].getAttribute('href')).toBe('/bookings/' + (offset + 1)));
+    expect(details()).toHaveLength(Math.min(10, total - offset));
+    expect(previous().disabled).toBe(page === 1);
+    expect(next().disabled).toBe(page === pages);
+    if (page < pages) fireEvent.click(next());
+  }
+  if (pages > 1) {
+    fireEvent.click(previous());
+    await waitFor(() => expect(details()[0].getAttribute('href')).toBe('/bookings/' + ((pages - 2) * 10 + 1)));
+  }
+  const reads = calls.filter(call => call.u.pathname === '/api/v1/bookings');
+  expect(reads.length).toBeGreaterThanOrEqual(Math.max(1, pages));
+  for (const {u} of reads) expect(u.searchParams.get('page_size')).toBe('10');
 });
 it('list distinguishes error and empty, explicit retry uses GET only',async()=>{
   let error=true;const calls=transport({list:()=>error?fail(503,'UNAVAILABLE'):ok([],{page:1,page_size:20,total:0})});mount('/bookings');await screen.findByRole('alert');expect(screen.queryByText(/Bạn chưa có lịch/)).toBeNull();error=false;fireEvent.click(screen.getByRole('button',{name:'Thử lại'}));await screen.findByText(/Bạn chưa có lịch/);expect(creates(calls)).toHaveLength(0);

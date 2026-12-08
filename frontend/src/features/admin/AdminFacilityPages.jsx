@@ -19,9 +19,9 @@ function LoadState({read,children,empty,loading}){if(read.loading)return loading
 export function AdminFacilityList(){
   const [params,setParams]=useSearchParams();
   const page=Math.max(1,Number(params.get('page'))||1),status=params.get('status')||'';
-  const query=new URLSearchParams({page:String(page),page_size:'20'});if(status)query.set('status',status);
+  const query=new URLSearchParams({page:String(page),page_size:'10'});if(status)query.set('status',status);
   const read=useReliableAdminRead('/admin/facilities?'+query,adminFacilityListResponse,{cache:true});
-  const rows=read.value?.data||[],meta=read.value?.meta||{page:1,page_size:20,total:0},pages=Math.max(1,Math.ceil(meta.total/meta.page_size));
+  const rows=read.value?.data||[],meta=read.value?.meta||{page:1,page_size:10,total:0},pages=Math.max(1,Math.ceil(meta.total/meta.page_size));
   const update=(nextStatus,nextPage=1)=>{const next={};if(nextStatus)next.status=nextStatus;if(nextPage>1)next.page=String(nextPage);setParams(next)};
   return <AdminLayout>
     {adminManagementEnabled && <AdminCreateForm facility refresh={read.refresh} />}
