@@ -9,11 +9,10 @@ import '../recurring/recurring.css';
 export function BookingList() {
   const [params, setParams] = useSearchParams();
   const apiParams = new URLSearchParams();
-  for (const key of ['page', 'page_size']) {
-    const value = params.get(key);
-    if (value !== null) apiParams.set(key, value);
-  }
-  const read = useBookingRead('/bookings' + (apiParams.size ? '?' + apiParams : ''), false, bookingListResponse, { cache:true });
+  const page = params.get('page');
+  if (page !== null) apiParams.set('page', page);
+  apiParams.set('page_size', '10');
+  const read = useBookingRead('/bookings?' + apiParams, false, bookingListResponse, { cache:true });
   const meta = read.value?.meta;
   const pages = meta ? Math.ceil(meta.total / meta.page_size) : 0;
   const loading = read.loading;

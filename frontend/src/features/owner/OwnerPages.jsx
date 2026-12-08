@@ -18,7 +18,7 @@ const OwnerStatus=({status})=><span className={'bk-badge '+status}>{ownerLabels[
 
 export function OwnerBookingList(){
   const auth=useAuth(),[params,setParams]=useSearchParams(),page=Math.max(1,Number(params.get('page'))||1),status=params.get('status')||'';
-  const query=new URLSearchParams({page:String(page),page_size:'20'});if(status)query.set('status',status);
+  const query=new URLSearchParams({page:String(page),page_size:'10'});if(status)query.set('status',status);
   const read=useRead('/owner/bookings?'+query,ownerBookingListResponse,{cache:true,syncOnFocus:true}),rows=read.data?.data||[];
   const [action,setAction]=useState(null),[reason,setReason]=useState(''),[reasonError,setReasonError]=useState(''),[actionError,setActionError]=useState(''),[unknownId,setUnknownId]=useState(null),[busy,setBusy]=useState(false),[tick,setTick]=useState(()=>Date.now()),[serverOffset,setServerOffset]=useState(0);
   const mutationLock=useRef(false),expiredRefresh=useRef('');

@@ -44,7 +44,7 @@ function StatusBadge({ status, type = 'facility' }) { const labels = type === 'c
 
 export function OwnerFacilityList() {
   const [params, setParams] = useSearchParams(), page = Math.max(1, Number(params.get('page')) || 1), status=params.get('status')||'', q=params.get('q')||'';
-  const [draft,setDraft]=useState(q), query=new URLSearchParams({page:String(page),page_size:'20'});
+  const [draft,setDraft]=useState(q), query=new URLSearchParams({page:String(page),page_size:'10'});
   if(status) query.set('status',status); if(q) query.set('q',q);
   useEffect(()=>setDraft(q),[q]);
   const read = useOwnerRead(`/owner/facilities?${query}`, ownerFacilityListResponse, { cache:true }), rows = read.data?.data || [];
