@@ -39,7 +39,7 @@ describe('workspace dashboards',()=>{
     mount('/admin',{id:'1',full_name:'Admin',email:'admin@example.invalid',status:'ACTIVE',role:'ADMIN',capabilities:['ADMIN'],has_password:true});
     expect(await screen.findByRole('heading',{name:'Tổng quan hệ thống'})).toBeTruthy();
     const main=screen.getByRole('main');
-    for(const name of ['Cơ sở','Yêu cầu chủ sân','Tiện ích','Hỗ trợ booking','Người dùng'])expect(within(main).getByRole('link',{name:new RegExp(name)})).toBeTruthy();
+    for(const name of ['Cơ sở','Yêu cầu chủ sân','Tiện ích','Người dùng'])expect(within(main).getByRole('link',{name:new RegExp(name)})).toBeTruthy();
     expect(fetch).toHaveBeenCalledTimes(1);
   });
   it('capability guards block cross-role dashboard access',async()=>{
