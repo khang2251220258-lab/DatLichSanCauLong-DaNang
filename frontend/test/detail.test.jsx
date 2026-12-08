@@ -174,12 +174,20 @@ it('decimal formatting and selection reject cross-day, blocked and gapped interv
   expect(selectionFrom(slots,[0,1],'2','2026-10-05')).toEqual({court_id:'2',start_at:slots[0].start_at,end_at:slots[1].end_at});
   expect(selectionFrom(slots,[0,2],'2','2026-10-05')).toBeNull();expect(selectionFrom(slots,[0],'2','2026-10-06')).toBeNull();expect(selectionFrom([{...slots[0],state:'BLOCKED'}],[0],'2','2026-10-05')).toBeNull();
 });
-it('restores search context, selects a matching court and requested available interval',async()=>{
+it('preserves search context and a matching court without selecting slots',async()=>{
   const calls=mock();mount('/facilities/1?district='+encodeURIComponent(facility.district)+'&date=2026-10-05&start_time=09%3A00&end_time=10%3A00&matching_courts=10%2C2');
   await screen.findByText(/Đang kiểm tra lại lịch cho 2026-10-05/);
   await waitFor(()=>expect(calls.some(url=>url.pathname==='/api/v1/courts/10/availability')).toBe(true));
   expect(screen.getAllByText('Phù hợp theo tìm kiếm')).toHaveLength(2);
-  expect(selected()).toHaveLength(2);
+  const slot = await screen.findByRole('button',{name:/09:00–09:30/});
+  expect(screen.getByLabelText('Chọn ngày').value).toBe('2026-10-05');
+  expect(screen.getByRole('button',{name:/Sân 10/}).getAttribute('aria-pressed')).toBe('true');
+  expect(selected()).toHaveLength(0);
+  const proceed = screen.getByRole('button',{name:/Tiếp tục đặt sân/});
+  expect(proceed.disabled).toBe(true);
+  fireEvent.click(slot);
+  expect(selected()).toHaveLength(1);
+  expect(proceed.disabled).toBe(false);
   expect(screen.getByRole('link',{name:/Danh sách sân/}).getAttribute('href')).toContain('date=2026-10-05');
 });
 it('overlaps hinted Availability with Detail but keeps slots hidden until the Court is validated',async()=>{
