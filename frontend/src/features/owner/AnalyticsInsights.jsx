@@ -20,6 +20,8 @@ const names = {
   'Previous period':'Kỳ trước',
 };
 const palette=['#047857','#2563a3','#b45309','#be185d','#6d28d9','#0e7490','#475569'];
+const ownerStatusColors={CONFIRMED:'#16A34A',PENDING_CONFIRMATION:'#EAB308',PENDING_PAYMENT:'#EAB308',
+  COMPLETED:'#2563EB',CANCELLED:'#94A3B8',REJECTED:'#DC2626'};
 const number=new Intl.NumberFormat('vi-VN');
 const dateLabel=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)?value.split('-').reverse().join('/'):value;
 const weekday=['Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ nhật'];
@@ -31,18 +33,19 @@ function labelFor(kind, value) {
   return value.split(' · ').map(part=>names[part] ?? 'Trạng thái khác').join(' · ');
 }
 
-function Chart({kind,title=labels[kind],rows,type='bars'}) {
+function Chart({kind,title=labels[kind],rows,type='bars',statusColors}) {
   const className='oa-section ai-chart ai-'+type+(kind ? ' ai-group-'+kind : '');
   if (!rows.length) return <section className={className}><h3>{title}</h3><p>Chưa có dữ liệu.</p></section>;
   const ordered=type==='bars'?[...rows].sort((a,b)=>b.count-a.count):[...rows].sort((a,b)=>a.label.localeCompare(b.label, 'vi', {numeric:true}));
   const maximum=Math.max(1,...ordered.map(row=>row.count));
   const total=ordered.reduce((sum,row)=>sum+row.count,0);
   const display=ordered.map(row=>row.display ?? (kind==='area'||kind==='hour'?row.label:labelFor(kind,row.label)));
+  const colors=ordered.map(({label},index)=>statusColors?.[label] ?? palette[index%palette.length]);
   let offset=0;
   const segments=ordered.map((row,index)=>{
     const start=offset;
     offset+=total?row.count/total*100:0;
-    return palette[index%palette.length]+' '+start+'% '+offset+'%';
+    return colors[index]+' '+start+'% '+offset+'%';
   });
   const step=Math.ceil(maximum/4);
   const ticks=[4,3,2,1,0].map(tick=>tick*step);
@@ -63,7 +66,7 @@ function Chart({kind,title=labels[kind],rows,type='bars'}) {
     {type==='columns' && <div className="ai-columns-plot" aria-hidden="true">{ordered.map((row,index)=><div key={row.label} title={display[index]+': '+row.count}><i style={{height:row.count/maximum*100+'%'}}/></div>)}</div>}
     {type==='line'||type==='columns'?<details><summary>Xem số liệu theo từng mục</summary><ul className="ai-chart-list">{ordered.map((row,index)=><li key={row.label}><span>{display[index]}</span><strong>{number.format(row.count)}</strong></li>)}</ul></details>:
       <ul className="ai-chart-list">{ordered.map((row,index)=><li key={row.label}>
-        <span>{type==='donut'&&<i className="ai-swatch" aria-hidden="true" style={{background:palette[index%palette.length]}}/>}{display[index]}
+        <span>{type==='donut'&&<i className="ai-swatch" aria-hidden="true" style={{background:colors[index]}}/>}{display[index]}
         {(kind==='court'||kind==='facility')&&display.indexOf(display[index])!==display.lastIndexOf(display[index])&&<small> · Mã {row.label.split(' · ')[0]}</small>}</span>
         <strong>{number.format(row.count)}</strong>
         {type==='bars'&&<div className="ai-track" aria-hidden="true"><i style={{width:row.count/maximum*100+'%'}}/></div>}
@@ -103,7 +106,7 @@ export function AnalyticsInsights({path,admin=false}) {
     {current.occurrences===0 && <p>Chưa có lượt đặt sân trong khoảng đã chọn.</p>}
     <div className="ai-grid">
       <Chart kind="date" rows={pick('date')} type="line"/>
-      <Chart kind="status" rows={pick('status')} type="donut"/>
+      <Chart kind="status" rows={pick('status')} type="donut" statusColors={admin?undefined:ownerStatusColors}/>
       {(admin ? ['facility_status','court_status','facility','area'] : ['weekday','hour']).map(kind=><Chart key={kind} kind={kind} rows={pick(kind)}
         type={admin?'bars':'columns'}/>)}
       <Chart kind="mix" title="Một lần và định kỳ" rows={[

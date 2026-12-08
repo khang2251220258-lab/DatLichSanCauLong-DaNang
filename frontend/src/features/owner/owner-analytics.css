@@ -35,3 +35,56 @@
 /* Phase 3 polish: explicit weekday hierarchy and discoverable heatmap scrolling. */
 .oa-weekdays{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:var(--space-3)}.oa-weekdays article{display:grid;grid-template-columns:1fr;gap:9px;min-width:0;padding:13px 14px;border:1px solid var(--color-border);border-radius:var(--radius-md);background:var(--color-neutral-50)}.oa-weekday-head{display:grid;gap:var(--space-1);overflow-wrap:anywhere}.oa-weekday-head span{min-width:0;color:var(--color-neutral-800);font-weight:800}.oa-weekday-head strong{color:var(--color-brand-hover);font-size:.95rem}.oa-weekday-meter{height:8px;overflow:hidden;border-radius:var(--radius-pill);background:var(--color-neutral-100)}.oa-weekday-meter i{display:block;width:var(--size);max-width:100%;height:100%;border-radius:inherit;background:var(--color-brand)}.oa-weekdays article>small{color:var(--color-neutral-500);font-size:var(--text-label);line-height:1.4;text-align:left}.oa-weekday-note{margin:var(--space-3) 0 0;color:var(--color-neutral-500);font-size:var(--text-small)}.oa-heat-scroll{position:relative;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;padding:4px 0 var(--space-3);scrollbar-color:var(--color-brand) var(--color-neutral-100);scrollbar-width:thin}.oa-heat-scroll:focus-visible{outline:3px solid color-mix(in srgb,var(--color-brand) 25%,transparent);outline-offset:3px}.oa-heat-scroll::-webkit-scrollbar{height:10px}.oa-heat-scroll::-webkit-scrollbar-track{border-radius:var(--radius-pill);background:var(--color-neutral-100)}.oa-heat-scroll::-webkit-scrollbar-thumb{border-radius:var(--radius-pill);background:color-mix(in srgb,var(--color-brand) 70%,var(--color-neutral-300))}
 @media(max-width:600px){.oa-weekdays article{padding:12px}.oa-heat-scroll{margin-inline:-4px;padding-inline:4px}}
+
+/* Compact Owner analytics layout. */
+.oa-dashboard { min-width: 0; container-type: inline-size; }
+.oa-dashboard .oa-heading { margin-bottom: var(--space-4); }
+.oa-dashboard .oa-filters {
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr)) auto;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  padding: var(--space-3);
+}
+.oa-dashboard .oa-filters:has(input[inputmode="numeric"]) {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, .75fr) repeat(2, minmax(0, 1fr)) auto;
+}
+.oa-dashboard .oa-scope { margin: 0 0 var(--space-3); padding: 6px 10px; }
+.oa-dashboard .oa-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-3); margin-bottom: var(--space-3); }
+.oa-dashboard .oa-kpis article { box-sizing: border-box; min-height: 108px; gap: 5px; padding: 13px; }
+.oa-dashboard .oa-kpis strong { font-size: clamp(1.05rem, 2.3cqi, 1.55rem); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.oa-dashboard .oa-section { margin-bottom: var(--space-3); padding: var(--space-4); }
+.oa-dashboard .oa-section > header { margin-bottom: var(--space-3); }
+.oa-dashboard .ai-owner { min-width: 0; }
+.oa-dashboard .ai-owner > :is(h2, .ai-kpis, .ai-period, p),
+.oa-dashboard .ai-owner .ai-grid > :not(.ai-group-date, .ai-group-status) { display: none; }
+.oa-dashboard .ai-owner .ai-disclosure { margin-block: var(--space-2); padding: 8px 12px; }
+.oa-dashboard .ai-owner .ai-disclosure p { margin: 0; }
+.oa-dashboard .ai-owner .ai-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
+  gap: var(--space-3);
+  align-items: stretch;
+}
+.oa-dashboard .ai-owner .ai-axis { gap: 4px; font-size: clamp(.65rem, 1.2cqi, .8rem); }
+.oa-dashboard .ai-owner .ai-axis span { white-space: nowrap; }
+.oa-dashboard .ai-owner .ai-chart-list li > strong { flex-shrink: 0; }
+.oa-dashboard .ai-owner .ai-ring { width: min(156px, 100%); height: auto; aspect-ratio: 1; margin: 12px auto; }
+.oa-dashboard .ai-owner .ai-donut .ai-chart-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+.oa-dashboard .ai-owner .ai-donut .ai-chart-list li { min-width: 0; }
+.oa-dashboard .oa-table { width: 100%; max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+.oa-dashboard .oa-table-row, .oa-dashboard .oa-table-row:not(.head) { min-width: 660px; }
+.oa-dashboard .oa-table-row > [data-label="Giá trị đặt sân"] { white-space: nowrap; overflow-wrap: normal; font-variant-numeric: tabular-nums; }
+
+@container (max-width: 740px) {
+  .oa-dashboard .oa-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 680px) {
+  .oa-dashboard .ai-owner .ai-grid { grid-template-columns: minmax(0, 1fr); }
+  .oa-dashboard :is(.oa-filters, .oa-filters:has(input[inputmode="numeric"])) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .oa-dashboard .oa-filters > label:first-child { grid-column: 1 / -1; }
+}
+@container (max-width: 400px) {
+  .oa-dashboard .oa-filters > button, .oa-dashboard .oa-presets { grid-column: 1 / -1; }
+  .oa-dashboard .oa-kpis article { min-height: 90px; padding: 10px; }
+  .oa-dashboard .oa-kpis strong { font-size: clamp(.9rem, 4cqi, 1.05rem); }
+}
