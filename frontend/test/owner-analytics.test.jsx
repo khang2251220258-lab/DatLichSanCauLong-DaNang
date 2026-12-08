@@ -46,7 +46,7 @@ it('keeps the daily trend, status chart and simulation disclosure on the exclusi
     mount('/owner/analytics?from=2026-09-18&to=2026-10-17');
     expect(await screen.findByRole('heading',{name:'Xu hướng đặt sân theo ngày'})).toBeTruthy();
     expect(screen.getByRole('heading',{name:'Trạng thái đặt sân'})).toBeTruthy();
-    expect(screen.getByText('Thống kê có bao gồm dữ liệu mô phỏng.')).toBeTruthy();
+    expect(screen.getByText('Bao gồm dữ liệu mô phỏng')).toBeTruthy();
     expect(calls.filter(path=>path.includes('/analytics/insights'))).toHaveLength(1);
   } finally {
     vi.unstubAllEnvs();

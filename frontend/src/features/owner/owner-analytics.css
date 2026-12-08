@@ -57,8 +57,7 @@
 .oa-dashboard .ai-owner { min-width: 0; }
 .oa-dashboard .ai-owner > :is(h2, .ai-kpis, .ai-period, p),
 .oa-dashboard .ai-owner .ai-grid > :not(.ai-group-date, .ai-group-status) { display: none; }
-.oa-dashboard .ai-owner .ai-disclosure { margin-block: var(--space-2); padding: 8px 12px; }
-.oa-dashboard .ai-owner .ai-disclosure p { margin: 0; }
+.oa-dashboard .ai-owner > .oa-disclosure-note { display: block; margin: 0 0 var(--space-2); color: var(--color-neutral-500); font-size: var(--text-small); }
 .oa-dashboard .ai-owner .ai-grid {
   display: grid;
   grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
