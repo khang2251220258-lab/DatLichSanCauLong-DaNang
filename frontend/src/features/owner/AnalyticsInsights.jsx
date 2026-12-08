@@ -94,12 +94,15 @@ export function AnalyticsInsights({path,admin=false}) {
       ['Đăng ký mới',pick('registration').reduce((sum,row)=>sum+row.count,0)]] : []),
   ];
   return <section className={`ai-dashboard ai-${admin?'admin':'owner'}`} aria-label="Phân tích đặt sân"><h2>Phân tích đặt sân</h2>
-    <div className="ai-disclosure">
-    {demoMode===true && <p>Thống kê có bao gồm dữ liệu mô phỏng.</p>}
-    {demoMode===false && <p>Thống kê hoạt động loại trừ các cơ sở mô phỏng và cơ sở chỉ xem trước.</p>}
-    <p>Dữ liệu lịch sử chưa phân loại có thể xuất hiện. Giá trị đặt sân không phản ánh doanh thu đã nhận.</p>
-    {admin && <p>Thống kê tài khoản và đăng ký có thể bao gồm tài khoản mô phỏng.</p>}
-    </div>
+    {admin ? <div className="ai-disclosure">
+      {demoMode===true && <p>Thống kê có bao gồm dữ liệu mô phỏng.</p>}
+      {demoMode===false && <p>Thống kê hoạt động loại trừ các cơ sở mô phỏng và cơ sở chỉ xem trước.</p>}
+      <p>Dữ liệu lịch sử chưa phân loại có thể xuất hiện. Giá trị đặt sân không phản ánh doanh thu đã nhận.</p>
+      <p>Thống kê tài khoản và đăng ký có thể bao gồm tài khoản mô phỏng.</p>
+    </div> : <>
+      {demoMode===true && <small className="oa-disclosure-note">Bao gồm dữ liệu mô phỏng</small>}
+      {demoMode===false && <small className="oa-disclosure-note">Thống kê hoạt động loại trừ các cơ sở mô phỏng và cơ sở chỉ xem trước.</small>}
+    </>}
     <dl className="ai-kpis">{stats.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{typeof value==='number'?number.format(value):value}</dd></div>)}</dl>
     <p className="ai-period">Kỳ trước ({dateLabel(data.previous_from)} – {dateLabel(data.previous_to)}): {previous.occurrences} buổi · {money(previous.booking_value)} giá trị đặt sân
       {previous.cancellation_rate===null?'': ' · '+previous.cancellation_rate+'% hủy'}</p>
