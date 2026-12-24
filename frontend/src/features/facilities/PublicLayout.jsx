@@ -42,5 +42,43 @@ function AccountMenu({user,busy,logout}) {
 export function Footer() {
   const auth = useAuth();
   if (auth.status === 'authenticated' && exclusiveWorkspacePath(auth.user)) return null;
-  return <footer className="fl-footer"><div className="fl-footer-grid"><div><Brand /><p>Tìm lịch sân cầu lông và kết nối trực tiếp với chủ sân tại Đà Nẵng.</p></div><div><h2>Liên kết nhanh</h2><Link to="/">Trang chủ</Link><Link to="/facilities">Tìm sân</Link></div><div><h2>Quy trình đặt sân</h2><p>Người chơi gửi yêu cầu đặt sân trực tuyến và liên hệ trực tiếp với chủ sân khi cần trao đổi thêm.</p></div><div><h2>Minh bạch dữ liệu</h2><p>Một số cơ sở sử dụng dữ liệu và ảnh minh họa. Yêu cầu đặt sân mô phỏng không giữ sân ngoài thực tế.</p></div></div><div className="fl-footer-bottom">Cầu Lông ĐN — Đặt sân cầu lông tại Đà Nẵng</div></footer>;
+  const canViewBookings = auth.status === 'authenticated' && auth.user.capabilities.includes('CUSTOMER');
+  return <footer className="fl-footer">
+    <div className="fl-footer-grid">
+      <div>
+        <Brand />
+        <p className="fl-footer-slogan">Tìm sân dễ dàng – Đặt lịch nhanh chóng – Kết nối đam mê</p>
+        <p>Người chơi gửi yêu cầu đặt sân trực tuyến và liên hệ trực tiếp với chủ sân tại Đà Nẵng.</p>
+      </div>
+      <nav aria-label="Khám phá">
+        <h2>Khám phá</h2>
+        <Link to="/">Trang chủ</Link>
+        <Link to="/facilities">Tìm sân</Link>
+        <Link to="/facilities?mode=recurring">Đặt lịch cố định</Link>
+        {canViewBookings && <Link to="/bookings">Lịch đặt sân</Link>}
+      </nav>
+      <div>
+        <h2>Hướng dẫn đặt sân</h2>
+        <ol className="fl-footer-steps">
+          <li>Tìm kiếm sân phù hợp</li>
+          <li>Chọn ngày và khung giờ</li>
+          <li>Gửi yêu cầu đặt sân</li>
+          <li>Chờ chủ sân xác nhận</li>
+        </ol>
+      </div>
+      <div>
+        <h2>Liên hệ</h2>
+        <dl className="fl-footer-contact">
+          <div><dt>Email</dt><dd><a href="mailto:khang_2251220258@dau.edu.vn">khang_2251220258@dau.edu.vn</a></dd></div>
+          <div><dt>Hotline</dt><dd><a href="tel:0965175147">0965 175 147</a></dd></div>
+          <div><dt>Zalo</dt><dd><a href="https://zalo.me/0965175147">0965 175 147</a></dd></div>
+          <div><dt>Địa điểm</dt><dd>Đà Nẵng, Việt Nam</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div className="fl-footer-bottom">
+      <p>© 2026 Cầu Lông ĐN. Bảo lưu mọi quyền.</p>
+      <p>Một số cơ sở sử dụng dữ liệu và ảnh minh họa. Yêu cầu đặt sân mô phỏng không giữ sân ngoài thực tế.</p>
+    </div>
+  </footer>;
 }

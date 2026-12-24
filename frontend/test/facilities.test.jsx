@@ -1,7 +1,7 @@
 import { expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter, useLocation, useNavigate } from 'react-router';
 import { AuthProvider } from '../src/features/auth/AuthContext';
 import { AppRoutes } from '../src/routes/AppRoutes';
@@ -128,7 +128,7 @@ it('authenticated header reuses context and logout sends CSRF then becomes guest
 it('approved Owner keeps Customer navigation and gets Owner booking entry',async()=>{
   const session={user:{full_name:'Owner fixture',capabilities:['CUSTOMER','OWNER']},csrf_token:'test-csrf'};
   transport(()=>response(),session);mount();await screen.findByText('Owner fixture');
-  expect(screen.getByRole('link',{name:'Lịch đặt sân'}).getAttribute('href')).toBe('/bookings');
+  expect(within(screen.getByRole('navigation',{name:'Điều hướng chính'})).getByRole('link',{name:'Lịch đặt sân'}).getAttribute('href')).toBe('/bookings');
   expect(screen.getByRole('link',{name:'Quản lý đặt sân'}).getAttribute('href')).toBe('/owner/bookings');
 });
 it('cover failure falls back and supplied amenities are shown',async()=>{

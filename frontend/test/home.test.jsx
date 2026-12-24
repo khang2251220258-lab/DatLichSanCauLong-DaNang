@@ -55,7 +55,10 @@ it.each([
 ])('preserves authenticated %s navigation and notifications', async (role, label, href) => {
   setup({capabilities:[role]});
   mount();
-  expect((await screen.findByRole('link', {name:label})).getAttribute('href')).toBe(href);
+  const nav = await screen.findByRole('navigation', {name:'Điều hướng chính'});
+  expect((await within(nav).findByRole('link', {name:label})).getAttribute('href')).toBe(href);
+  const footerNav = screen.getByRole('navigation', {name:'Khám phá'});
+  expect(within(footerNav).queryByRole('link', {name:'Lịch đặt sân'})?.getAttribute('href') ?? null).toBe(role === 'CUSTOMER' ? '/bookings' : null);
   expect(screen.queryByRole('link', {name:'Đăng nhập'})).toBeNull();
   fireEvent.click(screen.getByRole('button', {name:/Tên thật fixture/u}));
   expect(screen.getByRole('menuitem', {name:'Thông báo'}).getAttribute('href')).toBe('/notifications');
@@ -65,7 +68,7 @@ function mount() {
   render(<MemoryRouter initialEntries={['/']}><AuthProvider><Location /><AppRoutes /></AuthProvider></MemoryRouter>);
 }
 
-it('renders only the search-first workspace without promotional Home sections or facility requests', async () => {
+it('renders the search form without fetching facilities', async () => {
   const calls = setup();
   mount();
   await screen.findByRole('heading', { name: /Tìm sân cầu lông/i });
@@ -85,6 +88,11 @@ it('renders only the search-first workspace without promotional Home sections or
   expect(screen.queryByRole('heading', { name: 'Tìm theo khu vực' })).toBeNull();
   expect(screen.queryByRole('heading', { name: 'Một số cơ sở mô phỏng nổi bật' })).toBeNull();
   expect(screen.queryByRole('heading', { name: 'Ba bước để gửi yêu cầu đặt sân' })).toBeNull();
+  const footer = within(screen.getByRole('contentinfo'));
+  expect(footer.getByRole('link', {name:'Đặt lịch cố định'}).getAttribute('href')).toBe('/facilities?mode=recurring');
+  expect(footer.queryByRole('link', {name:'Lịch đặt sân'})).toBeNull();
+  expect(footer.getByRole('link', {name:'khang_2251220258@dau.edu.vn'}).getAttribute('href')).toBe('mailto:khang_2251220258@dau.edu.vn');
+  expect(footer.getAllByRole('link', {name:'0965 175 147'}).map(link => link.getAttribute('href'))).toEqual(['tel:0965175147','https://zalo.me/0965175147']);
   const nav = screen.getByRole('navigation', { name: 'Điều hướng chính' });
   expect(within(nav).getByText('Trang chủ').getAttribute('aria-current')).toBe('page');
 });
