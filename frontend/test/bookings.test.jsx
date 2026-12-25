@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { afterEach, expect, it, vi } from 'vitest';
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter, useLocation, useNavigate } from 'react-router';
 import { AppRoutes } from '../src/routes/AppRoutes';
 import { AuthProvider } from '../src/features/auth/AuthContext';
@@ -411,7 +411,9 @@ it('Admin cannot access personal booking routes or call their API',async()=>{
 });
 it('list uses snapshots, all seven statuses, real IDs and pagination without photos or fake code',async()=>{
   const calls=transport({list:u=>ok(Object.keys(bookingLabels).map((status,i)=>({...booking,id:String(i+1),status})),{page:Number(u.searchParams.get('page')||1),page_size:10,total:17})});mount('/bookings?page=1&page_size=7');
-  await screen.findByText('Chờ thanh toán');for(const label of Object.values(bookingLabels))expect(screen.getByText(label)).toBeTruthy();
+  await screen.findByText('Chờ thanh toán');
+  const bookingList = within(screen.getByRole('main'));
+  for(const label of Object.values(bookingLabels))expect(bookingList.getByText(label)).toBeTruthy();
   expect(screen.queryByRole('img')).toBeNull();expect(screen.queryByText(/BK202/)).toBeNull();expect(screen.getAllByRole('link',{name:'Xem chi tiết'})[0].getAttribute('href')).toBe('/bookings/1');
   expect(screen.getByRole('button',{name:'Trang trước'}).disabled).toBe(true);fireEvent.click(screen.getByRole('button',{name:'Trang sau'}));
   await waitFor(()=>expect(screen.getByRole('button',{name:'Trang sau'}).disabled).toBe(true));expect(calls.some(c=>c.u.search==='?page=2&page_size=10')).toBe(true);
@@ -508,7 +510,10 @@ it.each([
   ['REJECTED','Minh chứng thanh toán đã bị từ chối. Booking này không thể gửi lại minh chứng.'],
   ['EXPIRED','Booking đã hết thời gian thanh toán.'],['COMPLETED','Booking đã hoàn thành.'],
 ])('%s has friendly state and no countdown/payment action',async(status,text)=>{
-  transport({detail:()=>ok({...booking,status})});mount('/bookings/91');await screen.findByText(bookingLabels[status]);expect(screen.queryByRole('timer')).toBeNull();expect(screen.getByText(text)).toBeTruthy();expect(screen.queryByText(/Bước thanh toán sẽ được hỗ trợ/)).toBeNull();expect(screen.queryByRole('button',{name:/chuyển khoản|proof|Hủy/i})).toBeNull();
+  transport({detail:()=>ok({...booking,status})});mount('/bookings/91');
+  await screen.findByText(booking.facility_name_snapshot);
+  const bookingDetail = within(screen.getByRole('main'));
+  await bookingDetail.findByText(bookingLabels[status]);expect(screen.queryByRole('timer')).toBeNull();expect(bookingDetail.getByText(text)).toBeTruthy();expect(screen.queryByText(/Bước thanh toán sẽ được hỗ trợ/)).toBeNull();expect(screen.queryByRole('button',{name:/chuyển khoản|proof|Hủy/i})).toBeNull();
 });
 it('COMPLETED detail renders its authoritative completion timestamp',async()=>{
   transport({detail:()=>ok({...booking,status:'COMPLETED',completed_at:now})});mount('/bookings/91');

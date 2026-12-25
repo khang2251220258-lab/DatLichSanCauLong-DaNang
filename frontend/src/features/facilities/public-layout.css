@@ -57,7 +57,19 @@
 .home-menu-toggle { display: none; }
 
 .fl-footer { padding: 48px max(32px,calc((100% - 1216px)/2)) 32px; background: var(--color-neutral-900); border-top: 1px solid #1e293b; color: #94a3b8; }
-.fl-footer-grid { gap: 40px; padding-bottom: 40px; }
+.fl-footer-grid { grid-template-columns: 1.2fr .8fr 1fr 1.15fr; gap: 24px; padding-bottom: 24px; }
+.fl-footer-grid > * { min-width: 0; }
+.fl-footer .fl-footer-slogan { margin-bottom: 8px; color: #a7f3d0; font-weight: 700; }
+.fl-footer .fl-footer-steps { margin: 0; padding-inline-start: 1.35em; font-size: 13px; line-height: 1.625; }
+.fl-footer-steps li + li { margin-block-start: 8px; }
+.fl-footer-steps li::marker { color: #6ee7b7; }
+.fl-footer-contact { display: grid; gap: 6px; margin: 0; font-size: 13px; line-height: 1.625; }
+.fl-footer-contact div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; }
+.fl-footer-contact dt { color: #cbd5e1; }
+.fl-footer-contact dd { margin: 0; overflow-wrap: anywhere; }
+.fl-footer .fl-footer-contact a { display: inline; margin: 0; }
+.fl-footer a:not(.fl-brand) { transition: color .15s ease; }
+.fl-footer a:not(.fl-brand):hover { color: #a7f3d0; }
 .fl-footer .fl-brand { gap: 7px; font: 800 18px "Plus Jakarta Sans", "Be Vietnam Pro", sans-serif; letter-spacing: -.025em; color: #6ee7b7 !important; }
 .fl-footer .fl-brand > span:first-child { width: 32px; height: 32px; border-radius: 8px; }
 .fl-footer .fl-brand svg { width: 16px; height: 16px; }
@@ -65,7 +77,8 @@
 .fl-footer :is(p,a:not(.fl-brand)) { font-size: 13px; line-height: 1.625; }
 .fl-footer p { margin: 0; }
 .fl-footer .fl-brand + p { margin-top: 14px; }
-.fl-footer-bottom { margin-top: 0; padding-top: 24px; border-color: #1e293b; color: #94a3b8; }
+.fl-footer-bottom { justify-content: space-between; flex-wrap: wrap; margin-top: 0; padding-top: 18px; gap: 8px 20px; border-color: #1e293b; color: #94a3b8; }
+.fl-footer .fl-footer-bottom p { font-size: 12px; }
 
 @media (max-width: 1023px) {
   .home-header, .fl-footer { padding-inline: 24px; }
@@ -88,7 +101,7 @@
 
 @media (max-width: 639px) {
   .home-header, .fl-footer { padding-inline: 16px; }
-  .fl-footer-grid { grid-template-columns: minmax(0,1fr); }
+  .fl-footer-grid { grid-template-columns: minmax(0,1fr); gap: 22px; }
   .fl-footer-bottom { justify-content: center; text-align: center; }
 }
 .home-header .fl-profile-trigger { padding: 5px 10px; border-color: transparent; background: transparent; }
